@@ -24,6 +24,14 @@ UI | Clara Ratera: https://github.com/RustikTie
 
 ## INDEX 
 
+* [The Base Game](https://github.com/AngryFrogDev/ProjectII/wiki/The-Base-Game)
+* [Game Design Document](https://github.com/AngryFrogDev/ProjectII/wiki/Game-Design-Document)
+* [UI Document](https://github.com/AngryFrogDev/ProjectII/wiki/User-Interface-Document)
+* [Audio Bible](https://github.com/AngryFrogDev/ProjectII/wiki/Audio-Bible)
+* [Art Bible](https://github.com/AngryFrogDev/ProjectII/wiki/Art-Bible)
+* [Technical Design Document](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document)
+* [QA Plan](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan)
+* [Production Plan](https://github.com/AngryFrogDev/ProjectII/wiki/Production-Plan)
 
 ## LICENSE
 
