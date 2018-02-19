@@ -39,9 +39,11 @@ The Heroes continue on their journey through the Lands of Glantri, where the num
 ![](https://i.imgur.com/YGbXOpV.png)
 
 After some troubles, the heroes finally arrive to a giant tree a 1000 years old where they finally find Synn. Synn reveals her true intentions; to awaken a creature of even more devastating power than herself, known as The Fiend. The Heroes try to battle her, but they are easily defeated and Synn escapes. In order to prevent The Fiend from being awoken, Synn's pursuit continues and it finally leads to the cave of Rafael the Inmortal, a dark pit that leads to the underground world, where Synn's castle is located. 
+![](https://i.imgur.com/E6H0LYU.png)
+![](https://i.imgur.com/TLGBw2W.png)
 
 In the castle, the Heroes face the finaly battle against Synn, who reveals her true form as a giant Red Dragon. Although Synn is finally defeated, The Fiend has awaken but it is killed by the airships of the Kingdom of Glantri. 
-
+![](https://i.imgur.com/dNiDw6W.png)
 
 
 The game has several endings for each character depending on some actions done during it, like having a certain item or weapon in possession. 
