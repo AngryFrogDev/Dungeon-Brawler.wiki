@@ -32,6 +32,15 @@ The CP System II had a Palette with 16,777,216 colors. The alpha transparency ha
 ## History of the Game
 
 ## Plot and Narrative
+The events of the game start right after the end of the previous game, "Dungeons and Dragons: Tower of Doom", when the Heroes defeated the Arch Lich Deimos. 
+
+The Heroes continue on their journey through the Lands of Glantri, where the number of monsters has been increasing recently. There, they meet the Prince of Glantri, who tells them to investigate the suspicious actions of the dark elves but they are attacked during the journey and forced to deviate from the original course.  
+
+After some troubles, the heroes finally arrive to a giant tree a 1000 years old where they finally find Synn. Synn reveals her true intentions; to awaken a creature of even more devastating power than herself, known as The Fiend. The Heroes try to battle her, but they are easily defeated and Synn escapes. In order to prevent The Fiend from being awoken, Synn's pursuit continues and it finally leads to the cave of Rafael the Inmortal, a dark pit that leads to the underground world, where Synn's castle is located. 
+
+In the castle, the Heroes face the finaly battle against Synn, who reveals her true form as a giant Red Dragon. Although Synn is finally defeated, The Fiend has awaken but it is killed by the airships of the Kingdom of Glantri. 
 
 
+
+The game has several endings for each character depending on some actions done during it, like having a certain item or weapon in possession. 
 [<- Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki)  | [Next Page ->](https://github.com/AngryFrogDev/ProjectII/wiki/Game-Design-Document)
