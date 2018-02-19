@@ -43,4 +43,5 @@ In the castle, the Heroes face the finaly battle against Synn, who reveals her t
 
 
 The game has several endings for each character depending on some actions done during it, like having a certain item or weapon in possession. 
+
 [<- Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki)  | [Next Page ->](https://github.com/AngryFrogDev/ProjectII/wiki/Game-Design-Document)
