@@ -1,5 +1,7 @@
 * [Home](https://github.com/AngryFrogDev/ProjectII/wiki)
   * [Team](https://github.com/AngryFrogDev/ProjectII/wiki#our-team-by-responsibilities)
+  * [Index](https://github.com/AngryFrogDev/ProjectII/wiki#index)
+  * [License](https://github.com/AngryFrogDev/ProjectII/wiki#license)
 * [The Base Game](https://github.com/AngryFrogDev/ProjectII/wiki/The-Base-Game)
 * [Game Design Document](https://github.com/AngryFrogDev/ProjectII/wiki/Game-Design-Document)
 * [UI Document](https://github.com/AngryFrogDev/ProjectII/wiki/User-Interface-Document)
