@@ -13,6 +13,20 @@ Every name should attempt to **describe the purpose** of the piece of code, what
 
 ### Variables
 Variables will be written following the **snake_case** style:
+```c++
+char c = 0;
+int i = 0;
+float f = 0.0f
+double d = 0;
+uint ui = 0;
+bool b = false;
+enum_type e = enum_type::null
+pointer* p = nullptr;
+SDL_Rect r = NULLRECT
+SDL_Color co = NULLCOLOR
+iPoint ip = NULLPOINT
+fPoint fp = NULLPOINT
+```
 
 ### Enums
 Enums names will also follow the **snake_case** style:
