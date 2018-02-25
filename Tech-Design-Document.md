@@ -14,18 +14,18 @@ Every name should attempt to **describe the purpose** of the piece of code, what
 ### Variables
 Variables will be written following the **snake_case** style:
 ```c++
-char c = 0;
-int i = 0;
-float f = 0.0f
-double d = 0;
-uint ui = 0;
-bool b = false;
-enum_type e = enum_type::null
-pointer* p = nullptr;
-SDL_Rect r = NULLRECT
-SDL_Color co = NULLCOLOR
-iPoint ip = NULLPOINT
-fPoint fp = NULLPOINT
+char       character = 0;
+int        integer = 0;
+float      floating_point = 0.0f;
+double     long_double = 0;
+uint       undigned_int = 0;
+bool       boolean = false;
+enum_type  e = enum_type::null;
+pointer*   p = nullptr;
+SDL_Rect   r = NULLRECT;
+SDL_Color  co = NULLCOLOR;
+iPoint     ip = NULLPOINT:
+fPoint     fp = NULLPOINT;
 ```
 
 ### Enums
@@ -35,25 +35,40 @@ While enum items will be written in **all caps**. It is mandatory to include a D
 
 ### Defines
 Defines will be written in **all caps** with an **underscore** between words:
-
+```c++
+#define GLOBAL_SOMETHING
+```
 Class Defines should begin and end with **two underscores**.
 
+
 ### Structs
-Structs will be written following the **upper_snake_case** style:
+Structs will be written following the **snake_case** style:
 Variables inside structs should follow the standard variable style.
+
+```c++
+struct example_struct;
+```
 
 ### Classes
 Classes will be written following the **PascalCase** style: 
 
+```c++
+class RyuCharacter;
+```
+
 If the class is a module it must be prefixed with md_
+
+```c++
+class md_Window;
+```
 
 ### Functions
 Functions will be written following the **camelCase** style:
-
-`mdAudioEngine::playSound(bool is_enabled){
+```c++
+mdAudioEngine::playSound(bool is_enabled){
 [...]
-}`
-
+}
+```
 ### Files
 Files will be written following the **kebab-case** style:
 
