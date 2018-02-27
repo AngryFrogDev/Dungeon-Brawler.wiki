@@ -43,9 +43,15 @@ ScreenGet is a complementary program we will use alongside Kawaks. It is useful 
 
 ### How to extract existing sprites from the original game?
 ### How to create character spritesheets?
-#### Document resolution & size
+#### Limitations
 #### Exporting Format
-#### Naming Conventions
+When a spritesheet is finished, it must be exported in PNG format keeping transparency. 
 
+#### Naming Conventions
+In order to organize assets, they have to be named in a certain way depending on their current status:
+* **W**ork **i**n **p**rogress: *assetname_WIP*.
+* Done but **y**et **t**o **r**evise: *assetname_YTR*.
+* **R**evised and **a**pproved: *assetname_RA*.
+* Revised but a **m**odification is **n**eeded: *assetname_MN*.
 
 [<- Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/Audio-Bible) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page ->](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document)
