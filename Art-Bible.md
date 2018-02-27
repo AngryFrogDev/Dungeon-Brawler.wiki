@@ -34,6 +34,8 @@ Photoshop is the main editing tool we will use during the project, as it's quite
 #### Kawaks
 Kawaks is the Emulator we will use when extracting sprites. The main reason of using it instead of more standarized Emulators, like MAME, is because Kawaks has the option to disable sprite layers one by one, which really speeds up the process. 
 #### ScreenGet
+ScreenGet is a complementary program we will use alongside Kawaks. It is useful to record the screen while performing animations because it automatically deletes redundant frames. 
+
 ### How to extract existing sprites from the original game?
 ### How to create character spritesheets?
 #### Document resolution & size
