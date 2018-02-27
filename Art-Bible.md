@@ -1,6 +1,6 @@
 ## Art Style
 ### Overall Mood Analysis
-When talking about the mood of the game, what _must_
+When talking about the mood of the game, what **must**
 
 ### References
 As stated above, our main intention is to keep ourselves as faithful to the original art style as we find it possible. Due to that, our major reference is, precisely, the original game, Dungeons and Dragons: Shadow over Mystara. 
