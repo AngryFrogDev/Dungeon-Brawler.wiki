@@ -47,6 +47,7 @@ ScreenGet is a complementary program we will use alongside Kawaks. It is useful 
 1. **IMPORTANT:** First, make sure *Video-> Correct Full Screen Ratio* is set to *"Smaller Display"* in order to get sprites without deformations.
 
 ![](https://i.imgur.com/RRtZrJX.png)
+![](https://i.imgur.com/f8f3R18.png)
 
 2. In *Video-> Disable*, Disable all layers needed to leave alone what is intended to extract. In our case, to extract the animation of a character, all layers must be disabled except *"Sprite Layer 4"*. Background color can be changed if it is similar to one in the sprite by going to *Video-> Set Background Color*.
 
@@ -57,6 +58,8 @@ ScreenGet is a complementary program we will use alongside Kawaks. It is useful 
 
 3. Now is the moment to turn on ScreenGet. While it is recording, perform whatever you want to export. 
 4. Finally, press *"Save"* and all the recorded frames will be saved, as separated images, in the same folder where the Emulator is located. 
+![](https://i.imgur.com/gE9zeaf.png)
+
 5. Now just edit the image with Photoshop and we are done!
 
 ### How to create spritesheets?
