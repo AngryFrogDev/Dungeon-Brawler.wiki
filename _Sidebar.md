@@ -8,5 +8,7 @@
 * [Audio Bible](https://github.com/AngryFrogDev/ProjectII/wiki/Audio-Bible)
 * [Art Bible](https://github.com/AngryFrogDev/ProjectII/wiki/Art-Bible)
 * [Technical Design Document](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document)
+  * [Naming Conventions](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document#naming-conventions)
 * [QA Plan](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan)
 * [Production Plan](https://github.com/AngryFrogDev/ProjectII/wiki/Production-Plan)
+
