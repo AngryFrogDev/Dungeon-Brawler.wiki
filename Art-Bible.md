@@ -54,6 +54,6 @@ In order to organize assets, they have to be named in a certain way depending, f
 * **R**evised and **A**pproved: *assetname_spritesheet_RA*.
 * Revised but a **M**odification is **N**eeded: *assetname_spritesheet_MN*.
 
-* *Some assets, like Portraits, may not go through an editing process. In that case, they should just be named assetname_portrait*
+*Some assets, like Portraits, may not go through an editing process. In that case, they should just be named assetname_portrait*
 
 [<- Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/Audio-Bible) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page ->](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document)
