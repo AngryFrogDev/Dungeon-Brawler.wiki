@@ -4,6 +4,7 @@ When talking about the mood of the game, what **must** stand out is its old-fash
 * Missing assets
 * Creating new assets from scratch
 * Already created asset needs important modifications
+
 In any other case, original art should not be used.
 
 
