@@ -11,8 +11,30 @@ Our code is going to be based on the following guidelines:
 ## Naming conventions
 Every name should attempt to **describe the purpose** of the piece of code, what it does. If it is too hard to describe it with a short name, it is suggested to divide the code into more specific parts. This is specially important in functions. 
 
-### Variables
-Variables will be written following the **snake_case** style:
+[Interesting article about naming](https://blog.goyello.com/2013/05/17/express-names-in-code-bad-vs-clean/)
+
+### Names have to reveal intentions
+**Bad code example:**
+
+```c++
+int d;
+// elapsed time in days
+int ds;
+int dsm;
+int faid;
+```
+**Good code example:**
+```c++
+int elapsed-time-in-days;
+int days-since-creation;
+int days-since-modification;
+int file-age-in-days;
+```
+### How specific code items must be named:
+
+**Variables**
+
+Variables will be written following the **snake_case** (underscore between words) style:
 ```c++
 char       character = 0;
 int        integer = 0;
@@ -28,20 +50,23 @@ iPoint     ip = NULLPOINT:
 fPoint     fp = NULLPOINT;
 ```
 
-### Enums
+**Enums**
+
 Enums names will also follow the **snake_case** style:
 
 While enum items will be written in **all caps**. It is mandatory to include a DEFAULT variable corresponding to 0 for initialization.
 
-### Defines
+**Defines**
+
 Defines will be written in **all caps** with an **underscore** between words:
 ```c++
 #define GLOBAL_SOMETHING
 ```
-Class Defines should begin and end with **two underscores**.
+Class Defines must begin with **md_**.
 
 
-### Structs
+**Structs**
+
 Structs will be written following the **snake_case** style:
 Variables inside structs should follow the standard variable style.
 
@@ -49,8 +74,9 @@ Variables inside structs should follow the standard variable style.
 struct example_struct;
 ```
 
-### Classes
-Classes will be written following the **PascalCase** style: 
+**Classes**
+
+Classes will be written following the **PascalCase** (Caps between words) style: 
 
 ```c++
 class RyuCharacter;
@@ -62,18 +88,42 @@ If the class is a module it must be prefixed with md_
 class md_Window;
 ```
 
-### Functions
+**Functions**
+
 Functions will be written following the **camelCase** style:
 ```c++
 mdAudioEngine::playSound(bool is_enabled){
 [...]
 }
 ```
-### Files
-Files will be written following the **kebab-case** style:
+**Files**
 
-### Branches
+Files will be written following the **kebab-case** (hyphen between words) style:
+
+To distinguish between the progress of files, they must use the following code:
+
+* OG = Original file
+* WK = Work in progress
+* QA = Needs quality assurance
+* PR = It's a prototype
+* Final = Finished
+
+Example:
+```
+art-sheet-OG.png
+art-sheet-WK.png
+art-sheet-QA.png
+art-sheet-PR.png
+art-sheet-Final.png
+```
+
+**Branches**
+
 Branches will be written following the **kebab-case** style:
+
+```c++
+good-branch-name
+```
 
 ## Initialization
 All variables must be initialized unless there is a **very strong** reason not to do so. This is especially important with pointers. There are no excuses for not initializing a pointer with nullptr.
