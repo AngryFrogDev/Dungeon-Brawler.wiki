@@ -22,6 +22,9 @@
 #### ScreenGet
 ### How to extract existing sprites from the original game?
 ### How to create character spritesheets?
+#### Document resolution & size
+#### Exporting Format
+#### Naming Conventions
 
 
 [<- Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/Audio-Bible) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page ->](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document)
