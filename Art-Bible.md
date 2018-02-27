@@ -49,11 +49,12 @@ ScreenGet is a complementary program we will use alongside Kawaks. It is useful 
 ![](https://i.imgur.com/RRtZrJX.png)
 ![](https://i.imgur.com/f8f3R18.png)
 
-2. In *Video-> Disable*, Disable all layers needed to leave alone what is intended to extract. In our case, to extract the animation of a character, all layers must be disabled except *"Sprite Layer 4"*. Background color can be changed if it is similar to one in the sprite by going to *Video-> Set Background Color*.
+2. In *Video-> Disable*, Disable all layers needed to leave alone what is intended to extract. In our case, to extract the animation of a character, all layers must be disabled except *"Sprite Layer 4"*. 
 
 ![](https://i.imgur.com/xazVxFc.png)
 ![](https://i.imgur.com/PQ3YwZe.png)
 
+Background color can be changed if it is similar to one in the sprite by going to *Video-> Set Background Color*.
 ![](https://i.imgur.com/1NEkroi.png)![](https://i.imgur.com/dgHMnL6.png)
 
 3. Now is the moment to turn on ScreenGet. While it is recording, perform whatever you want to export. 
