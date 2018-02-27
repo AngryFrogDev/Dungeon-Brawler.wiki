@@ -48,7 +48,7 @@ ScreenGet is a complementary program we will use alongside Kawaks. It is useful 
 When a spritesheet is finished, it must be exported in PNG format keeping transparency. 
 
 #### Naming Conventions
-In order to organize assets, they have to be named in a certain way depending, firt of all, on their type, and then, on their current status*:
+In order to organize assets, they have to be named in a certain way depending, firt of all, on their type, and then, on their current status:
 
 * Spritesheets
    - **W**ork **I**n **P**rogress: *assetname_spritsheet_WIP*. 
@@ -56,10 +56,10 @@ In order to organize assets, they have to be named in a certain way depending, f
    - **R**evised and **A**pproved: *assetname_spritesheet_RA*.
    - Revised but a **M**odification is **N**eeded: *assetname_spritesheet_MN*.
 
-* Portraits
+* Portraits*
    - *assetname_portrait*.
 
-* Stages
+* Stages*
    - *assetname_stage*.
 
 *Some assets, like Portraits, may not go through an editing process. In that case, they should just be named "assetname_type"*.
