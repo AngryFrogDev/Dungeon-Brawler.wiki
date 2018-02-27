@@ -62,6 +62,6 @@ In order to organize assets, they have to be named in a certain way depending, f
 * Stages*
    - *assetname_stage*.
 
-*Some assets, like Portraits, may not go through an editing process. In that case, they should just be named "assetname_type"*.
+**Some assets, like Portraits, may not go through an editing process. In that case, they should just be named "assetname_type"*.
 
 [<- Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/Audio-Bible) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page ->](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document)
