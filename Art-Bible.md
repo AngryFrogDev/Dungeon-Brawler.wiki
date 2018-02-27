@@ -44,10 +44,18 @@ Kawaks is the Emulator we will use when extracting sprites. The main reason of u
 ScreenGet is a complementary program we will use alongside Kawaks. It is useful to record the screen while performing animations because it automatically deletes redundant frames. 
 
 ### How to extract existing sprites from the original game?
+1. Open game with Kawaks
+2. IMPORTANT: Make sure Video-> Correct Full Screen Ratio is set to "Smaller Display" in order to get sprites without deformations.
+3. In Video-> Disable, Disable all layers needed to leave alone what is intended to extract. In our case, to extract the animation of a character, all layers must be disabled except "Sprite Layer 4".
+4. Now is the moment to turn on ScreenGet. While it is recording, perform whatever you want to export. 
+5. Finally, press "Save" and all the recorded frames will be saved, as separated images, in the same folder where the program is located. 
+6. Now just edit the image with Photoshop and we are done!
+
 ### How to create spritesheets?
 #### Sprite Distribution
+
 #### Exporting Format
-When a spritesheet is finished, it must be exported in PNG format keeping transparency. 
+When a spritesheet is finished, it must be exported in PNG format **keeping transparency**. 
 
 ### Naming Conventions
 In order to organize assets, they have to be named in a certain way depending, firt of all, on their type, and then, on their current status:
