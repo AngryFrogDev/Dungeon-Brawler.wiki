@@ -1,9 +1,10 @@
 ## Art Style
 ### Overall Mood Analysis
-When talking about the mood of the game, what **must** stand out is its old-fashioned style which immediately has to bring the player back to the arcade era. 
+When talking about the mood of the game, what **must** stand out is its old-fashioned style which immediately has to bring the player back to the arcade era. In order to do that, our intention is to keep as faithful to the original art style of Dungeons and Dragons: Shadow over Mystara as possible, which means that new art won't be required except in some specific cases:
+* **Assets are missing**: 
 
 ### References
-As stated above, our main intention is to keep ourselves as faithful to the original art style as we find it possible. Due to that, our major reference is, precisely, the original game, Dungeons and Dragons: Shadow over Mystara. 
+As stated above, our main intention is to use as many existing assets from the original game as we find it possible. Due to that, our major reference is, precisely, the original game, Dungeons and Dragons: Shadow over Mystara. 
 
 ![](https://i.imgur.com/2Ovf0QC.png)  ![](https://i.imgur.com/7tu2k0Y.png) 
 ![](https://i.imgur.com/XE4CU1f.png)  ![](https://i.imgur.com/s56bX2K.png)
