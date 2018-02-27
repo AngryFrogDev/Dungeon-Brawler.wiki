@@ -44,7 +44,9 @@ Kawaks is the Emulator we will use when extracting sprites. The main reason of u
 ScreenGet is a complementary program we will use alongside Kawaks. It is useful to record the screen while performing animations because it automatically deletes redundant frames. 
 
 ### How to extract existing sprites from the original game?
-### How to create character spritesheets?
+### How to create spritesheets?
+#### Format
+#### Sprite Distribution
 #### Limitations
 #### Exporting Format
 When a spritesheet is finished, it must be exported in PNG format keeping transparency. 
