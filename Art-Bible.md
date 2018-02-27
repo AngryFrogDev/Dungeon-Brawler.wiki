@@ -55,6 +55,7 @@ ScreenGet is a complementary program we will use alongside Kawaks. It is useful 
 ![](https://i.imgur.com/PQ3YwZe.png)
 
 Background color can be changed if it is similar to one in the sprite by going to *Video-> Set Background Color*.
+
 ![](https://i.imgur.com/1NEkroi.png)![](https://i.imgur.com/dgHMnL6.png)
 
 3. Now is the moment to turn on ScreenGet. While it is recording, perform whatever you want to export. 
