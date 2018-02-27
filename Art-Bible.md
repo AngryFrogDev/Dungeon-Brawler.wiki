@@ -49,9 +49,9 @@ When a spritesheet is finished, it must be exported in PNG format keeping transp
 
 #### Naming Conventions
 In order to organize assets, they have to be named in a certain way depending on their current status:
-* **W**ork **i**n **p**rogress: *assetname_WIP*.
-* Done but **y**et **t**o **r**evise: *assetname_YTR*.
-* **R**evised and **a**pproved: *assetname_RA*.
-* Revised but a **m**odification is **n**eeded: *assetname_MN*.
+* **W**ork **I**n **P**rogress: *assetname_WIP*.
+* Done but **Y**et **T**o **R**evise: *assetname_YTR*.
+* **R**evised and **A**pproved: *assetname_RA*.
+* Revised but a **M**odification is **N**eeded: *assetname_MN*.
 
 [<- Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/Audio-Bible) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page ->](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document)
