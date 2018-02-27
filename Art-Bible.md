@@ -1,6 +1,6 @@
 ## Art Style
 ### Overall Mood Analysis
-When talking about the mood of the game, what **must**
+When talking about the mood of the game, what **must** stand out is its old-fashioned style which immediately has to bring the player back to the arcade era. 
 
 ### References
 As stated above, our main intention is to keep ourselves as faithful to the original art style as we find it possible. Due to that, our major reference is, precisely, the original game, Dungeons and Dragons: Shadow over Mystara. 
