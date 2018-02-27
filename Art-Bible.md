@@ -49,11 +49,16 @@ When a spritesheet is finished, it must be exported in PNG format keeping transp
 
 #### Naming Conventions
 In order to organize assets, they have to be named in a certain way depending, firt of all, on their type, and then, on their current status*:
-* **W**ork **I**n **P**rogress: *assetname_spritsheet_WIP*.
-* Done but **Y**et **T**o **R**evise: *assetname_spritesheet_YTR*.
-* **R**evised and **A**pproved: *assetname_spritesheet_RA*.
-* Revised but a **M**odification is **N**eeded: *assetname_spritesheet_MN*.
 
-*Some assets, like Portraits, may not go through an editing process. In that case, they should just be named "assetname_type"*
+* Spritesheets
+** **W**ork **I**n **P**rogress: *assetname_spritsheet_WIP*.
+** Done but **Y**et **T**o **R**evise: *assetname_spritesheet_YTR*.
+** **R**evised and **A**pproved: *assetname_spritesheet_RA*.
+** Revised but a **M**odification is **N**eeded: *assetname_spritesheet_MN*.
+
+* Portraits
+* Stages
+
+*Some assets, like Portraits, may not go through an editing process. In that case, they should just be named "assetname_type"*.
 
 [<- Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/Audio-Bible) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page ->](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document)
