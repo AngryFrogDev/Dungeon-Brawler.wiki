@@ -1,6 +1,6 @@
-## References
 ## Art Style
 ### Overall Mood Analysis
+### References
 ### Character Art
 #### Proportions
 #### Posing
