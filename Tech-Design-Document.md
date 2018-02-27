@@ -82,10 +82,10 @@ Classes will be written following the **PascalCase** (Caps between words) style:
 class RyuCharacter;
 ```
 
-If the class is a module it must be prefixed with md_
+If the class is a module it must be prefixed with md
 
 ```c++
-class md_Window;
+class mdWindow;
 ```
 
 **Functions**
