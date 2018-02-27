@@ -2,6 +2,7 @@
 ### Overall Mood Analysis
 ### References
 As stated above, our main intention is to keep ourselves as faithful to the original art style as we find it possible. Due to that, our major reference is, precisely, the original game, Dungeons and Dragons: Shadow over Mystara. 
+
 ![](https://i.imgur.com/2Ovf0QC.png)  ![](https://i.imgur.com/7tu2k0Y.png) 
 ![](https://i.imgur.com/XE4CU1f.png)  ![](https://i.imgur.com/s56bX2K.png)
 
