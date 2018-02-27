@@ -57,7 +57,10 @@ In order to organize assets, they have to be named in a certain way depending, f
    - Revised but a **M**odification is **N**eeded: *assetname_spritesheet_MN*.
 
 * Portraits
+   - *assetname_portrait*.
+
 * Stages
+   - *assetname_stage*.
 
 *Some assets, like Portraits, may not go through an editing process. In that case, they should just be named "assetname_type"*.
 
