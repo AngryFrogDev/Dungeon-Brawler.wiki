@@ -53,7 +53,7 @@ ScreenGet is a complementary program we will use alongside Kawaks. It is useful 
 ![](https://i.imgur.com/xazVxFc.png)
 ![](https://i.imgur.com/PQ3YwZe.png)
 
-![](https://i.imgur.com/1NEkroi.png) ![](https://i.imgur.com/dgHMnL6.png)
+![](https://i.imgur.com/1NEkroi.png)![](https://i.imgur.com/dgHMnL6.png)
 
 3. Now is the moment to turn on ScreenGet. While it is recording, perform whatever you want to export. 
 4. Finally, press *"Save"* and all the recorded frames will be saved, as separated images, in the same folder where the Emulator is located. 
