@@ -21,6 +21,8 @@ As stated above, our main intention is to use as many existing assets from the o
 #### Time Period
 #### Climate
 ### Level of Detail
+#### What to detail?
+#### What **not** to detail?
 ### Scale
 ### Camera
 ### Color Palette
