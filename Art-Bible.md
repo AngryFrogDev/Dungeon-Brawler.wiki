@@ -29,8 +29,10 @@ As stated above, our main intention is to use as many existing assets from the o
 ## Technical Guidelines
 ### Tools
 #### Photoshop
-Photoshop is the main editing tool we will use during the project, as it's quite simple and accessible and all the members of the team are already 
+Photoshop is the main editing tool we will use during the project, as it's quite simple and accessible and all the members of the team are already familiar with it. 
+
 #### Kawaks
+Kawaks is the Emulator we will use when extracting sprites. The main reason of using it instead of more standarized Emulators, like MAME, is because Kawaks has the option to disable sprite layers one by one, which really speeds up the process. 
 #### ScreenGet
 ### How to extract existing sprites from the original game?
 ### How to create character spritesheets?
