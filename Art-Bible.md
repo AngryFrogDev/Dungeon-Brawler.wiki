@@ -49,7 +49,7 @@ ScreenGet is a complementary program we will use alongside Kawaks. It is useful 
 #### Exporting Format
 When a spritesheet is finished, it must be exported in PNG format keeping transparency. 
 
-#### Naming Conventions
+### Naming Conventions
 In order to organize assets, they have to be named in a certain way depending, firt of all, on their type, and then, on their current status:
 
 * Spritesheets
