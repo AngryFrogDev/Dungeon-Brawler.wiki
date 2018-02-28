@@ -32,9 +32,9 @@ Characters are placed in a 2D environment facing each other. However, the player
 
 ![](https://i.imgur.com/mjcZbMl.png)
 
-*Super Metroid* How it **SHOULD NOT** be seen. 
+*Super Metroid.* How it **SHOULD NOT** be seen. 
 ![](https://i.imgur.com/l3Ujk9v.jpg)
-*Street Fighter V* How it **SHOULD** be seen.
+*Street Fighter V.* How it **SHOULD** be seen.
 
 #### In-game Sprites
 ### Atmosphere/Environment
