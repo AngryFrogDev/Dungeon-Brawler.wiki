@@ -18,11 +18,14 @@ As stated above, our main intention is to use as many existing assets from the o
 #### Posing
 #### In-game Sprites
 ### Atmosphere/Environment
-#### Time Period
-#### Climate
 ### Level of Detail
 #### What to detail?
+As players have to be more focused on the opponent's moves rather than on their own ones, characters must have clear and defined shapes to distinguish as fast as possible each action. Taking that into account, what required more level of detail is the shape and silhouette of a character. 
+
 #### What not to detail?
+On the other hand, it is not required that characters have so much detail on their sprites, as players' attention will be centered in the action. 
+
+ 
 ### Scale
 ### Camera
 ### Color Palette
