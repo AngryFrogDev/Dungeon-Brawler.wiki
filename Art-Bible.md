@@ -15,6 +15,15 @@ As stated above, our main intention is to use as many existing assets from the o
 
 ### Character Art
 #### Proportions
+Character proportions are fairly realistic, however, there are some considerations and relations to take into account if new characters were added:
+   - Male characters are generally quite bulky and heavy-looking.  
+  ![](https://i.imgur.com/teXR8Vw.png)
+
+
+   - Female characters, on the other hand, are generally lighter and slimmer. 
+
+  ![](https://i.imgur.com/p9D4RIi.png)
+
 #### Posing
 #### In-game Sprites
 ### Atmosphere/Environment
@@ -36,6 +45,8 @@ On the other hand, it is not required for characters to have so much detail on t
  
 ### Scale
 ### Camera
+
+
 ### Color Palette
 #### Main color palette
 #### Secondary color palette
