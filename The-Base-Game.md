@@ -2,11 +2,13 @@
 
 Dungeons and Dragons: Shadow Over Mystara, belongs to the beat em up genre. This type of games consist in the player controlling one main character that has to engage in hand to hand combat with several enemies at the same time. The depth of movement (being able to move back, forward, up down and jump, with a simulated 3D) its a feature of most beat em ups, but is not essential for a game to belong to the genre. The main character is overpowered in comparison to the enemies, being able to perform unescapable move combinations and grab different weapons (from pipes to flamethrowers). Normally the controls consist of one or two attack buttons a jump button and an extra button that serves different purposes depending on the game. For example, in Shadow over mystara, this extra button allows the player to use the equipped item.
 
-![](https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/Kung-fu-master-screenshot.png)
+![](https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/Shadows-over-mystara-screenshot.jpg)
+
 The first beat em up to ever come out was Kung Fu Master, in 1984, but the genre was popularized by Double Dragon in 1987. It was a big part of the arcades during the final years of the 80s and during the 90s, with titles such as Final Fight, Battletoads, TMNT 4: Turtles in Time, Golden Axe… Nowadays it is less popular than it used to be, as it has evolved into the Hack and Slash genre, which is similar to the beat em up premise but with 3D gameplay. However, titles like Castle Crashers, Mother Russia Bleeds or Scott Pilgrim vs the world keep the genre alive. 
 
 ![](https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/Kung-fu-master-screenshot.png)
-![](https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/Turtles-in-time-screenshot.png)
+![](https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/Turtles-in-time-screenshot.jpg)
+
 In comparison to other games of the genre, Dungeons and Dragons: Shadow over mystara is a really complex game, not only because of the basic fighting gameplay, which presents the player with a wider movelist than most games of the same genre, but also because of the many subsystems, such as inventory, decision making, buying items and equipment, along with special parts in which the gameplay is drastically changed, for example in the part where player has to sail through a river avoiding obstacles.
 
 The game’s market positioning is mainly due to the extra layer of complexity previously explained and the theme of the game, which attracts fans of the Medieval Fantasy and classic role playing games, looking for a fast paced experience along some friends.
