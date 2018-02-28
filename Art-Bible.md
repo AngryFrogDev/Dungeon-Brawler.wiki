@@ -24,6 +24,9 @@ Character proportions are fairly realistic, however, there are some consideratio
 
   ![](https://i.imgur.com/p9D4RIi.png)
 
+
+**REMINDER:** These are just general ideas, they do not have to be followed strictly under any circumstance. In some cases, character designs may break these guides because of the nature of the character. An example of this case would be the Wizard, who does not share the proportions of the rest of male characters.
+
 #### Posing
 #### In-game Sprites
 ### Atmosphere/Environment
