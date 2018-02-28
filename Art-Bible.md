@@ -28,13 +28,17 @@ Character proportions are fairly realistic, however, there are some consideratio
 **REMINDER:** These are just general ideas, they do not have to be followed strictly under any circumstance. In some cases, character designs may break these guides because of the nature of the character. An example of this case would be the Wizard, who does not share the proportions of the rest of male characters.
 
 #### Posing
-Characters are placed in a 2D environment facing each other. However, the player doesn't have to see the side of the character, but the character placed in a 3/4 perspective. This is the most common way on placing characters in 2D fighting games. 
+Characters are placed in a 2D environment facing each other. However, the player doesn't have to see the side of the character, but the character placed in a 3/4 perspective. This is the most common way to place characters in 2D fighting games. 
 
 ![](https://i.imgur.com/mjcZbMl.png)
+
 *Super Metroid.* How it **SHOULD NOT** be seen. 
 
 ![](https://i.imgur.com/l3Ujk9v.jpg)
+
 *Street Fighter V.* How it **SHOULD** be seen.
+
+
 
 #### In-game Sprites
 ### Atmosphere/Environment
@@ -56,7 +60,6 @@ On the other hand, it is not required for characters to have so much detail on t
  
 ### Scale
 ### Camera
-
 
 ### Color Palette
 #### Main color palette
