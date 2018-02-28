@@ -31,6 +31,8 @@ Character proportions are fairly realistic, however, there are some consideratio
 Characters are placed in a 2D environment facing each other. However, the player doesn't have to see the side of the character, but the character placed in a 3/4 perspective. This is the most common way on placing characters in 2D fighting games. 
 
 ![](https://i.imgur.com/l3Ujk9v.jpg)
+*Super Metroid*
+![](https://i.imgur.com/l3Ujk9v.jpg)
 *Street Fighter V*
 
 #### In-game Sprites
