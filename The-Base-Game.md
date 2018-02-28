@@ -2,7 +2,7 @@
 
 Dungeons and Dragons: Shadow Over Mystara, belongs to the beat em up genre. This type of games consist in the player controlling one main character that has to engage in hand to hand combat with several enemies at the same time. The depth of movement (being able to move back, forward, up down and jump, with a simulated 3D) its a feature of most beat em ups, but is not essential for a game to belong to the genre. The main character is overpowered in comparison to the enemies, being able to perform unescapable move combinations and grab different weapons (from pipes to flamethrowers). Normally the controls consist of one or two attack buttons a jump button and an extra button that serves different purposes depending on the game. For example, in Shadow over mystara, this extra button allows the player to use the equipped item.
 
-![](https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/Shadows-over-mystara-screenshot.jpg)
+![](https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/Shadow%20over%20mystara%20screenshot.jpg)
 
 The first beat em up to ever come out was Kung Fu Master, in 1984, but the genre was popularized by Double Dragon in 1987. It was a big part of the arcades during the final years of the 80s and during the 90s, with titles such as Final Fight, Battletoads, TMNT 4: Turtles in Time, Golden Axe… Nowadays it is less popular than it used to be, as it has evolved into the Hack and Slash genre, which is similar to the beat em up premise but with 3D gameplay. However, titles like Castle Crashers, Mother Russia Bleeds or Scott Pilgrim vs the world keep the genre alive. 
 
