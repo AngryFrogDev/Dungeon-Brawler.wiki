@@ -31,6 +31,8 @@ As players have to be more focused on the opponent's moves rather than on their 
 On the other hand, it is not required for characters to have so much detail on their sprites, as players' attention will be centered in the action of the combat. 
 
 ![](https://i.imgur.com/DUv6O5s.png)
+
+*Characters' faces are really undetailed but it does not affect gameplay in any way.*
  
 ### Scale
 ### Camera
