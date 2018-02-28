@@ -22,9 +22,15 @@ As stated above, our main intention is to use as many existing assets from the o
 #### What to detail?
 As players have to be more focused on the opponent's moves rather than on their own ones, characters must have clear and defined shapes to distinguish as fast as possible each action. Taking that into account, what required more level of detail is the shape and silhouette of a character. 
 
+![](https://i.imgur.com/MW5Rb1b.png)
+![](https://i.imgur.com/aXe17DY.png)
+
+*In this two sprites, the shape is clearly detailed to express the motion.*
+
 #### What not to detail?
 On the other hand, it is not required for characters to have so much detail on their sprites, as players' attention will be centered in the action of the combat. 
 
+![](https://i.imgur.com/DUv6O5s.png)
  
 ### Scale
 ### Camera
