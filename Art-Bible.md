@@ -49,7 +49,7 @@ As players have to be more focused on the opponent's moves rather than on their 
 ![](https://i.imgur.com/MW5Rb1b.png)
 ![](https://i.imgur.com/aXe17DY.png)
 
-*In this two sprites, the shape is clearly detailed to express the motion.*
+*In these two sprites, the shape is clearly detailed to express the motion.*
 
 #### What not to detail?
 On the other hand, it is not required for characters to have so much detail on their sprites, as players' attention will be centered in the action of the combat. 
