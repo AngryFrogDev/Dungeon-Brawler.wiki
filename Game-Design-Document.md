@@ -374,6 +374,7 @@ FRAMEDATA TABLE
 **Standing special 1, Fetch it:** A knife is thrown in the air, which follows a narrow parabolic trajectory. It is a useful tool to pressure, as the rogue can keep attacking but the opponent while he has to mind that the knife is falling.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Rekka.png)
+
 **Standing special 2, Sword dance:** This is a Rekka move, which consists of 3 different consecutive strikes. The player has to press the special button again in order to do the next phase of the chain.
 
 The first part is similar to the standing heavy attack, but it moves the Rogue a bit forward. The second part is a overhead move, and the third one is a powerful kick that knocks down the opponent. This moves should be able to naturally combo. 
@@ -384,6 +385,7 @@ Last but not least, the player can cancel any of the Rekka part into any other o
 **Crouching special 1, Roll:** An evasive maneuver forward which is invincible but doesn’t do any damage.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cross_kick.png)
+
 **Crouching special 2, Cross kick:** A grounded dash in which at the end of it the rogue performs a kick. If it has crossed the opponent, the kick will be directed towards the opponent anyways.
 
 **Jumping special 1, Arrow shot:** An arrow shot that travels diagonally with a wide angle respect to the ground. If thrown from the maximum height, the rogue should be able to airdash after it  “Still has to be ripped off”
