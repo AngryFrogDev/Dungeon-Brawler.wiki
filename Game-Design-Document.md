@@ -174,46 +174,47 @@ There are two types of items, the general ones, which can be used by any charact
 Since matches are best of 5 based, the maximum amount of items a character can get per match will be 5. Before every round, the player will be able to pick one object. The first and fourth objects picked will be special ones, and the rest of them general ones. Here’s a scheme:
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/25.png?raw=true" width = "700" height = "200" alt="Error loading img"><br>
 ### 8.1. General Items
-
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/26.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Gauntlets of power:** +2 STR. **Description:** This gauntlets sure give power.
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/27.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Boots of speed:** +2 DEX. **Description:** If they have wings, they must be fast.
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/28.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Ring of protection:** +2 CON. **Description:** Not sure ‘bout how a ring can protect me, but I’ll take it.
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/29.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Igneous ring of wisdom:** +2 INT. **Description:** It kinda hurts, but you get used to it.
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/30.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Flame shield:** +1 CON, +1 STR. **Description:** The inscription says: @#$%!
-
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/31.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Bottle of Efreet:** +1 CON, +1 INT. **Description:** A bottle from Efreet.
 ### 8.2. Special Items
 Every character has three special items: a helm, a chest piece of armor and a weapon. Weapons can only be equipped in 2vs2 matches, since they interact with the swap mechanic.
 ### 8.2.1. Warrior Items
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/32.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Plate helm:** Allows you to cancel your divekick by pressing the Special Button again.
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/33.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
 **Plate armor:** You can now control your direction while using your bladestorm.
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/34.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **The dragon Slayer:** Thirst for blood also forces both enemies’ swap ability to go on cooldown.
 ### 8.2.2. Mage Items
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/36.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Wizard hat:** +25% of speed to Fireball.
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/37.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
 **Mage robe:** Increases melee attacks’ range. (To do so, particles are added at the end of the mage’s staff).
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/38.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Elemental staff:** After swapping, the mage casts an air shield that protects him from any harm during the duration of the swap recovery.
 ### 8.2.1. Rogue Items
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/39.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Thief hood:** After using Airdash backwards, gain 1 second of invisibility.
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/40.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
 **Leather cloak:** Grants +1 DEX for 1 second after using Roll.
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/41.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Storm dagger:** Upon swapping, stabs forward, dealing moderate damage and causing a hitstun equal to the swap recovery time.
 ### 8.2.1. Paladin Items
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/42.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Holy crown:** Each individual heal or shield also heals for a small extra amount.
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/43.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
 **Mail armor:** Grants extra super points upon being hit. Effect reduced if the attack is blocked or parried.
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/44.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Purifying mace:** Swapping grants a quickly decaying shield to you and your ally.
 ## 9. Scenarios & environmental obstacles
 
