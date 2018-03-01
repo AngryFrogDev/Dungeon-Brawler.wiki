@@ -349,7 +349,7 @@ Life: 3
 **Jumping light attack:**
  <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/62.png?raw=true" width = "130" height = "75" alt="Error loading img"><br>
 **Jumping heavy attack:** 
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/.png?raw=true" width = "50" height = "110" alt="Error loading img"><br>63
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/63.png?raw=true" width = "50" height = "110" alt="Error loading img"><br>
 
 FRAMEDATA TABLE
 
