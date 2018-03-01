@@ -217,25 +217,22 @@ Every character has three special items: a helm, a chest piece of armor and a we
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/43.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Purifying mace:** Swapping grants a quickly decaying shield to you and your ally.
 ## 9. Scenarios & environmental obstacles
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/44.png?raw=true" width = "610" height = "350" alt="Error loading img"><br>
 Players will be able to choose between different scenarios. Each scenario will have a certain type of obstacle. Obstacles will give a specific hint before appearing, and they will deal damage, as well as knocking the player’s character up, if they are not dodged. This will provide dynamism to matches.
 
 Here is a list of the different available scenarios and a description of their respective obstacles:
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/45.png?raw=true" width = "300" height = "225" alt="Error loading img"><br>
 **Name:**
 Village
 **Obstacle:**
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/46.png?raw=true" width = "250" height = "250" alt="Error loading img"><br>
 Goblin carriage. There will be a horn sound queue, and the lane where it will appear will turn darker. The carriage will then burst in and players will have to jump over it.
-
-
-
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/47.png?raw=true" width = "350" height = "200" alt="Error loading img"><br>
 **Name:**
 Land of Death
 **Obstacle:**
 Lightnings. There will be a visual queue (some bursts of light, for example) in the place where they will fall. They have a narrow hurtbox but are faster and more likely to appear.
-
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/48.png?raw=true" width = "350" height = "250" alt="Error loading img"><br>
 **Name:**
 Synn’s dungeon
 **Obstacle:**
@@ -288,25 +285,18 @@ Life: 4
 ### 10.2.2. Basic attacks
 
 **Standing light attack: **
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/49.png?raw=true" width = "120" height = "80" alt="Error loading img"><br>
 **Standing heavy attack:**
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/50.png?raw=true" width = "150" height = "100" alt="Error loading img"><br>
 **Crouching light attack:** “Yet to decide/ make”
 **Crouching heavy attack: **
-
-
-
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/60.png?raw=true" width = "110" height = "70" alt="Error loading img"><br>
 **Jumping light attack: **
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/61.png?raw=true" width = "110" height = "60" alt="Error loading img"><br>
 **Jumping heavy attack: **
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/62.png?raw=true" width = "120" height = "40" alt="Error loading img"><br>
 
-
- 
-
-
-FRA,ED
-
+FRAMEDATA TABLE
 
 10.2.2. Special moves
 
