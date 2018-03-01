@@ -137,13 +137,22 @@ All variables must be initialized unless there is a **very strong** reason not t
 ## Comments
 Code should be written **focusing on making it easy to understand** without the need of comments. Nevertheless, **comments are always helpful** and is it advised to use them to clarify or explain as much as needed. It is recommended to **use them in the header** of functions as the comment will be displayed when hovering over the function in visual studio.
 
+Comments should be either **above** or **next** to the line that wants to be commented and using the _//_ method.
+
+```c++
+//This is a valid comment
+void mdExampleModule::exampleFunction (void example_input) {
+    [...] //This is also a valid comment
+}
+```
+
 ## Braces
 Opening braces must go in the same line than the function/loop/conditional and closing braces must be placed in a new line.
 
 ```c++
 void mdExampleModule::exampleFunction (void example_input) {
     [...]
-
+}
 ```
 
 [<- Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/Art-Bible) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page ->](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan)
