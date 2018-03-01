@@ -14,7 +14,7 @@ As stated above, our main intention is to use as many existing assets from the [
 ![](https://i.imgur.com/XE4CU1f.png)  ![](https://i.imgur.com/s56bX2K.png)
 
 ## Character Art
-### Character creation pipelines
+### Character creation pipeline
 When creating original art, the process that has to be followed is the following: 
 ![](https://i.imgur.com/RhSGMM0.png)
 *Character creation flowchart*
