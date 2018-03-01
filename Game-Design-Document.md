@@ -292,8 +292,9 @@ Jump arc: Wide
 Life: 4
 ### 10.2.2. Basic attacks
 
-**Standing light attack:**
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/49.png?raw=true" width = "120" height = "80" alt="Error loading img"><br>
+**Standing light attack.**
+
 **Standing heavy attack:**
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/50.png?raw=true" width = "150" height = "100" alt="Error loading img"><br>
 **Crouching light attack:** “Yet to decide/ make”
