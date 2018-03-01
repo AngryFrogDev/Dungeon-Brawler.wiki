@@ -155,4 +155,17 @@ void mdExampleModule::exampleFunction (void example_input) {
 }
 ```
 
+## Branching policy
+We will be following the [Gitflow](https://nvie.com/posts/a-successful-git-branching-model/) workflow in terms of maintaining our repository, with a few modifications. This means we will have two main types of branches:
+
+### The main branches
+The repository will pivot on two branches that will never be deleted or merged into another branch:
+* **master**
+* **develop**
+
+The **master** branch must reflect a _production ready_ state, meaning all pushes to the **master** branch can and will result in a release.
+
+The **develop** branch will contain the latest delivered development changes _for the next release_.
+
+
 [<- Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/Art-Bible) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page ->](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan)
