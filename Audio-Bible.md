@@ -20,3 +20,35 @@ Swap | Feedback
 Jump | Feedback
 Attack blocked | Feedback
 
+## Audio description
+
+Start screen music will be similar to the arcade games’ one.
+
+Fight music references:
+Ryu Theme (Street Fighter II): https://www.youtube.com/watch?v=hO7JEqIPQv0
+Ken Theme (Street Fighter II): https://www.youtube.com/watch?v=-14W5XTqL5U
+Easy to loop and difficult to be distracted by it.
+
+Pause music can be a version of the fight music but with lowered volume or a different version of
+this one with less instruments.
+
+After fight screen music will be similar to arcade games’ score screen.
+
+Selection sound will be applied when moving the selection cursor from a choice to another.
+
+Confirm selection sound will be applied when pressing action button over a selected option.
+
+Pause menu in / out will be applied when pausing and resuming the game.
+
+Events on scene sounds will be the different sounds that can be applied to the events that are
+taking place in the scene but are not related to the playable characters. For instance a dragon
+flying in the background or this same dragon spitting fire.
+
+Attack sounds will be applied to give feedback to the characters actions. Each character will have
+his own sounds depending on the abilities they have.
+
+Swap sound will be applied when two characters swap their position.
+
+Attack blocked FeedbackJump sound will be applied when a character jumps.
+
+Attack blocked sound will be applied when a character blocks an enemy attack.
