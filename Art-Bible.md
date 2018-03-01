@@ -23,7 +23,7 @@ When creating original art, the process that has to be followed is the following
 
 **2. Idea Refinement:** In this step, the viability and compatibility with the project of the previously gathered ideas is analyzed. It is in this step when ideas are first discarded. 
 
-**3. Concept Art:** Ideas are explored by concept artists by creating design iterations until a certain result is achieved. 
+**3. Concept Art:** Ideas are explored by concept artists by creating design iterations until a result that *could* satisfy the requirements of the project is achieved.
 
 **4. Revision:** Concept Art created is revised by the Lead Artist. If it fits with the requirements of the art of the project, it is ready to be implemented. If not, there could be two different flows to follow:
    - If the problem with the Concept is because of the base idea, we should return to the Brainstorming step wether to gather new ideas or to recover ideas that were not developed. This should just be considered after several failures with the results of the concept, as it basically means to start from the very beginning again. 
