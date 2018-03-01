@@ -120,10 +120,11 @@ The super gauge is a bar filled by both attacking and being attacked. If an atta
 ### 6.6. Moves
 We will now describe all the non-basic movement actions. Most of them consist of attacks that harm the player, but they can also have other purposes.
 ### 6.6.1. Basic attacks
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/19.png?raw=true" width = "690" height = "390" alt="Error loading img"><br>
 Basic attacks have no special properties. They usually consist of punches, kicks and weapon strikes. The player can execute either light or heavy basic attacks; heavier attacks being slower, wider, dealing more damage and having a longer hitstun (more on that later), and lighter attacks being faster but narrower, dealing a lower amount of damage and having a shorter hitstun. In our game, attacks change depending on the characters’ state (idling, jumping or crouching). Considering each character has a heavy and a light attack, this gives us a total of 6 basic attacks per character. 
 
 Regardless of being heavy or light, all attacks share the same properties: 
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/20.png?raw=true" width = "190" height = "120" alt="Error loading img"><br>
 **Startup:** Amount of frames in which the attack comes out once the player executes it.
 **Active frames:** Amount of frames in which the attack’s hitbox remains active.
 **Hitstun:** Amount of frames in which the opponent can’t move if they got hit.
@@ -147,7 +148,7 @@ They share some properties with Basic Attacks, but since they are so unique ther
 Grabs are close range attacks that can not be blocked. Their main purpose is to be able to punish opponents who use block too much. They always knock the enemy down, but their recovery prevent the player from being able to attack while the enemy is airborne.
 
 ### 6.6.4. Super
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/21.png?raw=true" width = "560" height = "320" alt="Error loading img"><br>
 Supers can only performed when the super gauge is filled. They are really powerful moves, and every character has its own.
 ### 6.7. Canceling
 Canceling means starting a move during the recovery time of another one (if it’s an attack, it must have connected first, even if it has been blocked), resulting on the recovery animation of the previous one getting skipped.
@@ -155,23 +156,23 @@ Not all moves are cancelable, though. All basic attacks can be canceled into spe
 
 This can lead to unavoidable combinations of attacks or other strategies.
 ### 6.8. Swapping
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/22.png?raw=true" width = "130" height = "100" alt="Error loading img"><br>
 This mechanic is only available in 2vs2 matches. It has an individual cooldown (CD). When activated, if none of the team players are being attacked and the ability is out of CD, the user switches positions with their teammate. The ability then goes on cooldown only for the player who used it, so the partners’ is still available (assuming they hadn't used it).
 Characters perform a taunt upon swapping, leaving them vulnerable for a short while. Some characters have special items that improve their taunts, giving them special properties.
 ## 7. Stats
-
 Each character has certain base stats, and can be equipped with different items, empowering them.
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/23.png?raw=true" width = "250" height = "250" alt="Error loading img"><br>
 There are 4 different stats:
-
 Strength (STR): Increases melee attacks’ damage.
 Constitution (CON): Decreases damage taken.
 Dexterity (DEX): Increases movement speed.
 Intelligence (INT): Increases damage with projectiles and healing/shielding.
 
 ## 8. Items
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/24.png?raw=true" width = "530" height = "320" alt="Error loading img"><br>
 There are two types of items, the general ones, which can be used by any character, and the special ones, which are character-specific.
 Since matches are best of 5 based, the maximum amount of items a character can get per match will be 5. Before every round, the player will be able to pick one object. The first and fourth objects picked will be special ones, and the rest of them general ones. Here’s a scheme:
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/25.png?raw=true" width = "700" height = "200" alt="Error loading img"><br>
 ### 8.1. General Items
 
 
