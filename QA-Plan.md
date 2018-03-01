@@ -4,4 +4,4 @@
 
 ## QA Testing Plan
 
-![QA_Plan](images/wiki/ QA plan.png)
+![QA_Plan](images/wiki / QA_plan.png)
