@@ -26,7 +26,7 @@ When creating original art, the process that has to be followed is the following
 **3. Concept Art:** Ideas are explored by concept artists by creating design iterations until a result that *could* satisfy the requirements of the project is achieved.
 
 **4. Revision:** Concept Art created is revised by the Lead Artist. If it fits with the requirements of the art of the project, it is ready to be implemented. If not, there could be two different flows to follow:
-   - If the problem with the Concept is because of the base idea, we should return to the Brainstorming step wether to gather new ideas or to recover ideas that were not developed. This should just be considered after several failures with the results of the concept, as it basically means to start from the very beginning again. 
+   - If the problem with the Concept is because of the base idea, we should return to the Brainstorming step, wether to gather new ideas, or to recover ideas that were not developed. This should just be considered after several failures with the results of the concept, as it basically means to start from the very beginning again. 
    - If the problem is just with the final result of the Concept step, we should just return to the Concept step and iterate again. 
 
 ### Proportions
@@ -73,7 +73,9 @@ Secondary color palettes are created basically by modifying the original sprite 
 *NOTE: At the moment, we have just created a single secondary color palette. However, if it is needed, more will be added in the future.*
 
 ## Atmosphere/Environment
-The setting of the game is a fantasy-medieval world. Knowing that, the stages should keep this fantasy feeling that the base game has.
+- Keep Fantasy-medieval feeling and style
+- Stages have to be wide, as there can be up to four players in the same stage.
+
 ## Level of Detail
 ### What to detail?
 As players have to be more focused on the opponent's moves rather than on their own ones, characters must have clear and defined shapes to distinguish as fast as possible each action. Taking that into account, what required more level of detail is the shape and silhouette of a character. 
