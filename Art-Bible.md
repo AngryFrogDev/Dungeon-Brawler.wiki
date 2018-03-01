@@ -91,6 +91,7 @@ Secondary color palettes are created basically by modifying the original sprite 
 
 *Secondary palette of the playable characters. From left to right: Warrior, Rogue, Mage and Paladin*
 
+*NOTE: At the moment, we have just created a single secondary color palette. However, if it is needed, more will be added in the future.*
 # **Technical Guidelines**
 ### Tools
 #### Photoshop
