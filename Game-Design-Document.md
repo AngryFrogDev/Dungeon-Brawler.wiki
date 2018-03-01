@@ -2,8 +2,420 @@
 ## Fighting game design document (for PC)
 
 By Genís Bayó and Lucas García
-![](https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/1.png)
-![](https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/2.png)
+
+## 1. Introduction
+### 1.1. What
+Our goal is to create a fighting game based, in some way, on the arcade game Dungeons and Dragons: Shadow over Mystara. We will use its art and ambientation to provide a gameplay experience that reminds of the legendary role-playing game Dungeons and Dragons.
+
+### 1.2. Why
+We want to make a fun, dynamic and fast paced game that you can play with your friends, while beating the hell up of them and showcasing your skills, which screams... “Fighting game!”. To make it unique, though, we also wanted to make it accessible to newcomers, and expand the maximum amount of simultaneous players to 4, while keeping the iconic 1vs1 combat of the genre, which screams... “learn to count!”; and brings us to our next point.
+### 1.3. How
+There already exist games that incorporate different characters in a fighting-based 1vs1 combat through an intervention system, such as Skullgirls, in which the player can choose up to two extra characters for the match and switch between them or make them interfere momentarily during the main fight. Some games, like Blade and Soul, take this mechanic one step further, and bring it to the online multiplayer scene, supporting from four to six players (2vs2 or 3vs3) in the so-called tag matches.
+
+Our game’s 2vs2 mode will work as follows: there will be two simultaneous 1vs1 combats in two lanes (the upper one and the bottom one), one above the other, and the players will be able to swap with their teammate in order to switch opponents as well.
+
+In the picture, for instance, the dwarf and fighter would be fighting at the top, and the mage and rogue at the bottom. Swapping would be the only way to interfere in the other fight.
+## 2. Game Pillars
+### 2.1. Combat
+Every single mechanic must be cohesive with the rest in order to provide the best possible combat experience.
+### 2.2. Accessibility
+Our game must be accessible and simple enough to allow four drunk dudes who want to have a little bit of fun have some interesting matches.
+### 2.3. Coordination
+We want to encourage players to use our very distinctive mechanics and have fun with them, so mechanics related to 2vs2 encounters must feel rewarding and relevant.
+## 3. References
+**Street Fighter 2.** A tree can’t grow without roots. We will keep in mind this classic game in order to develop our very own character mechanics and movesets.
+
+**Blade & Soul.** Even when we are talking about a 3D action-based MMORPG, Blade & Soul has what probably is the closest instance of the 2vs2 mode we aim to achieve, bringing tag mode to the multiplayer scene.
+
+**Battlerite.** Thanks to its upgrading mechanic, each Battlerite round feels different and fresh. We will use an item-based system inspired on Battlerite’s, so that our game provides the same feel to our players.
+## 3. World and story
+It’s been a hell of a ride. Mercenaries, monsters, smelly tavern fights, poorly rewarded quests… everything just to get to this goddamn treasure. Oh, and save the world from a basically inevitable destruction, of course! The only thing between you and your objectives are Synn, lord of the dragons, and this two dudes who dare to claim sharing your same goals. Show them who are the real bosses here!
+## 4. Characters
+### 4.1. The Warrior
+It’s been three days since the war started. The battlefield is covered in blood, and not even the slightest piece of land is safe from holding a knight’s dead body.
+
+The thrill of battle is kept alive by the unmistakable sound of blades clashing in the frenzy of combat. Of a combat. Of a man. Of a hero.
+The last few standing forces attack coordinately, to set the slaughter into an end. One firm, blunt blow of a sword devastates the attackers, and they all fall against the ground, as their lives slowly perish away.
+
+The warrior, covered in blood, falls on his knees. He can’t help to notice the boiling-red river of blood that stands in front of him, feeding off the soldiers from both factions.
+One of them manages to whisper a last breath of words.
+
+-Why did you not succumb?
+The warrior, about to lose consciousness, mumbles:
+-For honor…- he thrusts his sword into the blood river, as he leans on it.
+-And glory.
+
+### 4.2. The Mage
+I was eleven years old. My sister and I were harvesting the few vegetables that had managed to grow that year when the orcs arrived. There were dozens of them, and they were armed and hungry.
+Everyone started panicking. I ran as fast as I could, while holding my sister’s hand, but she was too slow. An orc who was riding a huge boar grabbed her by her leg. My sister, who still had her sickle, stabbed the orc’s abdomen with it, who immediately let her go, making her roll on the floor for several meters before stopping, unconscious. The orc was furious.
+He dismounted, and approached my sister. He then raised his axe, and right when he was going to deal the killing blow… he was pierced by a lightning.
+The sky was clear. There wasn’t a single lonely cloud; it hadn’t rained for months. But there it was. An orc being struck by a lightning. More of them were coming. As I started running towards my sister, I hit something. An invisible wall, that didn’t let me advance. I looked around, and every single villager was covered in what seemed to be some sort of wind barrier. Then, he appeared, out of nowhere. He was wearing quirky robes, and a huge hat. He walked up to the middle of the village, drawing attention from all the orcs, who immediately started charging against him. He raised his arms, and whispered something. The last thing I remember was seeing a rain of igneous rocks, falling from the sky and slaughtering the orc tribe.
+
+The next day, the mysterious mage summoned rain, and our vegetation magically grew, healthier and stronger than ever. We offered him all the rewards we could afford, but he only accepted an old book one of the villagers’ family had had for hundreds of years. Then, just as he appeared, he vanished.
+### 4.3. The Rogue
+It's a cold night in the forest. All anyone can hear are the slight, quiet whistlings of the tree leaves dancing to a calm, sweet breeze, and the hushed murmurs of a group of mercenaries, conversing around a bonfire about what they will spend their generous reward on after they successfully escort the suspicious, but nevertheless wealthy dealer.
+
+One of them stands up, it's time to guard shift. He then walks all the way to the back of the carriage, but his fellow is not there. It's too dark to see anything... anything except for a dim light he can't help to notice. It's coming from the chariot, where the priceless mercancy is supposed to be. He checks his surroundings, nothing. No one is there. Driven by curiosity, he carefully proceeds to open the curtain; just to reveal the lying corpses of the dealer and his partner.
+Bewildered, he runs back to the bonfire, to alarm the other mercenaries... but no one is there. The last thing he sees is a blurred shadow, and the last thing he hears is the slight, quiet whistling of a knife’s blade.
+### 4.4. The Paladin
+
+The baby is crying, and the whole village is on fire. The baby is crying, but his mother isn’t moving.
+
+One of the pirates finds him.
+-Check this out guys! Looks like I found a new lil’ pal here! ...What’s up with all that noise up there?
+With the baby on his arms, he goes upstairs. As he peeks through the door, he sees a bloodcurdling figure, so big it looks like a bear, surrounded by four fellow tripulants, and holding a mace of the size of a cannonball. Before he can say anything, he feels an oppression on his chest. The huge beast is looking at him with ferocious eyes.
+As he tries to draw his gun, the beast rapidly reacts. With a faster swing that what anyone would have expected, it takes down two of the pirates. It slams it against the floor, causing the other two to fall down. The pirate has now his gun in hand. Stunned, he desperately shoots. The bullet hits, but the beast still stands. The pirate takes a closer look, and sees how the monstrous man has what seem to be bullet wounds and saber slashes all over his body. With the baby still in his left hand, he starts running. He has to run. What is this monster?
+He goes back downstairs. He’s almost there, the door’s still open. He gets one feet out of the humble house, as he smiles... but he falls flat. The mace makes a tremulous noise as it crashes against the floor.
+
+The paladin goes downstairs, and picks the baby up, who’s crying got even louder with the sound the mace made. He puts him back in the cradle, and kneels in front of his mother’s dead body.
+After a blinding flash of light, the baby stops crying.
+-What’s wrong, sweetheart? She says.
+## 5. Rules
+### 5.1. 1vs1 combat
+
+This is the only kind of combat our game will dispose of. Players will confront each other in one-on-one duels until someone’s Health Points (HP) reach 0 or a certain time limit is exceeded.
+### 5.2. 1vs1 matches
+1vs1 matches will be best of 5 based. Whichever player first extinguishes their opponent’s HP, or the healthier one after the time ends, wins the round. Whoever wins 3 rounds, wins the encounter. If both players’ HP reach 0, it results into a tie, and they both get a round. If both players win 3 rounds due to a tie, they fight again until someone wins a round and, therefore, the match.
+
+Both players can pick the same character.
+### 5.3. 2vs2 matches
+2vs2 matches will be best of 5 based as well, but rounds won’t be over until at least one player has lost all their HP. If the time limit is exceeded, players enter the overtime phase, in which they progressively get stronger (by getting their stats increased, more on that later), up to a healthy limit, just to speed up the match.
+Regarding ties, same rules from 1vs1 matches apply.
+
+Each team has to pick two different characters, but both teams can have the same ones.
+## 6. General mechanics
+### 6.1. Basic movement
+
+The player will be able to move left, right, crouch and jump (backwards, upwards or forward). Characters are unable to move while crouching, but they still can block and attack.
+
+### 6.2 Character orientation
+Characters will always face their opponent, which means that their front and back “sides” constantly change depending on their position.
+Moves are always directed towards the direction the character is facing.
+
+
+
+
+### 6.3 Blocking
+Blocking is performed by moving back (standing block) or down + back (crouching block) while an attack is being performed at a certain distance.
+
+Some attacks must be blocked either while standing (overheads) or crouching (lows), and some of them can be blocked either way (mids). If an attack is blocked, it deals considerably reduced damage.
+### 6.4 Knockdown
+
+When a character is knocked down, he first remains in the air, in a state where he still can be hit (juggle state). If, while in juggle state, the character is attacked, it leaves juggle state. If it hits the ground, it remains laying there for a moment and then stands up, being unable to neither attack nor be attacked.
+
+### 6.5 Super gauge
+
+The super gauge is a bar filled by both attacking and being attacked. If an attack connects, more “super points” are received, lowered on blocked attacks. Once the super gauge is completely filled, the character’s super move can be used.
+### 6.6. Moves
+We will now describe all the non-basic movement actions. Most of them consist of attacks that harm the player, but they can also have other purposes.
+### 6.6.1. Basic attacks
+Basic attacks have no special properties. They usually consist of punches, kicks and weapon strikes. The player can execute either light or heavy basic attacks; heavier attacks being slower, wider, dealing more damage and having a longer hitstun (more on that later), and lighter attacks being faster but narrower, dealing a lower amount of damage and having a shorter hitstun. In our game, attacks change depending on the characters’ state (idling, jumping or crouching). Considering each character has a heavy and a light attack, this gives us a total of 6 basic attacks per character. 
+
+Regardless of being heavy or light, all attacks share the same properties: 
+
+**Startup:** Amount of frames in which the attack comes out once the player executes it.
+**Active frames:** Amount of frames in which the attack’s hitbox remains active.
+**Hitstun:** Amount of frames in which the opponent can’t move if they got hit.
+**Blockstun:** Amount of frames in which the opponent can’t move if they have blocked the attack.
+**Pushhit:** Distance that the opponent is moved when they get hit.
+**Pushblock:** Distance that the opponent is moved when they block.
+**Recovery:** Amount of frames in which the player can’t move once the active frames are over.
+**Knockdown:** Indicates if the opponent is knocked down by the attack or not.
+**Low/Mid/Overhead:** Indicates if the attack hits Low, Mid or Overhead.
+**Range:** How far the attack reaches.
+**Damage:** Amount of life that the opponent loses if the attack hits him
+### 6.6.2. Special moves
+Special moves are what really make characters unique. They can consist of a wide variety of actions: tackles, projectiles, defensive moves (counter attacks), special movements (dashes, double jumps... ), etc.
+
+Since each character has two special attacks, which also change depending on the state, they have a total of 6 special moves.
+They share some properties with Basic Attacks, but since they are so unique there’s no use in describing them all here. Therefore, they will be further explained in the movelists section.
+
+### 6.6.3 Grab
+
+Grabs are close range attacks that can not be blocked. Their main purpose is to be able to punish opponents who use block too much. They always knock the enemy down, but their recovery prevent the player from being able to attack while the enemy is airborne.
+
+### 6.6.4 Super
+
+Supers can only performed when the super gauge is filled. They are really powerful moves, and every character has its own.
+### 6.7 Canceling
+Canceling means starting a move during the recovery time of another one (if it’s an attack, it must have connected first, even if it has been blocked), resulting on the recovery animation of the previous one getting skipped.
+Not all moves are cancelable, though. All basic attacks can be canceled into special moves, and both basic attacks and special moves can be canceled into super ones.
+
+This can lead to unavoidable combinations of attacks or other strategies.
+### 6.8. Swapping
+This mechanic is only available in 2vs2 matches. It has an individual cooldown. When activated and out of cooldown, the user switches positions with their teammate. The ability then goes on cooldown only for the player who used it, so the partners’ is still available (assuming they hadn't used it).
+Characters perform a taunt upon swapping, leaving them vulnerable for a short while. Some characters have special items that improve their taunts, giving them special properties.
+## 7. Stats
+
+Each character has certain base stats, and can be equipped with different items, empowering them.
+There are 4 different stats:
+
+Strength (STR): Increases melee attacks’ damage.
+Constitution (CON): Decreases damage taken.
+Dexterity (DEX): Increases movement speed and lowers dash execution time.
+Intelligence (INT): Increases damage with projectiles and healing/shielding.
+
+## 8. Items
+
+There are two types of items, the general ones, which can be used by any character, and the special ones, which are character-specific.
+Since matches are best of 5 based, the maximum amount of items a character can get per match will be 5. Before every round, the player will be able to pick one object. The first and fourth objects picked will be special ones, and the rest of them general ones. Here’s a scheme:
+
+### 8.1. General Items
+
+
+**Gauntlets of power:** +2 STR. **Description:** This gauntlets sure give power.
+
+**Boots of speed:** +2 DEX. **Description:** If they have wings, they must be fast.
+
+**Ring of protection:** +2 CON. **Description:** Not sure ‘bout how a ring can protect me, but I’ll take it.
+
+**Igneous ring of wisdom:** +2 INT. **Description:** It kinda hurts, but you get used to it.
+
+**Flame shield:** +1 CON, +1 STR. **Description:** The inscription says: @#$%!
+
+
+**Bottle of Efreet:** +1 CON, +1 INT. **Description:** A bottle from Efreet.
+### 8.2. Special Items
+Every character has three special items: a helm, a chest piece of armor and a weapon. Weapons can only be equipped in 2vs2 matches, since they interact with the swap mechanic.
+### 8.2.1. Warrior Items
+
+**Plate helm:** Allows you to cancel your divekick by pressing the Special Button again.
+
+**Plate armor:** You can now control your direction while using your bladestorm.
+
+**The dragon Slayer:** Thirst for blood also forces both enemies’ swap ability to go on cooldown.
+### 8.2.2. Mage Items
+**Wizard hat:** +25% of speed to Fireball.
+
+**Mage robe:** Increases melee attacks’ range. (To do so, particles are added at the end of the mage’s staff).
+
+**Elemental staff:** After swapping, the mage casts an air shield that protects him from any harm during the duration of the swap recovery.
+### 8.2.1. Rogue Items
+**Thief hood:** After using Airdash backwards, gain 1 second of invisibility.
+
+**Leather cloak:** Grants +1 DEX for 1 second after using Roll.
+
+**Storm dagger:** Upon swapping, stabs forward, dealing moderate damage and causing a hitstun equal to the swap recovery time.
+### 8.2.1. Paladin Items
+**Holy crown:** Each individual heal or shield also heals for a small extra amount.
+
+**Mail armor:** Grants extra super points upon being hit. Effect reduced if the attack is blocked or parried.
+
+**Purifying mace:** Swapping grants a quickly decaying shield to you and your ally.
+## 9. Scenarios & environmental obstacles
+
+Players will be able to choose between different scenarios. Each scenario will have a certain type of obstacle. Obstacles will give a specific hint before appearing, and they will deal damage, as well as knocking the player’s character up, if they are not dodged. This will provide dynamism to matches.
+
+Here is a list of the different available scenarios and a description of their respective obstacles:
+
+**Name:**
+Village
+**Obstacle:**
+Goblin carriage. There will be a horn sound queue, and the lane where it will appear will turn darker. The carriage will then burst in and players will have to jump over it.
+
+
+
+
+**Name:**
+Land of Death
+**Obstacle:**
+Lightnings. There will be a visual queue (some bursts of light, for example) in the place where they will fall. They have a narrow hurtbox but are faster and more likely to appear.
+
+
+**Name:**
+Synn’s dungeon
+**Obstacle:**
+Synn, the dragon. Similar to the Goblin carriage, but affects both lanes. The dragon will show and, after a short while, spit fire. Players in the upper lane will have to jump and players in the bottom one will have to crouch in order to dodge it.
+
+## 10. Character Mechanics
+In this part of the document, all the movesets for the different characters will be explained with detail. Attack properties (startup, recovery, damage, range…) will not be put with 100% accuracy, as it’s not possible to know it without testing the game first, but numbers from 1-6 (where 1 is really low and 6 is really high) will represent the values of the different properties.
+### 10.1 Warrior
+The warrior is the most balanced character. He can deal good offense as well as playing more of a zoning game, thanks to solid heavy attacks and his projectile.
+### 10.1.1 General properties
+
+Move speed: 4
+Jump speed: 4
+Jump arc: Average
+Life: 5
+### 10.1.2 Basic attacks (Sprites still in production)
+
+**Standing light attack:**
+**Standing heavy attack:**
+**Crouching light attack:**
+**Crouching heavy attack:**
+**Jumping light attack:**
+**Jumping heavy attack:**
+
+FRAMEDATA TABLE
+
+### 10.1.3 Special moves (Sprites still in production)
+
+**Standing special 1, Dagger throw:** The warrior throws a dagger. While it is in the screen no, other dagger can be thrown; and if it collides with another projectile both will disappear (unless it is a mage fireball, in that case only the dagger will). Comes out fast, travels fast and recovers fast, but doesn’t do much damage.
+**Standing special 2, Bladestorm:** A spin with the sword that travels forward avoiding all kinds of projectiles and dealing massive damage, but starts and recovers slowly. It hits multiple times
+**Crouching special 1, Charge:** A tackle with the sword that travels more distance than the “Standing special 2”, has less recovery and allows leaves the opponent airborne to follow up with other attack.
+**Crouching special 2, Swordyuken:** An invincible upper slash with the sword that can be used as an anti air but can be severely punished if blocked.
+**Jumping special 1, Glory fall:** A dive kick that modifies the expected jump trajectory.
+**Jumping special 2, Cross slash:** A jump stab which hitbox is behind the warrior, useful to cross the opponent while airborne and forcing them to quickly change the guard.
+
+FRAMEDATA TABLE
+
+### 10.1.4 Super move
+
+**Thirst for blood:** The warrior would tackle forward with the sword really quickly. If the attack connects, an animation would start in which he would deliver consecutive blows and finish with a powerful kick that forces the enemy team to swap.
+### 10.2 Mage
+
+The mage is the zoning character. He moves slow and has few options upclose, but excels from the distance. His playstyle is based around keeping his enemy away with long ranged attacks
+### 10.2.1 General properties
+
+Move speed: 2
+Jump speed: 2
+Jump arc: Wide
+Life: 4
+### 10.2.2 Basic attacks
+
+**Standing light attack: **
+
+**Standing heavy attack:**
+
+**Crouching light attack:** “Yet to decide/ make”
+**Crouching heavy attack: **
+
+
+
+
+**Jumping light attack: **
+
+**Jumping heavy attack: **
+
+
+ 
+
+
+FRA,ED
+
+
+10.2.2 Special moves
+
+**Standing special 1, Fireball:** A fireball that does considerable damage and travels slow enough to be followed up with pressure after using it. 
+
+**Standing special 2, Pillar of flames:** A pillar of flames that will come out at a certain distance. If blocked it will leave the mage at advantage (high blockstun).
+  
+**Crouching special 1, Lightning bolt:** A lightning bolt directed upwards diagonally intended to be used as an anti air or combo extender.
+
+**Crouching special 2, Arcane seal:** Places an arcane symbol in the ground, and can be detonated using the same input. It can be detonated regardless of the lane in which the player is in.
+ 
+**Jumping special 1, Cross fireball:** A fireball similar to the one that is thrown in the standing special 1, but it travels diagonally and it pushes the mage backwards in air.
+
+**Jumping special 2, Double jump:** Double jump.
+
+FRAMEDATA TABLE
+
+### 10.2.3 Super move
+
+**Apocalypsis:** A rain of meteors that affects both lanes.
+
+
+### 10.3 Rogue
+The Rogue is the offense based character. She is not capable of playing a zoning game but has lots of tools to open up the defenses of the opponent, and once she gets in, she has really good pressure up close.
+
+### 10.3.1 General properties
+
+Move speed: 6
+Jump speed: 5
+Jump arc: Narrow
+Life: 3
+### 10.3.2 Basic attacks
+
+**Standing light attack:**
+
+**Standing heavy attack:**
+
+**Crouching light attack:**
+ 
+**Crouching heavy attack:** It is a slide that moves the character forward 
+
+
+
+
+**Jumping light attack:**
+ 
+**Jumping heavy attack:** 
+
+FRAMEDATA TABLE
+
+### 10.3.2 Special moves
+
+**Standing special 1, Fetch it:** A knife is thrown in the air, which follows a narrow parabolic trajectory. It is a useful tool to pressure, as the rogue can keep attacking but the opponent while he has to mind that the knife is falling.
+
+**Standing special 2, Sword dance:** This is a Rekka move, which consists of 3 different consecutive strikes. The player has to press the special button again in order to do the next phase of the chain.
+
+The first part is similar to the standing heavy attack, but it moves the Rogue a bit forward. The second part is a overhead move, and the third one is a powerful kick that knocks down the opponent. This moves should be able to naturally combo. 
+
+Last but not least, the player can cancel any of the Rekka part into any other of his specials.  
+
+**Crouching special 1, Roll:** An evasive maneuver forward which is invincible but doesn’t do any damage, it is just an evasive maneuver.
+
+**Crouching special 2, Cross kick:** A grounded dash in which at the end of it the rogue performs a kick. If it has crossed the opponent, the kick will be directed towards the opponent anyways.
+                                                       
+
+**Jumping special 1, Arrow shot:** An arrow shot that travels diagonally with a wide angle respect to the ground. If thrown from the maximum height, the rogue should be able to airdash after it  “Still has to be ripped off”
+
+
+**Jumping special 2, Airdash:** An airdash.
+
+FRAMEDATA TABLE
+	
+### 10.3.3 Super move
+
+**Death's dance:** A power up mode in which the rogue is faster and her moves have less recovery.
+
+### 10.4 Cleric
+The Cleric is a heavy style support character. He has good defensive options and abilities that allow him to help his teammates more that any other character, but has a hard time opening up the opponent.
+### 10.4.1 General properties
+
+Move speed: 2
+Jump speed: 3
+Jump arc: Average
+Life: 6
+### 10.4.2 Basic attacks (Sprites still in production)
+
+**Standing light attack:** Far reaching “Show animation frame”
+**Standing heavy attack:** Can be used as a reliable anti air“Show animation frame”
+**Crouching light attack:** Far reaching“Show animation frame”
+**Crouching heavy attack:** Should come out fast and have low range“Show animation frame”
+**Jumping light attack:** “Show animation frame”
+**Jumping heavy attack:** “Show animation frame”
+
+FRAMEDATA TABLE
+
+### 10.4.2 Special moves (Sprites still in production)
+
+**Standing special 1, Boomacerang:** A mace throw that will behave like a boomerang, hitting once when it goes and another one when it comes back. It will always travel a certain distance before coming back  .“Show animation frame”
+**Standing special 2, Holy mark:** A counter move, in which the character will enter a defensive stance and then, if attacked, counter attack. If he is not attacked during the counter state he can be punished. The character can be grabbed while in the counter state.
+
+If the counter is successful, the opponent will be marked, and if the cleric or his ally hit the opponent while marked, they will be healed (only the attacker).
+“Show animation frame”
+**Crouching special 1, Charge of faith:** A tackle with the shield that can bypass projectiles if timed correctly. It does not travel much distance but it has not much recovery either and provides a favorable knockdown.“Show animation frame”
+**Crouching special 2, Ground slam:** A heavy hit in the floor that is punishable if blocked up close but not if spaced correctly. If it hits the enemy it should launch them into the air, which should allow the paladin to confirm Boomacerang or Charge of faith“Show animation frame”
+**Jumping special 1, Sacred light:** An air projectile that travels horizontally and slowly. It should only be thrown from the highest point of the jumping arc. “Show animation frame”
+**Jumping special 2, Air slam:** A vertical slam into the ground that knocks the opponent. It should have a lot of recovery, but also enough blockstun in order for it to be safe on block.“Show animation frame”
+
+FRAMEDATA TABLE
+
+### 10.4.3 Super move
+
+**Last stand:** The Cleric can heal his ally or himself at the cost of his super gauge, which will slowly decay upon use. If he performs a quarter circle forward motion, the Cleric starts a channeling which can last until the gauge is over and heals himself. On the other hand, if he does it backwards, he can heal his ally. If the ally is dead and the Cleric has all the super gauge, he will instantly revive his ally with 20% of his total life instead. Any sort of damage will interrupt the channeling.
+
+## 11. Controls
+We will use an Xbox controller. The default controls will be the following:
+
+## 12. Budget & Monetization
+**Budget:**
+Our production cost is valued with time. On average, every member of the team will work 12 hours per week, during three and a half months, which means 1260 hours, or 53 days of work for each one of the 8 members.
+
+**Monetization plan:**
+The game will feature a pay-to-play monetization model, and it would be quite affordable so that our target audience is encouraged to buy it. We would also release some purchasable DLC’s with new characters for the roaster.
+
 
 
 [<- Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/The-Base-Game) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page ->](https://github.com/AngryFrogDev/ProjectII/wiki/User-Interface-Document)
