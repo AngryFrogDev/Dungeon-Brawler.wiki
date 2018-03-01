@@ -79,7 +79,7 @@ After a blinding flash of light, the baby stops crying.
 -What’s wrong, sweetheart? She says.
 ## 5. Rules
 ### 5.1. 1vs1 combat
-
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_1.gif)
 This is the only kind of combat our game will dispose of. Players will confront each other in one-on-one duels until someone’s Health Points (HP) reach 0 or a certain time limit is exceeded.
 ### 5.2. 1vs1 matches
 1vs1 matches will be best of 5 based. Whichever player first extinguishes their opponent’s HP, or the healthier one after the time ends, wins the round. Whoever wins 3 rounds, wins the encounter. If both players’ HP reach 0, it results into a tie, and they both get a round. If both players win 3 rounds due to a tie, they fight again until someone wins a round and, therefore, the match.
@@ -95,22 +95,22 @@ Each team has to pick two different characters, but both teams can have the same
 
 The player will be able to move left, right, crouch and jump (backwards, upwards or forward). Characters are unable to move while crouching, but they still can block and attack.
 
-### 6.2 Character orientation
+### 6.2. Character orientation
 Characters will always face their opponent, which means that their front and back “sides” constantly change depending on their position.
 Moves are always directed towards the direction the character is facing.
 
 
 
 
-### 6.3 Blocking
+### 6.3. Blocking
 Blocking is performed by moving back (standing block) or down + back (crouching block) while an attack is being performed at a certain distance.
 
 Some attacks must be blocked either while standing (overheads) or crouching (lows), and some of them can be blocked either way (mids). If an attack is blocked, it deals considerably reduced damage.
 ### 6.4 Knockdown
-
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_2.gif)
 When a character is knocked down, he first remains in the air, in a state where he still can be hit (juggle state). If, while in juggle state, the character is attacked, it leaves juggle state. If it hits the ground, it remains laying there for a moment and then stands up, being unable to neither attack nor be attacked.
 
-### 6.5 Super gauge
+### 6.5. Super gauge
 
 The super gauge is a bar filled by both attacking and being attacked. If an attack connects, more “super points” are received, lowered on blocked attacks. Once the super gauge is completely filled, the character’s super move can be used.
 ### 6.6. Moves
@@ -137,14 +137,14 @@ Special moves are what really make characters unique. They can consist of a wide
 Since each character has two special attacks, which also change depending on the state, they have a total of 6 special moves.
 They share some properties with Basic Attacks, but since they are so unique there’s no use in describing them all here. Therefore, they will be further explained in the movelists section.
 
-### 6.6.3 Grab
-
+### 6.6.3. Grab
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_3.gif)
 Grabs are close range attacks that can not be blocked. Their main purpose is to be able to punish opponents who use block too much. They always knock the enemy down, but their recovery prevent the player from being able to attack while the enemy is airborne.
 
-### 6.6.4 Super
+### 6.6.4. Super
 
 Supers can only performed when the super gauge is filled. They are really powerful moves, and every character has its own.
-### 6.7 Canceling
+### 6.7. Canceling
 Canceling means starting a move during the recovery time of another one (if it’s an attack, it must have connected first, even if it has been blocked), resulting on the recovery animation of the previous one getting skipped.
 Not all moves are cancelable, though. All basic attacks can be canceled into special moves, and both basic attacks and special moves can be canceled into super ones.
 
@@ -236,15 +236,15 @@ Synn, the dragon. Similar to the Goblin carriage, but affects both lanes. The dr
 
 ## 10. Character Mechanics
 In this part of the document, all the movesets for the different characters will be explained with detail. Attack properties (startup, recovery, damage, range…) will not be put with 100% accuracy, as it’s not possible to know it without testing the game first, but numbers from 1-6 (where 1 is really low and 6 is really high) will represent the values of the different properties.
-### 10.1 Warrior
+### 10.1. Warrior
 The warrior is the most balanced character. He can deal good offense as well as playing more of a zoning game, thanks to solid heavy attacks and his projectile.
-### 10.1.1 General properties
+### 10.1.1. General properties
 
 Move speed: 4
 Jump speed: 4
 Jump arc: Average
 Life: 5
-### 10.1.2 Basic attacks (Sprites still in production)
+### 10.1.2. Basic attacks (Sprites still in production)
 
 **Standing light attack:**
 **Standing heavy attack:**
@@ -255,7 +255,7 @@ Life: 5
 
 FRAMEDATA TABLE
 
-### 10.1.3 Special moves (Sprites still in production)
+### 10.1.3. Special moves (Sprites still in production)
 
 **Standing special 1, Dagger throw:** The warrior throws a dagger. While it is in the screen no, other dagger can be thrown; and if it collides with another projectile both will disappear (unless it is a mage fireball, in that case only the dagger will). Comes out fast, travels fast and recovers fast, but doesn’t do much damage.
 **Standing special 2, Bladestorm:** A spin with the sword that travels forward avoiding all kinds of projectiles and dealing massive damage, but starts and recovers slowly. It hits multiple times
@@ -266,10 +266,10 @@ FRAMEDATA TABLE
 
 FRAMEDATA TABLE
 
-### 10.1.4 Super move
+### 10.1.4. Super move
 
 **Thirst for blood:** The warrior would tackle forward with the sword really quickly. If the attack connects, an animation would start in which he would deliver consecutive blows and finish with a powerful kick that forces the enemy team to swap.
-### 10.2 Mage
+### 10.2. Mage
 
 The mage is the zoning character. He moves slow and has few options upclose, but excels from the distance. His playstyle is based around keeping his enemy away with long ranged attacks
 ### 10.2.1 General properties
@@ -278,7 +278,7 @@ Move speed: 2
 Jump speed: 2
 Jump arc: Wide
 Life: 4
-### 10.2.2 Basic attacks
+### 10.2.2. Basic attacks
 
 **Standing light attack: **
 
@@ -301,7 +301,7 @@ Life: 4
 FRA,ED
 
 
-10.2.2 Special moves
+10.2.2. Special moves
 
 **Standing special 1, Fireball:** A fireball that does considerable damage and travels slow enough to be followed up with pressure after using it. 
 
@@ -317,21 +317,21 @@ FRA,ED
 
 FRAMEDATA TABLE
 
-### 10.2.3 Super move
+### 10.2.3. Super move
 
 **Apocalypsis:** A rain of meteors that affects both lanes.
 
 
-### 10.3 Rogue
+### 10.3. Rogue
 The Rogue is the offense based character. She is not capable of playing a zoning game but has lots of tools to open up the defenses of the opponent, and once she gets in, she has really good pressure up close.
 
-### 10.3.1 General properties
+### 10.3.1. General properties
 
 Move speed: 6
 Jump speed: 5
 Jump arc: Narrow
 Life: 3
-### 10.3.2 Basic attacks
+### 10.3.2. Basic attacks
 
 **Standing light attack:**
 
@@ -350,7 +350,7 @@ Life: 3
 
 FRAMEDATA TABLE
 
-### 10.3.2 Special moves
+### 10.3.2. Special moves
 
 **Standing special 1, Fetch it:** A knife is thrown in the air, which follows a narrow parabolic trajectory. It is a useful tool to pressure, as the rogue can keep attacking but the opponent while he has to mind that the knife is falling.
 
@@ -372,19 +372,19 @@ Last but not least, the player can cancel any of the Rekka part into any other o
 
 FRAMEDATA TABLE
 	
-### 10.3.3 Super move
+### 10.3.3. Super move
 
 **Death's dance:** A power up mode in which the rogue is faster and her moves have less recovery.
 
-### 10.4 Cleric
+### 10.4. Cleric
 The Cleric is a heavy style support character. He has good defensive options and abilities that allow him to help his teammates more that any other character, but has a hard time opening up the opponent.
-### 10.4.1 General properties
+### 10.4.1. General properties
 
 Move speed: 2
 Jump speed: 3
 Jump arc: Average
 Life: 6
-### 10.4.2 Basic attacks (Sprites still in production)
+### 10.4.2. Basic attacks (Sprites still in production)
 
 **Standing light attack:** Far reaching “Show animation frame”
 **Standing heavy attack:** Can be used as a reliable anti air“Show animation frame”
@@ -395,7 +395,7 @@ Life: 6
 
 FRAMEDATA TABLE
 
-### 10.4.2 Special moves (Sprites still in production)
+### 10.4.2. Special moves (Sprites still in production)
 
 **Standing special 1, Boomacerang:** A mace throw that will behave like a boomerang, hitting once when it goes and another one when it comes back. It will always travel a certain distance before coming back  .“Show animation frame”
 **Standing special 2, Holy mark:** A counter move, in which the character will enter a defensive stance and then, if attacked, counter attack. If he is not attacked during the counter state he can be punished. The character can be grabbed while in the counter state.
@@ -409,7 +409,7 @@ If the counter is successful, the opponent will be marked, and if the cleric or 
 
 FRAMEDATA TABLE
 
-### 10.4.3 Super move
+### 10.4.3. Super move
 
 **Last stand:** The Cleric can heal his ally or himself at the cost of his super gauge, which will slowly decay upon use. If he performs a quarter circle forward motion, the Cleric starts a channeling which can last until the gauge is over and heals himself. On the other hand, if he does it backwards, he can heal his ally. If the ally is dead and the Cleric has all the super gauge, he will instantly revive his ally with 20% of his total life instead. Any sort of damage will interrupt the channeling.
 
