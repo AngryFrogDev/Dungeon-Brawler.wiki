@@ -80,6 +80,7 @@ On the other hand, it is not required for characters to have so much detail on t
 #### Main color palette
 
 ![](https://i.imgur.com/PD0Qhul.png)
+
 *Main palette of the playable characters. From left to right: Warrior, Rogue, Mage and Paladin*
 
 #### Secondary color palette
@@ -87,7 +88,8 @@ As players could select the same character for a match, characters must have, at
 
 Secondary color palettes are created basically by modifying the original sprite using the Hue/Saturation or Color Balance options in Photoshop. However, this is an automatic way of creating new color palettes, so this changes should just be applied to character clothes and not to their skin, as results are usually unappealing. 
 
-![](https://i.imgur.com/PlZwR7d.png)
+![](https://i.imgur.com/DJL2v2G.png)
+
 *Secondary palette of the playable characters. From left to right: Warrior, Rogue, Mage and Paladin*
 
 # **Technical Guidelines**
