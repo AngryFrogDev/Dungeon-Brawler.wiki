@@ -222,10 +222,10 @@ Players will be able to choose between different scenarios. Each scenario will h
 
 Here is a list of the different available scenarios and a description of their respective obstacles:
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/45.png?raw=true" width = "300" height = "225" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/46.png?raw=true" width = "250" height = "250" alt="Error loading img"><br>
 **Name:**
 Village
 **Obstacle:**
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/46.png?raw=true" width = "250" height = "250" alt="Error loading img"><br>
 Goblin carriage. There will be a horn sound queue, and the lane where it will appear will turn darker. The carriage will then burst in and players will have to jump over it.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/47.png?raw=true" width = "350" height = "200" alt="Error loading img"><br>
 **Name:**
@@ -290,27 +290,28 @@ Life: 4
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/50.png?raw=true" width = "150" height = "100" alt="Error loading img"><br>
 **Crouching light attack:** “Yet to decide/ make”
 **Crouching heavy attack: **
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/60.png?raw=true" width = "110" height = "70" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/51.png?raw=true" width = "130" height = "60" alt="Error loading img"><br>
 **Jumping light attack: **
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/61.png?raw=true" width = "110" height = "60" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/52.png?raw=true" width = "175" height = "80" alt="Error loading img"><br>
 **Jumping heavy attack: **
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/62.png?raw=true" width = "120" height = "40" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/53.png?raw=true" width = "100" height = "175" alt="Error loading img"><br>
 
 FRAMEDATA TABLE
 
 10.2.2. Special moves
 
 **Standing special 1, Fireball:** A fireball that does considerable damage and travels slow enough to be followed up with pressure after using it. 
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/54.png?raw=true" width = "350" height = "100" alt="Error loading img"><br>
 **Standing special 2, Pillar of flames:** A pillar of flames that will come out at a certain distance. If blocked it will leave the mage at advantage (high blockstun).
-  
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/55.png?raw=true" width = "375" height = "210" alt="Error loading img"><br>
 **Crouching special 1, Lightning bolt:** A lightning bolt directed upwards diagonally intended to be used as an anti air or combo extender.
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/56.png?raw=true" width = "380" height = "220" alt="Error loading img"><br>
 **Crouching special 2, Arcane seal:** Places an arcane symbol in the ground, and can be detonated using the same input. It can be detonated regardless of the lane in which the player is in.
- 
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/57.png?raw=true" width = "260" height = "75" alt="Error loading img"><br>
 **Jumping special 1, Cross fireball:** A fireball similar to the one that is thrown in the standing special 1, but it travels diagonally and it pushes the mage backwards in air.
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/58.png?raw=true" width = "450" height = "150" alt="Error loading img"><br>
 **Jumping special 2, Double jump:** Double jump.
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/59.png?raw=true" width = "110" height = "70" alt="Error loading img"><br>
 
 FRAMEDATA TABLE
 
