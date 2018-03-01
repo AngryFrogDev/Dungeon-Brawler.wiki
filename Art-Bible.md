@@ -78,6 +78,10 @@ On the other hand, it is not required for characters to have so much detail on t
 
 ### Color Palette
 #### Main color palette
+
+![](https://i.imgur.com/PD0Qhul.png)
+*Main palette of the playable characters. From left to right: Warrior, Rogue, Mage and Paladin*
+
 #### Secondary color palette
 As players could select the same character for a match, characters must have, at least, a secondary color palette to easily distinguish one from the other. 
 
