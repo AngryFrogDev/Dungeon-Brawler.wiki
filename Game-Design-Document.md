@@ -260,7 +260,7 @@ Life: 5
 **Jumping light attack:**
 **Jumping heavy attack:**
 
-<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD1.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD1.JPG)
 
 ### 10.1.3. Special moves (Sprites still in production)
 
@@ -276,7 +276,7 @@ Life: 5
 
 **Jumping special 2, Cross slash:** A jump stab which hitbox is behind the warrior, useful to cross the opponent while airborne and forcing them to quickly change the guard.
 
-<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD2.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD2.JPG)
 
 ### 10.1.4. Super move
 
@@ -309,7 +309,7 @@ Life: 4
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/52.png?raw=true" width = "100" height = "175" alt="Error loading img"><br>
 **Jumping heavy attack**
 
-<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD3.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD3.JPG)
 
 ### 10.2.2. Special moves
 
@@ -330,7 +330,7 @@ Life: 4
 
 **Jumping special 2, Double jump:** Double jump.
 
-<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD4.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD4.JPG)
 
 ### 10.2.3. Super move
 
@@ -366,7 +366,7 @@ Life: 3
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/63.png?raw=true" width = "50" height = "110" alt="Error loading img"><br>
 **Jumping heavy attack** 
 
-<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD5.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD5.JPG)
 
 ### 10.3.2. Special moves
 
@@ -393,7 +393,7 @@ Last but not least, the player can cancel any of the Rekka part into any other o
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/72.png?raw=true" width = "170" height = "60" alt="Error loading img"><br>
 **Jumping special 2, Airdash:** An airdash.
 
-<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD6.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD6.JPG)
 	
 ### 10.3.3. Super move
 
@@ -433,7 +433,7 @@ Life: 6
 
 **Jumping heavy attack**
 
-<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD7.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD7.JPG)
 
 ### 10.4.2. Special moves (Sprites still in production)
 
@@ -462,7 +462,7 @@ If the counter is successful, the opponent will be marked, and if the cleric or 
 
 **Jumping special 2, Air slam:** A vertical slam into the ground that knocks the opponent. It should have a lot of recovery, but also enough blockstun in order for it to be safe on block.“Show animation frame”
 
-<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD8.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD8.JPG)
 
 ### 10.4.3. Super move
 
