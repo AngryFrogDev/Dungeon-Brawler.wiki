@@ -15,10 +15,12 @@ As stated above, our main intention is to use as many existing assets from the o
 
 ### Character Art
 #### Character creation pipelines
-When creating original art
+When creating original art, the process that has to be followed is the following: 
 ![](https://i.imgur.com/4yQhbLx.png)
 *Character creation flowchart*
 
+**1. Brainstorming:** First, a brainstorming is done in order to gather ideas. In this step, no idea should be judged or discarted. 
+**2. Refinement:**
 
 #### Proportions
 Character proportions are fairly realistic, however, there are some considerations and relations to take into account if new characters were added:
