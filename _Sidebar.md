@@ -9,6 +9,9 @@
 * [Art Bible](https://github.com/AngryFrogDev/ProjectII/wiki/Art-Bible)
 * [Technical Design Document](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document)
   * [Naming Conventions](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document#naming-conventions)
+  * [Variable Initialization](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document#variable-initialization)
+  * [Comments](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document#comments)
+  * [Braces](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document#braces)
 * [QA Plan](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan)
 * [Production Plan](https://github.com/AngryFrogDev/ProjectII/wiki/Production-Plan)
 
