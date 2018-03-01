@@ -13,9 +13,9 @@ Our goal is to create a fighting game based, in some way, on the arcade game Dun
 We want to make a fun, dynamic and fast paced game that you can play with your friends, while beating the hell up of them and showcasing your skills, which screams... “Fighting game!”. To make it unique, though, we also wanted to make it accessible to newcomers, and expand the maximum amount of simultaneous players to 4, while keeping the iconic 1vs1 combat of the genre, which screams... “learn to count!”; and brings us to our next point.
 ### 1.3. How
 There already exist games that incorporate different characters in a fighting-based 1vs1 combat through an intervention system, such as Skullgirls, in which the player can choose up to two extra characters for the match and switch between them or make them interfere momentarily during the main fight. Some games, like Blade and Soul, take this mechanic one step further, and bring it to the online multiplayer scene, supporting from four to six players (2vs2 or 3vs3) in the so-called tag matches.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/4.png?raw=true" width = "500" height = "250" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/4.png?raw=true" width = "500" height = "300" alt="Error loading img"><br>
 Our game’s 2vs2 mode will work as follows: there will be two simultaneous 1vs1 combats in two lanes (the upper one and the bottom one), one above the other, and the players will be able to swap with their teammate in order to switch opponents as well.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/5.png?raw=true" width = "350" height = "100" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/5.png?raw=true" width = "350" height = "200" alt="Error loading img"><br>
 In the picture, for instance, the dwarf and fighter would be fighting at the top, and the mage and rogue at the bottom. Swapping would be the only way to interfere in the other fight.
 ## 2. Game Pillars
 ### 2.1. Combat
