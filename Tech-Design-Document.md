@@ -11,7 +11,7 @@ Our code is going to be based on the following guidelines:
 ## Naming conventions
 Every name should attempt to **describe the purpose** of the piece of code, what it does. If it is too hard to describe it with a short name, it is suggested to divide the code into more specific parts. This is specially important in functions. 
 
-[Interesting article about naming](https://blog.goyello.com/2013/05/17/express-names-in-code-bad-vs-clean/)
+Here is an [interesting article about naming conventions](https://blog.goyello.com/2013/05/17/express-names-in-code-bad-vs-clean/) to read.
 
 ### Names have to reveal intentions
 **Bad code example:**
