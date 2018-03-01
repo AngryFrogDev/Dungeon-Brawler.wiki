@@ -54,7 +54,7 @@ Characters are placed in a 2D environment facing each other. However, the player
 *Street Fighter V.* How it **SHOULD** be seen.
 
 ### Atmosphere/Environment
-The setting of the game is a fantasy-medieval world. Knowing that, the stages should keep this fantasy feeling that the base game has
+The setting of the game is a fantasy-medieval world. Knowing that, the stages should keep this fantasy feeling that the [base game](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/The-Base-Game) has.
 ### Level of Detail
 #### What to detail?
 As players have to be more focused on the opponent's moves rather than on their own ones, characters must have clear and defined shapes to distinguish as fast as possible each action. Taking that into account, what required more level of detail is the shape and silhouette of a character. 
