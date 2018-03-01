@@ -53,10 +53,8 @@ Characters are placed in a 2D environment facing each other. However, the player
 
 *Street Fighter V.* How it **SHOULD** be seen.
 
-
-
-#### In-game Sprites
 ### Atmosphere/Environment
+The setting of the game is a fantasy-medieval world. Knowing that, the stages should keep this fantasy feeling that the base game has
 ### Level of Detail
 #### What to detail?
 As players have to be more focused on the opponent's moves rather than on their own ones, characters must have clear and defined shapes to distinguish as fast as possible each action. Taking that into account, what required more level of detail is the shape and silhouette of a character. 
@@ -72,8 +70,7 @@ On the other hand, it is not required for characters to have so much detail on t
 ![](https://i.imgur.com/DUv6O5s.png)
 
 *Characters' faces are really undetailed but it does not affect gameplay in any way.*
- 
-### Scale
+
 ### Color Palette
 #### Main color palette
 The Main palette of each character has remained the same as in the base game, as we wanted to stick to it the most we could and we didn't find any reason to change any of them. 
