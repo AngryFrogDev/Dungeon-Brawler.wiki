@@ -6,7 +6,7 @@
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/QA_plan.png?raw=true)
 
-##Bugs Classification
+## Bugs Classification
 
 ### By Importance:
 
