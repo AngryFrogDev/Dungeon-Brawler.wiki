@@ -80,6 +80,7 @@ After a blinding flash of light, the baby stops crying.
 ## 5. Rules
 ### 5.1. 1vs1 combat
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_1.gif)
+
 This is the only kind of combat our game will dispose of. Players will confront each other in one-on-one duels until someone’s Health Points (HP) reach 0 or a certain time limit is exceeded.
 ### 5.2. 1vs1 matches
 1vs1 matches will be best of 5 based. Whichever player first extinguishes their opponent’s HP, or the healthier one after the time ends, wins the round. Whoever wins 3 rounds, wins the encounter. If both players’ HP reach 0, it results into a tie, and they both get a round. If both players win 3 rounds due to a tie, they fight again until someone wins a round and, therefore, the match.
@@ -108,6 +109,7 @@ Blocking is performed by moving back (standing block) or down + back (crouching 
 Some attacks must be blocked either while standing (overheads) or crouching (lows), and some of them can be blocked either way (mids). If an attack is blocked, it deals considerably reduced damage.
 ### 6.4 Knockdown
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_2.gif)
+
 When a character is knocked down, he first remains in the air, in a state where he still can be hit (juggle state). If, while in juggle state, the character is attacked, it leaves juggle state. If it hits the ground, it remains laying there for a moment and then stands up, being unable to neither attack nor be attacked.
 
 ### 6.5. Super gauge
@@ -139,6 +141,7 @@ They share some properties with Basic Attacks, but since they are so unique ther
 
 ### 6.6.3. Grab
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_3.gif)
+
 Grabs are close range attacks that can not be blocked. Their main purpose is to be able to punish opponents who use block too much. They always knock the enemy down, but their recovery prevent the player from being able to attack while the enemy is airborne.
 
 ### 6.6.4. Super
