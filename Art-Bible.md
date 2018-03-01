@@ -53,24 +53,6 @@ Characters are placed in a 2D environment facing each other. However, the player
 
 *Street Fighter V.* How it **SHOULD** be seen.
 
-### Atmosphere/Environment
-The setting of the game is a fantasy-medieval world. Knowing that, the stages should keep this fantasy feeling that the base game has.
-### Level of Detail
-#### What to detail?
-As players have to be more focused on the opponent's moves rather than on their own ones, characters must have clear and defined shapes to distinguish as fast as possible each action. Taking that into account, what required more level of detail is the shape and silhouette of a character. 
-
-![](https://i.imgur.com/MW5Rb1b.png)
-![](https://i.imgur.com/aXe17DY.png)
-
-*In these two sprites, the shape is clearly detailed to express the motion.*
-
-#### What not to detail?
-On the other hand, it is not required for characters to have so much detail on their sprites, as players' attention will be centered in the action of the combat. 
-
-![](https://i.imgur.com/DUv6O5s.png)
-
-*Characters' faces are really undetailed but it does not affect gameplay in any way.*
-
 ### Color Palette
 #### Main color palette
 The Main palette of each character has remained the same as in the base game, as we wanted to stick to it the most we could and we didn't find any reason to change any of them. 
@@ -89,6 +71,25 @@ Secondary color palettes are created basically by modifying the original sprite 
 *Secondary palette of the playable characters. From left to right: Warrior, Rogue, Mage and Paladin*
 
 *NOTE: At the moment, we have just created a single secondary color palette. However, if it is needed, more will be added in the future.*
+
+### Atmosphere/Environment
+The setting of the game is a fantasy-medieval world. Knowing that, the stages should keep this fantasy feeling that the base game has.
+### Level of Detail
+#### What to detail?
+As players have to be more focused on the opponent's moves rather than on their own ones, characters must have clear and defined shapes to distinguish as fast as possible each action. Taking that into account, what required more level of detail is the shape and silhouette of a character. 
+
+![](https://i.imgur.com/MW5Rb1b.png)
+![](https://i.imgur.com/aXe17DY.png)
+
+*In these two sprites, the shape is clearly detailed to express the motion.*
+
+#### What not to detail?
+On the other hand, it is not required for characters to have so much detail on their sprites, as players' attention will be centered in the action of the combat. 
+
+![](https://i.imgur.com/DUv6O5s.png)
+
+*Characters' faces are really undetailed but it does not affect gameplay in any way.*
+
 # **Technical Guidelines**
 ### Tools
 #### Photoshop
