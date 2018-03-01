@@ -154,7 +154,7 @@ There are 4 different stats:
 
 Strength (STR): Increases melee attacks’ damage.
 Constitution (CON): Decreases damage taken.
-Dexterity (DEX): Increases movement speed and lowers dash execution time.
+Dexterity (DEX): Increases movement speed.
 Intelligence (INT): Increases damage with projectiles and healing/shielding.
 
 ## 8. Items
