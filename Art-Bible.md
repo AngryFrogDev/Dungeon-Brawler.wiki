@@ -1,5 +1,5 @@
 # **Art Style**
-### Overall Mood Analysis
+## Overall Mood Analysis
 When talking about the mood of the game, what **must** stand out is its old-fashioned style which immediately has to bring the player back to the arcade era. In order to do that, our intention is to keep as faithful to the original art style of Dungeons and Dragons: Shadow over Mystara as possible, which means that new art won't be required except in some specific cases, like:
 * Missing assets
 * Creating new assets from scratch
@@ -7,14 +7,14 @@ When talking about the mood of the game, what **must** stand out is its old-fash
 
 In any other case, original art should not be used.
 
-### References
+## References
 As stated above, our main intention is to use as many existing assets from the [base game](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/The-Base-Game) as we find it possible. Due to that, our major reference is, precisely, the original game, Dungeons and Dragons: Shadow over Mystara. 
 
 ![](https://i.imgur.com/2Ovf0QC.png)  ![](https://i.imgur.com/7tu2k0Y.png) 
 ![](https://i.imgur.com/XE4CU1f.png)  ![](https://i.imgur.com/s56bX2K.png)
 
-### Character Art
-#### Character creation pipelines
+## Character Art
+### Character creation pipelines
 When creating original art, the process that has to be followed is the following: 
 ![](https://i.imgur.com/RhSGMM0.png)
 *Character creation flowchart*
@@ -29,7 +29,7 @@ When creating original art, the process that has to be followed is the following
    - If the problem with the Concept is because of the base idea, we should return to the Brainstorming step wether to gather new ideas or to recover ideas that were not developed. This should just be considered after several failures with the results of the concept, as it basically means to start from the very beginning again. 
    - If the problem is just with the final result of the Concept step, we should just return to the Concept step and iterate again. 
 
-#### Proportions
+### Proportions
 Character proportions are fairly realistic, however, there are some considerations and relations to take into account if new characters were added:
    - Male characters are generally quite bulky and heavy-looking.  
   ![](https://i.imgur.com/teXR8Vw.png)
@@ -42,7 +42,7 @@ Character proportions are fairly realistic, however, there are some consideratio
 
 **REMINDER:** These are just general ideas, they do not have to be followed strictly under any circumstance. In some cases, character designs may break these guides because of the nature of the character. An example of this case would be the Mage, who does not share the proportions of the rest of male characters.
 
-#### Posing
+### Posing
 Characters are placed in a 2D environment facing each other. However, the player doesn't have to see the side of the character, but the character placed in a 3/4 perspective. This is the most common way to place characters in 2D fighting games. 
 
 ![](https://i.imgur.com/mjcZbMl.png)
@@ -72,10 +72,10 @@ Secondary color palettes are created basically by modifying the original sprite 
 
 *NOTE: At the moment, we have just created a single secondary color palette. However, if it is needed, more will be added in the future.*
 
-### Atmosphere/Environment
+## Atmosphere/Environment
 The setting of the game is a fantasy-medieval world. Knowing that, the stages should keep this fantasy feeling that the base game has.
-### Level of Detail
-#### What to detail?
+## Level of Detail
+### What to detail?
 As players have to be more focused on the opponent's moves rather than on their own ones, characters must have clear and defined shapes to distinguish as fast as possible each action. Taking that into account, what required more level of detail is the shape and silhouette of a character. 
 
 ![](https://i.imgur.com/MW5Rb1b.png)
@@ -83,7 +83,7 @@ As players have to be more focused on the opponent's moves rather than on their 
 
 *In these two sprites, the shape is clearly detailed to express the motion.*
 
-#### What not to detail?
+### What not to detail?
 On the other hand, it is not required for characters to have so much detail on their sprites, as players' attention will be centered in the action of the combat. 
 
 ![](https://i.imgur.com/DUv6O5s.png)
@@ -91,21 +91,21 @@ On the other hand, it is not required for characters to have so much detail on t
 *Characters' faces are really undetailed but it does not affect gameplay in any way.*
 
 # **Technical Guidelines**
-### Tools
-#### Photoshop
+## Tools
+### Photoshop
 Photoshop is the main editing tool we will use during the project, as it's quite simple and accessible and all the members of the team are already familiar with it. 
 
 ![](https://i.imgur.com/X3dkwYp.png)
 
-#### Kawaks
+### Kawaks
 Kawaks is the Emulator we will use when extracting sprites. The main reason of using it instead of more standarized Emulators, like MAME, is because Kawaks has the option to disable sprite layers one by one, which really speeds up the process. 
 
 ![](https://i.imgur.com/EUwtPBD.png)
 
-#### ScreenGet
+### ScreenGet
 ScreenGet is a complementary program we will use alongside Kawaks. It is useful to record the screen while performing animations because it automatically deletes redundant frames. 
 
-### How to extract existing sprites from the original game?
+## How to extract existing sprites from the original game?
 1. **IMPORTANT:** First, make sure *Video-> Correct Full Screen Ratio* is set to *"Smaller Display"* in order to get sprites without deformations.
 
 ![](https://i.imgur.com/RRtZrJX.png)
@@ -126,13 +126,13 @@ Background color can be changed if it is similar to one in the sprite by going t
 
 5. Now just edit the image with Photoshop and we are done!
 
-### How to create spritesheets?
-#### Sprite Distribution
+## How to create spritesheets?
+### Sprite Distribution
 
-#### Exporting Format
+### Exporting Format
 When a spritesheet is finished, it must be exported in PNG format **keeping transparency**. 
 
-### Naming Conventions
+## Naming Conventions
 In order to organize assets, they have to be named in a certain way depending, firt of all, on their type, and then, on their current status:
 
 * Spritesheets
