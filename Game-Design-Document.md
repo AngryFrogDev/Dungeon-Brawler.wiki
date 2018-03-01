@@ -227,11 +227,13 @@ Here is a list of the different available scenarios and a description of their r
 Village
 **Obstacle:**
 Goblin carriage. There will be a horn sound queue, and the lane where it will appear will turn darker. The carriage will then burst in and players will have to jump over it.
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/47.png?raw=true" width = "350" height = "200" alt="Error loading img"><br>
 **Name:**
 Land of Death
 **Obstacle:**
 Lightnings. There will be a visual queue (some bursts of light, for example) in the place where they will fall. They have a narrow hurtbox but are faster and more likely to appear.
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/48.png?raw=true" width = "350" height = "250" alt="Error loading img"><br>
 **Name:**
 Synn’s dungeon
