@@ -83,27 +83,29 @@ After a blinding flash of light, the baby stops crying.
 
 This is the only kind of combat our game will dispose of. Players will confront each other in one-on-one duels until someone’s Health Points (HP) reach 0 or a certain time limit is exceeded.
 ### 5.2. 1vs1 matches
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/13.png?raw=true" width = "160" height = "160" alt="Error loading img"><br>
 1vs1 matches will be best of 5 based. Whichever player first extinguishes their opponent’s HP, or the healthier one after the time ends, wins the round. Whoever wins 3 rounds, wins the encounter. If both players’ HP reach 0, it results into a tie, and they both get a round. If both players win 3 rounds due to a tie, they fight again until someone wins a round and, therefore, the match.
 
 Both players can pick the same character.
 ### 5.3. 2vs2 matches
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/14.png?raw=true" width = "240" height = "150" alt="Error loading img"><br>
 2vs2 matches will be best of 5 based as well, but rounds won’t be over until at least one player has lost all their HP. If the time limit is exceeded, players enter the overtime phase, in which they progressively get stronger (by getting their stats increased, more on that later), up to a healthy limit, just to speed up the match.
 Regarding ties, same rules from 1vs1 matches apply.
 
 Each team has to pick two different characters, but both teams can have the same ones.
 ## 6. General mechanics
 ### 6.1. Basic movement
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/15.png?raw=true" width = "410" height = "240" alt="Error loading img"><br>
 The player will be able to move left, right, crouch and jump (backwards, upwards or forward). Characters are unable to move while crouching, but they still can block and attack.
 
 ### 6.2. Character orientation
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/16.png?raw=true" width = "690" height = "190" alt="Error loading img"><br>
 Characters will always face their opponent, which means that their front and back “sides” constantly change depending on their position.
 Moves are always directed towards the direction the character is facing.
 
-
-
-
 ### 6.3. Blocking
+![](https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/17v2.png)
+
 Blocking is performed by moving back (standing block) or down + back (crouching block) while an attack is being performed at a certain distance.
 
 Some attacks must be blocked either while standing (overheads) or crouching (lows), and some of them can be blocked either way (mids). If an attack is blocked, it deals considerably reduced damage.
