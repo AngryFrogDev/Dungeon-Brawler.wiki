@@ -16,11 +16,17 @@ As stated above, our main intention is to use as many existing assets from the o
 ### Character Art
 #### Character creation pipelines
 When creating original art, the process that has to be followed is the following: 
-![](https://i.imgur.com/4yQhbLx.png)
+![](https://i.imgur.com/RhSGMM0.png)
 *Character creation flowchart*
 
 **1. Brainstorming:** First, a brainstorming is done in order to gather ideas. In this step, no idea should be judged or discarted. 
-**2. Refinement:**
+**2. Idea Refinement:** In this step, the viability and compatibility with the project of the previously gathered ideas is analyzed. It is in this step when ideas are first discarded. 
+**3. Concept Art:** Ideas are explored by concept artists by creating design iterations until a certain result is achieved. 
+**4. Revision:** Concept Art created is revised by the Lead Artist. If it fits with the requirements of the art of the project, it is ready to be implemented. If not, there could be two different flows to follow:
+   - If the problem with the Concept is because of the base idea, we should return to the Brainstorming step wether to gather new ideas or to recover ideas that were not developed. 
+   - If the problem is just with the final result of the Concept step, we should just return to the Concept step and iterate again. 
+
+
 
 #### Proportions
 Character proportions are fairly realistic, however, there are some considerations and relations to take into account if new characters were added:
