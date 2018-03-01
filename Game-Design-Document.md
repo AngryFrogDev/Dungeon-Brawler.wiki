@@ -1,4 +1,4 @@
-# DUNGEON BRAWLERS
+# DUNGEON BRAWLER
 ## Fighting game design document (for PC)
 
 By Genís Bayó and Lucas García
