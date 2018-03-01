@@ -293,32 +293,34 @@ Life: 4
 ### 10.2.2. Basic attacks
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/49.png?raw=true" width = "120" height = "80" alt="Error loading img"><br>
-**Standing light attack.**
-
-**Standing heavy attack:**
+**Standing light attack**
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/50.png?raw=true" width = "150" height = "100" alt="Error loading img"><br>
-**Crouching light attack:** “Yet to decide/ make”
-**Crouching heavy attack:**
+**Standing heavy attack**
+
+**Crouching light attack** “Yet to decide/ make”
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/51.png?raw=true" width = "130" height = "60" alt="Error loading img"><br>
-**Jumping light attack:**
+**Crouching heavy attack**
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/52v2.png?raw=true" width = "175" height = "80" alt="Error loading img"><br>
-**Jumping heavy attack:**
+**Jumping light attack**
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/52.png?raw=true" width = "100" height = "175" alt="Error loading img"><br>
+**Jumping heavy attack**
 
 FRAMEDATA TABLE
 
 10.2.2. Special moves
 
-**Standing special 1, Fireball:** A fireball that does considerable damage and travels slow enough to be followed up with pressure after using it. 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/53.png?raw=true" width = "350" height = "100" alt="Error loading img"><br>
-**Standing special 2, Pillar of flames:** A pillar of flames that will come out at a certain distance. If blocked it will leave the mage at advantage (high blockstun).
+**Standing special 1, Fireball:** A fireball that does considerable damage and travels slow enough to be followed up with pressure after using it.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/54.png?raw=true" width = "375" height = "210" alt="Error loading img"><br>
-**Crouching special 1, Lightning bolt:** A lightning bolt directed upwards diagonally intended to be used as an anti air or combo extender.
+**Standing special 2, Pillar of flames:** A pillar of flames that will come out at a certain distance. If blocked it will leave the mage at advantage (high blockstun).
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/55.png?raw=true" width = "380" height = "220" alt="Error loading img"><br>
-**Crouching special 2, Arcane seal:** Places an arcane symbol in the ground, and can be detonated using the same input. It can be detonated regardless of the lane in which the player is in.
+**Crouching special 1, Lightning bolt:** A lightning bolt directed upwards diagonally intended to be used as an anti air or combo extender.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/56.png?raw=true" width = "260" height = "75" alt="Error loading img"><br>
-**Jumping special 1, Dive-fireball:** A fireball similar to the one that is thrown in the standing special 1, but it travels diagonally and it pushes the mage backwards in air.
+**Crouching special 2, Arcane seal:** Places an arcane symbol in the ground, and can be detonated using the same input. It can be detonated regardless of the lane in which the player is in.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/57.png?raw=true" width = "150" height = "150" alt="Error loading img"><br>
+**Jumping special 1, Dive-fireball:** A fireball similar to the one that is thrown in the standing special 1, but it travels diagonally and it pushes the mage backwards in air.
+
 **Jumping special 2, Double jump:** Double jump.
 
 FRAMEDATA TABLE
