@@ -183,7 +183,7 @@ Since matches are best of 5 based, the maximum amount of items a character can g
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/29.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Igneous ring of wisdom:** +2 INT. **Description:** It kinda hurts, but you get used to it.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/30.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
-**Flame shield:** +1 CON, +1 STR. **Description:** The inscription says: @#$%!
+**Flame shield:** +1 CON, +1 STR. **Description:** The inscription says: @#$%!.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/31.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Bottle of Efreet:** +1 CON, +1 INT. **Description:** A bottle from Efreet.
 ### 8.2. Special Items
@@ -196,25 +196,25 @@ Every character has three special items: a helm, a chest piece of armor and a we
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/34.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **The dragon Slayer:** Thirst for blood also forces both enemies’ swap ability to go on cooldown.
 ### 8.2.2. Mage Items
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/36.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/35.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Wizard hat:** +25% of speed to Fireball.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/37.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/36.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
 **Mage robe:** Increases melee attacks’ range. (To do so, particles are added at the end of the mage’s staff).
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/38.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/37.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Elemental staff:** After swapping, the mage casts an air shield that protects him from any harm during the duration of the swap recovery.
 ### 8.2.1. Rogue Items
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/39.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/38.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Thief hood:** After using Airdash backwards, gain 1 second of invisibility.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/40.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/39.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
 **Leather cloak:** Grants +1 DEX for 1 second after using Roll.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/41.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/40.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Storm dagger:** Upon swapping, stabs forward, dealing moderate damage and causing a hitstun equal to the swap recovery time.
 ### 8.2.1. Paladin Items
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/42.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/41.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Holy crown:** Each individual heal or shield also heals for a small extra amount.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/43.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/42.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
 **Mail armor:** Grants extra super points upon being hit. Effect reduced if the attack is blocked or parried.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/44.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/43.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Purifying mace:** Swapping grants a quickly decaying shield to you and your ally.
 ## 9. Scenarios & environmental obstacles
 
