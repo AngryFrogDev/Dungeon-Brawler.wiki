@@ -8,7 +8,7 @@
 
 ## Bugs Classification
 
-### By Importance:
+### By Importance (marked before the issue nemae):
 
 - **A**: Game can't be played.
 - **B**: Game can be played but it affects the game playability.
