@@ -4,4 +4,4 @@
 
 ## QA Testing Plan
 
-![QA_Plan](images/wiki / QA_plan.png)
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/QA_plan.png?raw=true)
