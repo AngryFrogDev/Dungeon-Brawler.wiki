@@ -99,7 +99,7 @@ class mdWindow;
 Functions will be written following the **camelCase** style:
 ```c++
 mdAudioEngine::playSound(bool is_enabled){
-[...]
+    [...]
 }
 ```
 **Files**
@@ -137,8 +137,13 @@ All variables must be initialized unless there is a **very strong** reason not t
 ## Comments
 Code should be written **focusing on making it easy to understand** without the need of comments. Nevertheless, **comments are always helpful** and is it advised to use them to clarify or explain as much as needed. It is recommended to **use them in the header** of functions as the comment will be displayed when hovering over the function in visual studio.
 
-## Brackets
-The first bracket must go in the same line than the function/loop/conditional… 
+## Braces
+Opening braces must go in the same line than the function/loop/conditional and closing braces must be placed in a new line.
 
+```c++
+void mdExampleModule::exampleFunction (void example_input) {
+    [...]
+
+```
 
 [<- Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/Art-Bible) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page ->](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan)
