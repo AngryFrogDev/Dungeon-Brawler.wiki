@@ -99,7 +99,7 @@ Each team has to pick two different characters, but both teams can have the same
 The player will be able to move left, right, crouch and jump (backwards, upwards or forward). Characters are unable to move while crouching, but they still can block and attack.
 
 ### 6.2. Character orientation
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/16.png?raw=true" width = "690" height = "190" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/16.png?raw=true" width = "1035" height = "285" alt="Error loading img"><br>
 Characters will always face their opponent, which means that their front and back “sides” constantly change depending on their position.
 Moves are always directed towards the direction the character is facing.
 
@@ -161,7 +161,7 @@ This mechanic is only available in 2vs2 matches. It has an individual cooldown (
 Characters perform a taunt upon swapping, leaving them vulnerable for a short while. Some characters have special items that improve their taunts, giving them special properties.
 ## 7. Stats
 Each character has certain base stats, and can be equipped with different items, empowering them.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/23.png?raw=true" width = "250" height = "250" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/23.png?raw=true" width = "350" height = "250" alt="Error loading img"><br>
 There are 4 different stats:
 Strength (STR): Increases melee attacks’ damage.
 Constitution (CON): Decreases damage taken.
