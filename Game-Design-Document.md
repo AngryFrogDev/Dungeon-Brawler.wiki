@@ -21,7 +21,7 @@ In the picture, for instance, the dwarf and fighter would be fighting at the top
 ### 2.1. Combat
 Every single mechanic must be cohesive with the rest in order to provide the best possible combat experience.
 ### 2.2. Accessibility
-Our game must be accessible and simple enough so that a new player can win some matches after playing 4 or 5 times against an experienced one.
+Our game must be accessible and simple enough so that a new player can win some matches after playing 3 or 4 times against an experienced one.
 ### 2.3. Coordination
 We want to encourage players to use our very distinctive mechanics and have fun with them, so mechanics related to 2vs2 encounters must feel rewarding and relevant.
 ## 3. References
