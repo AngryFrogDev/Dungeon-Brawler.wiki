@@ -145,7 +145,7 @@ Not all moves are cancelable, though. All basic attacks can be canceled into spe
 
 This can lead to unavoidable combinations of attacks or other strategies.
 ### 6.8. Swapping
-This mechanic is only available in 2vs2 matches. It has an individual cooldown. When activated and out of cooldown, the user switches positions with their teammate. The ability then goes on cooldown only for the player who used it, so the partners’ is still available (assuming they hadn't used it).
+This mechanic is only available in 2vs2 matches. It has an individual cooldown (CD). When activated, if none of the team players are being attacked and the ability is out of CD, the user switches positions with their teammate. The ability then goes on cooldown only for the player who used it, so the partners’ is still available (assuming they hadn't used it).
 Characters perform a taunt upon swapping, leaving them vulnerable for a short while. Some characters have special items that improve their taunts, giving them special properties.
 ## 7. Stats
 
