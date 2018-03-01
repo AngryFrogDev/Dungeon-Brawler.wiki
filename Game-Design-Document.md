@@ -407,27 +407,60 @@ Move speed: 2
 Jump speed: 3
 Jump arc: Average
 Life: 6
-### 10.4.2. Basic attacks (Sprites still in production)
+### 10.4.2. Basic attacks
 
-**Standing light attack:** Far reaching “Show animation frame”
-**Standing heavy attack:** Can be used as a reliable anti air“Show animation frame”
-**Crouching light attack:** Far reaching“Show animation frame”
-**Crouching heavy attack:** Should come out fast and have low range“Show animation frame”
-**Jumping light attack:** “Show animation frame”
-**Jumping heavy attack:** “Show animation frame”
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric1.png)
+
+**Standing light attack** Far reaching
+
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric2.png)
+
+**Standing heavy attack** Can be used as a reliable anti air
+
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric3.png)
+
+**Crouching light attack** Far reaching
+
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric4.png)
+
+**Crouching heavy attack** Should come out fast and have low range
+
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric5.png)
+
+**Jumping light attack**
+
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric6.png)
+
+**Jumping heavy attack**
 
 FRAMEDATA TABLE
 
 ### 10.4.2. Special moves (Sprites still in production)
 
-**Standing special 1, Boomacerang:** A mace throw that will behave like a boomerang, hitting once when it goes and another one when it comes back. It will always travel a certain distance before coming back  .“Show animation frame”
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric7.png)
+
+**Standing special 1, Boomacerang:** A mace throw that will behave like a boomerang, hitting once when it goes and another one when it comes back. It will always travel a certain distance before coming back  .
+
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric8.png)
+
 **Standing special 2, Holy mark:** A counter move, in which the character will enter a defensive stance and then, if attacked, counter attack. If he is not attacked during the counter state he can be punished. The character can be grabbed while in the counter state.
 
 If the counter is successful, the opponent will be marked, and if the cleric or his ally hit the opponent while marked, they will be healed (only the attacker).
-“Show animation frame”
-**Crouching special 1, Charge of faith:** A tackle with the shield that can bypass projectiles if timed correctly. It does not travel much distance but it has not much recovery either and provides a favorable knockdown.“Show animation frame”
-**Crouching special 2, Ground slam:** A heavy hit in the floor that is punishable if blocked up close but not if spaced correctly. If it hits the enemy it should launch them into the air, which should allow the paladin to confirm Boomacerang or Charge of faith“Show animation frame”
-**Jumping special 1, Sacred light:** An air projectile that travels horizontally and slowly. It should only be thrown from the highest point of the jumping arc. “Show animation frame”
+
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric9.png)
+
+**Crouching special 1, Charge of faith:** A tackle with the shield that can bypass projectiles if timed correctly. It does not travel much distance but it has not much recovery either and provides a favorable knockdown.
+
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric10.png)
+
+**Crouching special 2, Ground slam:** A heavy hit in the floor that is punishable if blocked up close but not if spaced correctly. If it hits the enemy it should launch them into the air, which should allow the paladin to confirm Boomacerang or Charge of faith.
+
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric11.png)
+
+**Jumping special 1, Sacred light:** An air projectile that travels horizontally and slowly. It should only be thrown from the highest point of the jumping arc.
+
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric12.png)
+
 **Jumping special 2, Air slam:** A vertical slam into the ground that knocks the opponent. It should have a lot of recovery, but also enough blockstun in order for it to be safe on block.“Show animation frame”
 
 FRAMEDATA TABLE
