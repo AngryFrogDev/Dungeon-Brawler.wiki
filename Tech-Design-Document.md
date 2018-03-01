@@ -62,7 +62,13 @@ Defines will be written in **all caps** with an **underscore** between words:
 ```c++
 #define GLOBAL_SOMETHING
 ```
-Class Defines must begin with **md_**.
+Class Defines must begin and end with **__**.
+```c++
+#ifndef __CLASS_NAME__
+#define __CLASS_NAME__
+    [...]
+#endif
+```
 
 
 **Structs**
