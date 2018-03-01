@@ -265,10 +265,15 @@ FRAMEDATA TABLE
 ### 10.1.3. Special moves (Sprites still in production)
 
 **Standing special 1, Dagger throw:** The warrior throws a dagger. While it is in the screen no, other dagger can be thrown; and if it collides with another projectile both will disappear (unless it is a mage fireball, in that case only the dagger will). Comes out fast, travels fast and recovers fast, but doesn’t do much damage.
+
 **Standing special 2, Bladestorm:** A spin with the sword that travels forward avoiding all kinds of projectiles and dealing massive damage, but starts and recovers slowly. It hits multiple times
+
 **Crouching special 1, Charge:** A tackle with the sword that travels more distance than the “Standing special 2”, has less recovery and allows leaves the opponent airborne to follow up with other attack.
+
 **Crouching special 2, Swordyuken:** An invincible upper slash with the sword that can be used as an anti air but can be severely punished if blocked.
+
 **Jumping special 1, Glory fall:** A dive kick that modifies the expected jump trajectory.
+
 **Jumping special 2, Cross slash:** A jump stab which hitbox is behind the warrior, useful to cross the opponent while airborne and forcing them to quickly change the guard.
 
 FRAMEDATA TABLE
@@ -287,16 +292,16 @@ Jump arc: Wide
 Life: 4
 ### 10.2.2. Basic attacks
 
-**Standing light attack: **
+**Standing light attack:**
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/49.png?raw=true" width = "120" height = "80" alt="Error loading img"><br>
 **Standing heavy attack:**
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/50.png?raw=true" width = "150" height = "100" alt="Error loading img"><br>
 **Crouching light attack:** “Yet to decide/ make”
-**Crouching heavy attack: **
+**Crouching heavy attack:**
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/51.png?raw=true" width = "130" height = "60" alt="Error loading img"><br>
-**Jumping light attack: **
+**Jumping light attack:**
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/52v2.png?raw=true" width = "175" height = "80" alt="Error loading img"><br>
-**Jumping heavy attack: **
+**Jumping heavy attack:**
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/52.png?raw=true" width = "100" height = "175" alt="Error loading img"><br>
 
 FRAMEDATA TABLE
@@ -312,9 +317,8 @@ FRAMEDATA TABLE
 **Crouching special 2, Arcane seal:** Places an arcane symbol in the ground, and can be detonated using the same input. It can be detonated regardless of the lane in which the player is in.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/56.png?raw=true" width = "260" height = "75" alt="Error loading img"><br>
 **Jumping special 1, Cross fireball:** A fireball similar to the one that is thrown in the standing special 1, but it travels diagonally and it pushes the mage backwards in air.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/57.png?raw=true" width = "450" height = "150" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/57.png?raw=true" width = "150" height = "150" alt="Error loading img"><br>
 **Jumping special 2, Double jump:** Double jump.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/58.png?raw=true" width = "110" height = "70" alt="Error loading img"><br>
 
 FRAMEDATA TABLE
 
@@ -335,26 +339,24 @@ Life: 3
 ### 10.3.2. Basic attacks
 
 **Standing light attack:**
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/58.png?raw=true" width = "110" height = "70" alt="Error loading img"><br>
 **Standing heavy attack:**
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/59.png?raw=true" width = "110" height = "70" alt="Error loading img"><br>
 **Crouching light attack:**
- 
+ <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/60.png?raw=true" width = "110" height = "60" alt="Error loading img"><br>
 **Crouching heavy attack:** It is a slide that moves the character forward 
-
-
-
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/61.png?raw=true" width = "120" height = "40" alt="Error loading img"><br>
 **Jumping light attack:**
- 
+ <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/62.png?raw=true" width = "130" height = "75" alt="Error loading img"><br>
 **Jumping heavy attack:** 
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/.png?raw=true" width = "50" height = "110" alt="Error loading img"><br>63
 
 FRAMEDATA TABLE
 
 ### 10.3.2. Special moves
 
 **Standing special 1, Fetch it:** A knife is thrown in the air, which follows a narrow parabolic trajectory. It is a useful tool to pressure, as the rogue can keep attacking but the opponent while he has to mind that the knife is falling.
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/64.png?raw=true" width = "125" height = "140" alt="Error loading img"><br>
 **Standing special 2, Sword dance:** This is a Rekka move, which consists of 3 different consecutive strikes. The player has to press the special button again in order to do the next phase of the chain.
 
 The first part is similar to the standing heavy attack, but it moves the Rogue a bit forward. The second part is a overhead move, and the third one is a powerful kick that knocks down the opponent. This moves should be able to naturally combo. 
