@@ -40,7 +40,7 @@ Character proportions are fairly realistic, however, there are some consideratio
   ![](https://i.imgur.com/p9D4RIi.png)
 
 
-**REMINDER:** These are just general ideas, they do not have to be followed strictly under any circumstance. In some cases, character designs may break these guides because of the nature of the character. An example of this case would be the Wizard, who does not share the proportions of the rest of male characters.
+**REMINDER:** These are just general ideas, they do not have to be followed strictly under any circumstance. In some cases, character designs may break these guides because of the nature of the character. An example of this case would be the Mage, who does not share the proportions of the rest of male characters.
 
 #### Posing
 Characters are placed in a 2D environment facing each other. However, the player doesn't have to see the side of the character, but the character placed in a 3/4 perspective. This is the most common way to place characters in 2D fighting games. 
@@ -79,6 +79,18 @@ On the other hand, it is not required for characters to have so much detail on t
 ### Color Palette
 #### Main color palette
 #### Secondary color palette
+As players could select the same character for a match, characters must have, at least, a secondary color palette to easily distinguish one from the other. 
+Secondary color palettes are created basically by modifying the original sprite using the Hue/Saturation or Color Balance options in Photoshop. However, this is an automatic way of creating new color palettes, so this changes should just be applied to character clothes and not to their skin, as results are usually unappealing. 
+
+**Secondary color palete for the Mage**
+![](https://i.imgur.com/pPglmrj.png)
+
+**Secondary color palette for the Rogue**
+![](https://i.imgur.com/3G7elqz.png)
+
+**Secondary color palette for the Fighter**
+**Secondary color palette for the Paladin**
+
 # **Technical Guidelines**
 ### Tools
 #### Photoshop
