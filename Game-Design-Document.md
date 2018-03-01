@@ -26,17 +26,17 @@ Our game must be accessible and simple enough so that a new player can win some 
 ### 2.3. Coordination
 We want to encourage players to use our very distinctive mechanics and have fun with them, so mechanics related to 2vs2 encounters must feel rewarding and relevant.
 ## 3. References
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/5.png?raw=true" width = "200" height = "140" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/6.png?raw=true" width = "200" height = "140" alt="Error loading img"><br>
 **Street Fighter 2.** A tree can’t grow without roots. We will keep in mind this classic game in order to develop our very own character mechanics and movesets.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/6.png?raw=true" width = "350" height = "170" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/7.png?raw=true" width = "350" height = "170" alt="Error loading img"><br>
 **Blade & Soul.** Even when we are talking about a 3D action-based MMORPG, Blade & Soul has what probably is the closest instance of the 2vs2 mode we aim to achieve, bringing tag mode to the multiplayer scene.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/7.png?raw=true" width = "300" height = "160" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/8.png?raw=true" width = "300" height = "160" alt="Error loading img"><br>
 **Battlerite.** Thanks to its upgrading mechanic, each Battlerite round feels different and fresh. We will use an item-based system inspired on Battlerite’s, so that our game provides the same feel to our players.
 ## 3. World and story
 It’s been a hell of a ride. Mercenaries, monsters, smelly tavern fights, poorly rewarded quests… everything just to get to this goddamn treasure. Oh, and save the world from a basically inevitable destruction, of course! The only thing between you and your objectives are Synn, lord of the dragons, and this two dudes who dare to claim sharing your same goals. Show them who are the real bosses here!
 ## 4. Characters
 ### 4.1. The Warrior
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/8.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/9.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
 It’s been three days since the war started. The battlefield is covered in blood, and not even the slightest piece of land is safe from holding a knight’s dead body.
 
 The thrill of battle is kept alive by the unmistakable sound of blades clashing in the frenzy of combat. Of a combat. Of a man. Of a hero.
@@ -51,7 +51,7 @@ The warrior, about to lose consciousness, mumbles:
 -And glory.
 
 ### 4.2. The Mage
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/9.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/10.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
 I was eleven years old. My sister and I were harvesting the few vegetables that had managed to grow that year when the orcs arrived. There were dozens of them, and they were armed and hungry.
 Everyone started panicking. I ran as fast as I could, while holding my sister’s hand, but she was too slow. An orc who was riding a huge boar grabbed her by her leg. My sister, who still had her sickle, stabbed the orc’s abdomen with it, who immediately let her go, making her roll on the floor for several meters before stopping, unconscious. The orc was furious.
 He dismounted, and approached my sister. He then raised his axe, and right when he was going to deal the killing blow… he was pierced by a lightning.
@@ -59,13 +59,13 @@ The sky was clear. There wasn’t a single lonely cloud; it hadn’t rained for 
 
 The next day, the mysterious mage summoned rain, and our vegetation magically grew, healthier and stronger than ever. We offered him all the rewards we could afford, but he only accepted an old book one of the villagers’ family had had for hundreds of years. Then, just as he appeared, he vanished.
 ### 4.3. The Rogue
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/10.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/11.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
 It's a cold night in the forest. All anyone can hear are the slight, quiet whistlings of the tree leaves dancing to a calm, sweet breeze, and the hushed murmurs of a group of mercenaries, conversing around a bonfire about what they will spend their generous reward on after they successfully escort the suspicious, but nevertheless wealthy dealer.
 
 One of them stands up, it's time to guard shift. He then walks all the way to the back of the carriage, but his fellow is not there. It's too dark to see anything... anything except for a dim light he can't help to notice. It's coming from the chariot, where the priceless mercancy is supposed to be. He checks his surroundings, nothing. No one is there. Driven by curiosity, he carefully proceeds to open the curtain; just to reveal the lying corpses of the dealer and his partner.
 Bewildered, he runs back to the bonfire, to alarm the other mercenaries... but no one is there. The last thing he sees is a blurred shadow, and the last thing he hears is the slight, quiet whistling of a knife’s blade.
 ### 4.4. The Paladin
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/11.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/12.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
 The baby is crying, and the whole village is on fire. The baby is crying, but his mother isn’t moving.
 
 One of the pirates finds him.
