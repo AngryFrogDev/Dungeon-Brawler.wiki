@@ -260,7 +260,7 @@ Life: 5
 **Jumping light attack:**
 **Jumping heavy attack:**
 
-FRAMEDATA TABLE
+<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD1.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
 
 ### 10.1.3. Special moves (Sprites still in production)
 
@@ -276,7 +276,7 @@ FRAMEDATA TABLE
 
 **Jumping special 2, Cross slash:** A jump stab which hitbox is behind the warrior, useful to cross the opponent while airborne and forcing them to quickly change the guard.
 
-FRAMEDATA TABLE
+<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD2.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
 
 ### 10.1.4. Super move
 
@@ -309,7 +309,7 @@ Life: 4
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/52.png?raw=true" width = "100" height = "175" alt="Error loading img"><br>
 **Jumping heavy attack**
 
-FRAMEDATA TABLE
+<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD3.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
 
 ### 10.2.2. Special moves
 
@@ -330,7 +330,7 @@ FRAMEDATA TABLE
 
 **Jumping special 2, Double jump:** Double jump.
 
-FRAMEDATA TABLE
+<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD4.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
 
 ### 10.2.3. Super move
 
@@ -366,7 +366,7 @@ Life: 3
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/63.png?raw=true" width = "50" height = "110" alt="Error loading img"><br>
 **Jumping heavy attack** 
 
-FRAMEDATA TABLE
+<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD5.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
 
 ### 10.3.2. Special moves
 
@@ -393,7 +393,7 @@ Last but not least, the player can cancel any of the Rekka part into any other o
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/72.png?raw=true" width = "170" height = "60" alt="Error loading img"><br>
 **Jumping special 2, Airdash:** An airdash.
 
-FRAMEDATA TABLE
+<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD6.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
 	
 ### 10.3.3. Super move
 
@@ -410,48 +410,59 @@ Life: 6
 ### 10.4.2. Basic attacks
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric1.png)
+
 **Standing light attack** Far reaching
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric2.png)
+
 **Standing heavy attack** Can be used as a reliable anti air
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric3.png)
+
 **Crouching light attack** Far reaching
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric4.png)
+
 **Crouching heavy attack** Should come out fast and have low range
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric5.png)
+
 **Jumping light attack**
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric6.png)
+
 **Jumping heavy attack**
 
-FRAMEDATA TABLE
+<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD7.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
 
 ### 10.4.2. Special moves (Sprites still in production)
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric7.png)
+
 **Standing special 1, Boomacerang:** A mace throw that will behave like a boomerang, hitting once when it goes and another one when it comes back. It will always travel a certain distance before coming back  .
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric8.png)
+
 **Standing special 2, Holy mark:** A counter move, in which the character will enter a defensive stance and then, if attacked, counter attack. If he is not attacked during the counter state he can be punished. The character can be grabbed while in the counter state.
 
 If the counter is successful, the opponent will be marked, and if the cleric or his ally hit the opponent while marked, they will be healed (only the attacker).
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric9.png)
+
 **Crouching special 1, Charge of faith:** A tackle with the shield that can bypass projectiles if timed correctly. It does not travel much distance but it has not much recovery either and provides a favorable knockdown.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric10.png)
+
 **Crouching special 2, Ground slam:** A heavy hit in the floor that is punishable if blocked up close but not if spaced correctly. If it hits the enemy it should launch them into the air, which should allow the paladin to confirm Boomacerang or Charge of faith.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric11.png)
+
 **Jumping special 1, Sacred light:** An air projectile that travels horizontally and slowly. It should only be thrown from the highest point of the jumping arc.
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric12.png)
 
 **Jumping special 2, Air slam:** A vertical slam into the ground that knocks the opponent. It should have a lot of recovery, but also enough blockstun in order for it to be safe on block.“Show animation frame”
 
-FRAMEDATA TABLE
+<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD8.JPG?raw=true" width = "390" height = "110" alt="Error loading img"><br>
 
 ### 10.4.3. Super move
 
