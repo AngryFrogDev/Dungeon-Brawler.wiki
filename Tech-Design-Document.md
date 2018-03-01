@@ -131,7 +131,7 @@ Branches will be written following the **kebab-case** style:
 good-branch-name
 ```
 
-## Initialization
+## Variable initialization
 All variables must be initialized unless there is a **very strong** reason not to do so. This is especially important with pointers. There are no excuses for not initializing a pointer with nullptr.
 
 ## Comments
