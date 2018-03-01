@@ -1,4 +1,4 @@
-## Art Style
+# **Art Style**
 ### Overall Mood Analysis
 When talking about the mood of the game, what **must** stand out is its old-fashioned style which immediately has to bring the player back to the arcade era. In order to do that, our intention is to keep as faithful to the original art style of Dungeons and Dragons: Shadow over Mystara as possible, which means that new art won't be required except in some specific cases, like:
 * Missing assets
@@ -15,7 +15,9 @@ As stated above, our main intention is to use as many existing assets from the o
 
 ### Character Art
 #### Character creation pipelines
+When creating original art
 ![](https://i.imgur.com/4yQhbLx.png)
+*Character creation flowchart*
 
 
 #### Proportions
@@ -68,7 +70,7 @@ On the other hand, it is not required for characters to have so much detail on t
 ### Color Palette
 #### Main color palette
 #### Secondary color palette
-## Technical Guidelines
+# **Technical Guidelines**
 ### Tools
 #### Photoshop
 Photoshop is the main editing tool we will use during the project, as it's quite simple and accessible and all the members of the team are already familiar with it. 
