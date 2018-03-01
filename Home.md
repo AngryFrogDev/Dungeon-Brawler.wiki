@@ -1,4 +1,4 @@
-# "GAME NAME"
+# DUNGEON BRAWLERS
 
 Our game takes the visuals from Shadow Over Mystara and puts them into a competitive 2D fighting game! 
 
