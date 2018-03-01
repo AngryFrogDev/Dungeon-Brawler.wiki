@@ -363,16 +363,15 @@ The first part is similar to the standing heavy attack, but it moves the Rogue a
 
 Last but not least, the player can cancel any of the Rekka part into any other of his specials.  
 
-**Crouching special 1, Roll:** An evasive maneuver forward which is invincible but doesn’t do any damage, it is just an evasive maneuver.
-
+**Crouching special 1, Roll:** An evasive maneuver forward which is invincible but doesn’t do any damage.
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/68.png?raw=true" width = "40" height = "60" alt="Error loading img"><br>
 **Crouching special 2, Cross kick:** A grounded dash in which at the end of it the rogue performs a kick. If it has crossed the opponent, the kick will be directed towards the opponent anyways.
                                                        
 
 **Jumping special 1, Arrow shot:** An arrow shot that travels diagonally with a wide angle respect to the ground. If thrown from the maximum height, the rogue should be able to airdash after it  “Still has to be ripped off”
 
-
 **Jumping special 2, Airdash:** An airdash.
-
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/72.png?raw=true" width = "170" height = "60" alt="Error loading img"><br>
 FRAMEDATA TABLE
 	
 ### 10.3.3. Super move
