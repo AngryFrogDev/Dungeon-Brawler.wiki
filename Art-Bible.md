@@ -83,13 +83,20 @@ As players could select the same character for a match, characters must have, at
 Secondary color palettes are created basically by modifying the original sprite using the Hue/Saturation or Color Balance options in Photoshop. However, this is an automatic way of creating new color palettes, so this changes should just be applied to character clothes and not to their skin, as results are usually unappealing. 
 
 **Secondary color palete for the Mage**
-![](https://i.imgur.com/ozqmJc8.png)
+
+![](https://i.imgur.com/H2Q9zwB.png)
 
 **Secondary color palette for the Rogue**
+
 ![](https://i.imgur.com/eRF4f6u.png)
 
 **Secondary color palette for the Fighter**
+
+![](https://i.imgur.com/MsjNJTP.png)
+
 **Secondary color palette for the Paladin**
+
+![](https://i.imgur.com/tc3EMzL.png)
 
 # **Technical Guidelines**
 ### Tools
