@@ -2,10 +2,12 @@
 ## Fighting game design document (for PC)
 
 By Genís Bayó and Lucas García
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/1.png?raw=true" width = "200" height = "70" alt="Error loading img"><br>
 ## 1. Introduction
 ### 1.1. What
 Our goal is to create a fighting game based, in some way, on the arcade game Dungeons and Dragons: Shadow over Mystara. We will use its art and ambientation to provide a gameplay experience that reminds of the legendary role-playing game Dungeons and Dragons.
+<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/2.png?raw=true" width = "200" height = "400" alt="Error loading img"><br> <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/3.png?raw=true" width = "200" height = "400" alt="Error loading img"><br>
 
 ### 1.2. Why
 We want to make a fun, dynamic and fast paced game that you can play with your friends, while beating the hell up of them and showcasing your skills, which screams... “Fighting game!”. To make it unique, though, we also wanted to make it accessible to newcomers, and expand the maximum amount of simultaneous players to 4, while keeping the iconic 1vs1 combat of the genre, which screams... “learn to count!”; and brings us to our next point.
