@@ -14,6 +14,7 @@ As stated above, our main intention is to use as many existing assets from the o
 ![](https://i.imgur.com/XE4CU1f.png)  ![](https://i.imgur.com/s56bX2K.png)
 
 ### Character Art
+### Character creation pipelines
 #### Proportions
 Character proportions are fairly realistic, however, there are some considerations and relations to take into account if new characters were added:
    - Male characters are generally quite bulky and heavy-looking.  
