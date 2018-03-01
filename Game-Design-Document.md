@@ -294,6 +294,7 @@ Life: 4
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/49.png?raw=true" width = "120" height = "80" alt="Error loading img"><br>
 **Standing light attack**
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/50.png?raw=true" width = "150" height = "100" alt="Error loading img"><br>
 **Standing heavy attack**
 
@@ -301,23 +302,29 @@ Life: 4
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/51.png?raw=true" width = "130" height = "60" alt="Error loading img"><br>
 **Crouching heavy attack**
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/52v2.png?raw=true" width = "175" height = "80" alt="Error loading img"><br>
 **Jumping light attack**
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/52.png?raw=true" width = "100" height = "175" alt="Error loading img"><br>
 **Jumping heavy attack**
 
 FRAMEDATA TABLE
 
-10.2.2. Special moves
+### 10.2.2. Special moves
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/53.png?raw=true" width = "350" height = "100" alt="Error loading img"><br>
 **Standing special 1, Fireball:** A fireball that does considerable damage and travels slow enough to be followed up with pressure after using it.
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/54.png?raw=true" width = "375" height = "210" alt="Error loading img"><br>
 **Standing special 2, Pillar of flames:** A pillar of flames that will come out at a certain distance. If blocked it will leave the mage at advantage (high blockstun).
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/55.png?raw=true" width = "380" height = "220" alt="Error loading img"><br>
 **Crouching special 1, Lightning bolt:** A lightning bolt directed upwards diagonally intended to be used as an anti air or combo extender.
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/56.png?raw=true" width = "260" height = "75" alt="Error loading img"><br>
 **Crouching special 2, Arcane seal:** Places an arcane symbol in the ground, and can be detonated using the same input. It can be detonated regardless of the lane in which the player is in.
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/57.png?raw=true" width = "150" height = "150" alt="Error loading img"><br>
 **Jumping special 1, Dive-fireball:** A fireball similar to the one that is thrown in the standing special 1, but it travels diagonally and it pushes the mage backwards in air.
 
@@ -341,41 +348,49 @@ Jump arc: Narrow
 Life: 3
 ### 10.3.2. Basic attacks
 
-**Standing light attack:**
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/58.png?raw=true" width = "110" height = "70" alt="Error loading img"><br>
-**Standing heavy attack:**
+**Standing light attack**
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/59.png?raw=true" width = "110" height = "70" alt="Error loading img"><br>
-**Crouching light attack:**
+**Standing heavy attack**
+
  <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/60.png?raw=true" width = "110" height = "60" alt="Error loading img"><br>
-**Crouching heavy attack:** It is a slide that moves the character forward 
+**Crouching light attack**
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/61.png?raw=true" width = "120" height = "40" alt="Error loading img"><br>
-**Jumping light attack:**
+**Crouching heavy attack** It is a slide that moves the character forward 
+
  <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/62.png?raw=true" width = "130" height = "75" alt="Error loading img"><br>
-**Jumping heavy attack:** 
+**Jumping light attack**
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/63.png?raw=true" width = "50" height = "110" alt="Error loading img"><br>
+**Jumping heavy attack** 
 
 FRAMEDATA TABLE
 
 ### 10.3.2. Special moves
 
-**Standing special 1, Fetch it:** A knife is thrown in the air, which follows a narrow parabolic trajectory. It is a useful tool to pressure, as the rogue can keep attacking but the opponent while he has to mind that the knife is falling.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/64.png?raw=true" width = "125" height = "140" alt="Error loading img"><br>
-**Standing special 2, Sword dance:** This is a Rekka move, which consists of 3 different consecutive strikes. The player has to press the special button again in order to do the next phase of the chain.
+**Standing special 1, Fetch it:** A knife is thrown in the air, which follows a narrow parabolic trajectory. It is a useful tool to pressure, as the rogue can keep attacking but the opponent while he has to mind that the knife is falling.
+
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Rekka.png)
+**Standing special 2, Sword dance:** This is a Rekka move, which consists of 3 different consecutive strikes. The player has to press the special button again in order to do the next phase of the chain.
 
 The first part is similar to the standing heavy attack, but it moves the Rogue a bit forward. The second part is a overhead move, and the third one is a powerful kick that knocks down the opponent. This moves should be able to naturally combo. 
 
 Last but not least, the player can cancel any of the Rekka part into any other of his specials.  
 
-**Crouching special 1, Roll:** An evasive maneuver forward which is invincible but doesn’t do any damage.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/68.png?raw=true" width = "40" height = "60" alt="Error loading img"><br>
-**Crouching special 2, Cross kick:** A grounded dash in which at the end of it the rogue performs a kick. If it has crossed the opponent, the kick will be directed towards the opponent anyways.
+**Crouching special 1, Roll:** An evasive maneuver forward which is invincible but doesn’t do any damage.
+
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cross_kick.png)
+**Crouching special 2, Cross kick:** A grounded dash in which at the end of it the rogue performs a kick. If it has crossed the opponent, the kick will be directed towards the opponent anyways.
 
 **Jumping special 1, Arrow shot:** An arrow shot that travels diagonally with a wide angle respect to the ground. If thrown from the maximum height, the rogue should be able to airdash after it  “Still has to be ripped off”
 
-**Jumping special 2, Airdash:** An airdash.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/72.png?raw=true" width = "170" height = "60" alt="Error loading img"><br>
+**Jumping special 2, Airdash:** An airdash.
+
 FRAMEDATA TABLE
 	
 ### 10.3.3. Super move
