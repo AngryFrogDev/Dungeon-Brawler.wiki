@@ -12,6 +12,7 @@
   * [Variable Initialization](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document#variable-initialization)
   * [Comments](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document#comments)
   * [Braces](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document#braces)
+  * [Branching Policy](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Tech-Design-Document#branching-policy)
 * [QA Plan](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan)
 * [Production Plan](https://github.com/AngryFrogDev/ProjectII/wiki/Production-Plan)
 
