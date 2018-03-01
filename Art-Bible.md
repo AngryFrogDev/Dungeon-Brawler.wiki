@@ -74,10 +74,9 @@ On the other hand, it is not required for characters to have so much detail on t
 *Characters' faces are really undetailed but it does not affect gameplay in any way.*
  
 ### Scale
-### Camera
-
 ### Color Palette
 #### Main color palette
+The Main palette of each character has remained the same as in the base game, as we wanted to stick to it the most we could and we didn't find any reason to change any of them. 
 
 ![](https://i.imgur.com/PD0Qhul.png)
 
