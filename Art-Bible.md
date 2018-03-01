@@ -8,7 +8,7 @@ When talking about the mood of the game, what **must** stand out is its old-fash
 In any other case, original art should not be used.
 
 ### References
-As stated above, our main intention is to use as many existing assets from the [base game] https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/The-Base-Game) as we find it possible. Due to that, our major reference is, precisely, the original game, Dungeons and Dragons: Shadow over Mystara. 
+As stated above, our main intention is to use as many existing assets from the [base game] (https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/The-Base-Game) as we find it possible. Due to that, our major reference is, precisely, the original game, Dungeons and Dragons: Shadow over Mystara. 
 
 ![](https://i.imgur.com/2Ovf0QC.png)  ![](https://i.imgur.com/7tu2k0Y.png) 
 ![](https://i.imgur.com/XE4CU1f.png)  ![](https://i.imgur.com/s56bX2K.png)
