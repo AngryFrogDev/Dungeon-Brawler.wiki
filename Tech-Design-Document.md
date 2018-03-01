@@ -167,5 +167,22 @@ The **master** branch must reflect a _production ready_ state, meaning all pushe
 
 The **develop** branch will contain the latest delivered development changes _for the next release_.
 
+### Supporting branches
+Gitflow uses a variety of supporting branches to aid parallel development between team members as well as ease the tracking of features. Unlike the main branches, these branches always have a limited life time, since they will be removed eventually. They are categorized in three groups:
+
+* Feature branches
+* Release branches
+* Hotfix branches
+
+**Feature branches**
+
+Will branch off from:  
+**_develop_**  
+Must merge back to:  
+**_develop_**  
+Naming convention:  
+_**my-feature-name** (master, develop, release-* and hotfix-* are **not** allowed_)
+
+Feature branches are used to develop new features for the next or a future release. When starting development of a feature, the target release in which this feature will be does not need to be known. The essence of a feature branch is that it exists as long as the feature is in development, but will eventually be merged back into develop (to definitely add the new feature to the next release) or discarded (in case the feature is cut from the game, or if it was an unsucessful experiment).
 
 [<- Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/Art-Bible) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page ->](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan)
