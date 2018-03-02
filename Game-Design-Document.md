@@ -458,6 +458,7 @@ If the counter is successful, the opponent will be marked, and if the cleric or 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric11.png)
 
 **Jumping special 1, Sacred light:** An air projectile that travels horizontally and slowly. It should only be thrown from the highest point of the jumping arc.
+
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric12.png)
 
 **Jumping special 2, Air slam:** A vertical slam into the ground that knocks the opponent. It should have a lot of recovery, but also enough blockstun in order for it to be safe on block.“Show animation frame”
