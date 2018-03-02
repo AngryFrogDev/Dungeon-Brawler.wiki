@@ -78,6 +78,12 @@ When implementing scenarios, either existing ones or original ones, some conside
 ### Environment
 The setting of the game is a fantasy-medieval world. The environment of the stages should reflect that setting and do not contain anachronisms among its elements. 
 
+### Depth
+As matches can be up to 4 players at the same time, stages must be deep enough to provide space for the well development of the playing experience. 
+
+### Disposal
+If the walkable area is too up in the screen, the action will be overlapped by the UI. 
+
 ## Level of Detail
 ### What to detail?
 As players have to be more focused on the opponent's moves rather than on their own ones, characters must have clear and defined shapes to distinguish as fast as possible each action. Taking that into account, what required more level of detail is the shape and silhouette of a character. 
