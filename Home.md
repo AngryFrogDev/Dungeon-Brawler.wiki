@@ -1,25 +1,29 @@
 # DUNGEON BRAWLER
 
-Our game takes the visuals from Shadow Over Mystara and puts them into a competitive 2D fighting game! 
+Our game takes the visuals from Shadow Over Mystara and puts them into a 1v1 or **2v2 2D fighting game** without screen splitting. With a new take on fighting games, mixing it with RPG elements, players will face their opponents on **2 simultaneous 1v1 matches** that can affect each other! Our new **swapping** mechanic allows for new cooperation between players and the **RPG element** can help change the tide of the combat by selecting a item that modifies characteristics of the player before each new round. 
 
+## ANGRY FROG
+
+We are a team of 8 UPC's [Bachelor's Degree in Video Game Design and Development](https://www.citm.upc.edu/ing/estudis/grau-videojocs-bcn/) students working on a new game for our Project II class.
 
 ## OUR TEAM by responsibilities
 
-Lead | Lucas García: https://github.com/Skyway666
+**Lead** | [Lucas García](https://github.com/Skyway666)
 
-Manager | Marc Gascón: 
+**Design** | [Genís Bayó](https://github.com/retsnom9)
 
-Design | Genís Bayó: https://github.com/retsnom9
+**Art & Audio** | [Cristian Palos](https://github.com/kistofe)
 
-QA | Raul Morente: https://github.com/Akarumbra
+**UI** | [Clara Ratera](https://github.com/RustikTie)
 
-Art & Audio | Cristian Palos: https://github.com/kistofe
+**Code** | [Pol Ferrando](https://github.com/polferrando98)
 
-Code | Pol Ferrando: https://github.com/polferrando98
+**Code** | [Sergi Parra](https://github.com/t3m1X)
 
-Code | Sergi Parra: https://github.com/t3m1X
+**Manager** | [Marc Gascón](https://github.com/Bbaayyuu)
 
-UI | Clara Ratera: https://github.com/RustikTie
+**QA** | [Raul Morente](https://github.com/Akarumbra)
+
 
 
 ## INDEX 
