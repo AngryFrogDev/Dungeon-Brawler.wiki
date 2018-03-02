@@ -1,7 +1,5 @@
 ## Introduction
 
-[← Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/User-Interface-Document) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page →](https://github.com/AngryFrogDev/ProjectII/wiki/Art-Bible)
-
 # Audio Needed
 
 Audio | Type
@@ -52,3 +50,5 @@ Swap sound will be applied when two characters swap their position.
 Attack blocked FeedbackJump sound will be applied when a character jumps.
 
 Attack blocked sound will be applied when a character blocks an enemy attack.
+
+[← Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/User-Interface-Document) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page →](https://github.com/AngryFrogDev/ProjectII/wiki/Art-Bible)
