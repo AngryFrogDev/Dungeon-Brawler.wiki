@@ -85,7 +85,7 @@ The setting of the game is a fantasy-medieval world. The environment of the stag
 ### Depth
 As matches can be up to 4 players at the same time, stages must be deep enough to provide space for the well development of the playing experience. 
 
-![](https://i.imgur.com/ewPDLY2.png)
+![](https://i.imgur.com/z9jkEhk.png)
 
 *Example of a non valid scenario because of its depth. (Screenshot taken from the base game, D&D: Shadow over Mystara)*
 
