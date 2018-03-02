@@ -35,7 +35,7 @@ We want to encourage players to use our very distinctive mechanics and have fun 
 ## 4. World and Story
 It’s been a hell of a ride. Mercenaries, monsters, smelly tavern fights, poorly rewarded quests… everything just to get to this goddamn treasure. Oh, and save the world from a basically inevitable destruction, of course! The only thing between you and your objectives are Synn, lord of the dragons, and this two dudes who dare to claim sharing your same goals. Show them who are the real bosses here!
 ## 5. Characters
-### 4.1. The Warrior
+### 5.1. The Warrior
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/9.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
 It’s been three days since the war started. The battlefield is covered in blood, and not even the slightest piece of land is safe from holding a knight’s dead body.
 
@@ -50,7 +50,7 @@ The warrior, about to lose consciousness, mumbles:
 -For honor…- he thrusts his sword into the blood river, as he leans on it.
 -And glory.
 
-### 4.2. The Mage
+### 5.2. The Mage
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/10.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
 I was eleven years old. My sister and I were harvesting the few vegetables that had managed to grow that year when the orcs arrived. There were dozens of them, and they were armed and hungry.
 Everyone started panicking. I ran as fast as I could, while holding my sister’s hand, but she was too slow. An orc who was riding a huge boar grabbed her by her leg. My sister, who still had her sickle, stabbed the orc’s abdomen with it, who immediately let her go, making her roll on the floor for several meters before stopping, unconscious. The orc was furious.
@@ -58,13 +58,13 @@ He dismounted, and approached my sister. He then raised his axe, and right when 
 The sky was clear. There wasn’t a single lonely cloud; it hadn’t rained for months. But there it was. An orc being struck by a lightning. More of them were coming. As I started running towards my sister, I hit something. An invisible wall, that didn’t let me advance. I looked around, and every single villager was covered in what seemed to be some sort of wind barrier. Then, he appeared, out of nowhere. He was wearing quirky robes, and a huge hat. He walked up to the middle of the village, drawing attention from all the orcs, who immediately started charging against him. He raised his arms, and whispered something. The last thing I remember was seeing a rain of igneous rocks, falling from the sky and slaughtering the orc tribe.
 
 The next day, the mysterious mage summoned rain, and our vegetation magically grew, healthier and stronger than ever. We offered him all the rewards we could afford, but he only accepted an old book one of the villagers’ family had had for hundreds of years. Then, just as he appeared, he vanished.
-### 4.3. The Rogue
+### 5.3. The Rogue
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/11.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
 It's a cold night in the forest. All anyone can hear are the slight, quiet whistlings of the tree leaves dancing to a calm, sweet breeze, and the hushed murmurs of a group of mercenaries, conversing around a bonfire about what they will spend their generous reward on after they successfully escort the suspicious, but nevertheless wealthy dealer.
 
 One of them stands up, it's time to guard shift. He then walks all the way to the back of the carriage, but his fellow is not there. It's too dark to see anything... anything except for a dim light he can't help to notice. It's coming from the chariot, where the priceless mercancy is supposed to be. He checks his surroundings, nothing. No one is there. Driven by curiosity, he carefully proceeds to open the curtain; just to reveal the lying corpses of the dealer and his partner.
 Bewildered, he runs back to the bonfire, to alarm the other mercenaries... but no one is there. The last thing he sees is a blurred shadow, and the last thing he hears is the slight, quiet whistling of a knife’s blade.
-### 4.4. The Paladin
+### 5.4. The Paladin
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/12.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
 The baby is crying, and the whole village is on fire. The baby is crying, but his mother isn’t moving.
 
@@ -78,48 +78,48 @@ The paladin goes downstairs, and picks the baby up, who’s crying got even loud
 After a blinding flash of light, the baby stops crying.
 -What’s wrong, sweetheart? She says.
 ## 6. Rules
-### 5.1. 1vs1 combat
+### 6.1. 1vs1 combat
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_1.gif)
 
 This is the only kind of combat our game will dispose of. Players will confront each other in one-on-one duels until someone’s Health Points (HP) reach 0 or a certain time limit is exceeded.
-### 5.2. 1vs1 matches
+### 6.2. 1vs1 matches
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/13.png?raw=true" width = "160" height = "160" alt="Error loading img"><br>
 1vs1 matches will be best of 5 based. Whichever player first extinguishes their opponent’s HP, or the healthier one after the time ends, wins the round. Whoever wins 3 rounds, wins the encounter. If both players’ HP reach 0, it results into a tie, and they both get a round. If both players win 3 rounds due to a tie, they fight again until someone wins a round and, therefore, the match.
 
 Both players can pick the same character.
-### 5.3. 2vs2 matches
+### 6.3. 2vs2 matches
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/14.png?raw=true" width = "240" height = "150" alt="Error loading img"><br>
 2vs2 matches will be best of 5 based as well, but rounds won’t be over until at least one player has lost all their HP. If the time limit is exceeded, players enter the overtime phase, in which they progressively get stronger (by getting their stats increased, more on that later), up to a healthy limit, just to speed up the match.
 Regarding ties, same rules from 1vs1 matches apply.
 
 Each team has to pick two different characters, but both teams can have the same ones.
 ## 7. General Mechanics
-### 6.1. Basic movement
+### 7.1. Basic movement
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/15.png?raw=true" width = "410" height = "240" alt="Error loading img"><br>
 The player will be able to move left, right, crouch and jump (backwards, upwards or forward). Characters are unable to move while crouching, but they still can block and attack.
 
-### 6.2. Character orientation
+### 7.2. Character orientation
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/16.png?raw=true" width = "900" height = "250" alt="Error loading img"><br>
 Characters will always face their opponent, which means that their front and back “sides” constantly change depending on their position.
 Moves are always directed towards the direction the character is facing.
 
-### 6.3. Blocking
+### 7.3. Blocking
 ![](https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/17v2.png)
 
 Blocking is performed by moving back (standing block) or down + back (crouching block) while an attack is being performed at a certain distance.
 
 Some attacks must be blocked either while standing (overheads) or crouching (lows), and some of them can be blocked either way (mids). If an attack is blocked, it deals considerably reduced damage.
-### 6.4 Knockdown
+### 7.4 Knockdown
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_2.gif)
 
 When a character is knocked down, he first remains in the air, in a state where he still can be hit (juggle state). If, while in juggle state, the character is attacked, it leaves juggle state. If it hits the ground, it remains laying there for a moment and then stands up, being unable to neither attack nor be attacked.
 
-### 6.5. Super gauge
+### 7.5. Super gauge
 
 The super gauge is a bar filled by both attacking and being attacked. If an attack connects, more “super points” are received, lowered on blocked attacks. Once the super gauge is completely filled, the character’s super move can be used.
-### 6.6. Moves
+### 7.6. Moves
 We will now describe all the non-basic movement actions. Most of them consist of attacks that harm the player, but they can also have other purposes.
-### 6.6.1. Basic attacks
+### 7.6.1. Basic attacks
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/19.png?raw=true" width = "690" height = "390" alt="Error loading img"><br>
 Basic attacks have no special properties. They usually consist of punches, kicks and weapon strikes. The player can execute either light or heavy basic attacks; heavier attacks being slower, wider, dealing more damage and having a longer hitstun (more on that later), and lighter attacks being faster but narrower, dealing a lower amount of damage and having a shorter hitstun. In our game, attacks change depending on the characters’ state (idling, jumping or crouching). Considering each character has a heavy and a light attack, this gives us a total of 6 basic attacks per character. 
 
@@ -136,26 +136,26 @@ Regardless of being heavy or light, all attacks share the same properties:
 **Low/Mid/Overhead:** Indicates if the attack hits Low, Mid or Overhead.
 **Range:** How far the attack reaches.
 **Damage:** Amount of life that the opponent loses if the attack hits him
-### 6.6.2. Special moves
+### 7.6.2. Special moves
 Special moves are what really make characters unique. They can consist of a wide variety of actions: tackles, projectiles, defensive moves (counter attacks), special movements (dashes, double jumps... ), etc.
 
 Since each character has two special attacks, which also change depending on the state, they have a total of 6 special moves.
 They share some properties with Basic Attacks, but since they are so unique there’s no use in describing them all here. Therefore, they will be further explained in the movelists section.
 
-### 6.6.3. Grab
+### 7.6.3. Grab
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_3.gif)
 
 Grabs are close range attacks that can not be blocked. Their main purpose is to be able to punish opponents who use block too much. They always knock the enemy down, but their recovery prevent the player from being able to attack while the enemy is airborne.
 
-### 6.6.4. Super
+### 7.6.4. Super
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/21.png?raw=true" width = "560" height = "320" alt="Error loading img"><br>
 Supers can only performed when the super gauge is filled. They are really powerful moves, and every character has its own.
-### 6.7. Canceling
+### 7.7. Canceling
 Canceling means starting a move during the recovery time of another one (if it’s an attack, it must have connected first, even if it has been blocked), resulting on the recovery animation of the previous one getting skipped.
 Not all moves are cancelable, though. All basic attacks can be canceled into special moves, and both basic attacks and special moves can be canceled into super ones.
 
 This can lead to unavoidable combinations of attacks or other strategies.
-### 6.8. Swapping
+### 7.8. Swapping
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/22.png?raw=true" width = "130" height = "100" alt="Error loading img"><br>
 This mechanic is only available in 2vs2 matches. It has an individual cooldown (CD). When activated, if none of the team players are being attacked and the ability is out of CD, the user switches positions with their teammate. The ability then goes on cooldown only for the player who used it, so the partners’ is still available (assuming they hadn't used it).
 Characters perform a taunt upon swapping, leaving them vulnerable for a short while. Some characters have special items that improve their taunts, giving them special properties.
@@ -173,7 +173,7 @@ Intelligence (INT): Increases damage with projectiles and healing/shielding.
 There are two types of items, the general ones, which can be used by any character, and the special ones, which are character-specific.
 Since matches are best of 5 based, the maximum amount of items a character can get per match will be 5. Before every round, the player will be able to pick one object. The first and fourth objects picked will be special ones, and the rest of them general ones. Here’s a scheme:
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/25.png?raw=true" width = "700" height = "200" alt="Error loading img"><br>
-### 8.1. General Items
+### 9.1. General Items
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/26.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Gauntlets of power:** +2 STR. **Description:** This gauntlets sure give power.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/27.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
@@ -186,37 +186,37 @@ Since matches are best of 5 based, the maximum amount of items a character can g
 **Flame shield:** +1 CON, +1 STR. **Description:** The inscription says: @#$%!.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/31.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Bottle of Efreet:** +1 CON, +1 INT. **Description:** A bottle from Efreet.
-### 8.2. Special Items
+### 9.2. Special Items
 Every character has three special items: a helm, a chest piece of armor and a weapon. Weapons can only be equipped in 2vs2 matches, since they interact with the swap mechanic.
-### 8.2.1. Warrior Items
+### 9.2.1. Warrior Items
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/32.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Plate helm:** Allows you to cancel your divekick by pressing the Special Button again.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/33.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
 **Plate armor:** You can now control your direction while using your bladestorm.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/34.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **The dragon Slayer:** Thirst for blood also forces both enemies’ swap ability to go on cooldown.
-### 8.2.2. Mage Items
+### 9.2.2. Mage Items
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/35.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Wizard hat:** +25% of speed to Fireball.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/36.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
 **Mage robe:** Increases melee attacks’ range. (To do so, particles are added at the end of the mage’s staff).
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/37.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Elemental staff:** After swapping, the mage casts an air shield that protects him from any harm during the duration of the swap recovery.
-### 8.2.1. Rogue Items
+### 9.2.1. Rogue Items
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/38.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Thief hood:** After using Airdash backwards, gain 1 second of invisibility.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/39.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
 **Leather cloak:** Grants +1 DEX for 1 second after using Roll.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/40.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Storm dagger:** Upon swapping, stabs forward, dealing moderate damage and causing a hitstun equal to the swap recovery time.
-### 8.2.1. Paladin Items
+### 9.2.1. Paladin Items
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/41.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Holy crown:** Each individual heal or shield also heals for a small extra amount.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/42.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
 **Mail armor:** Grants extra super points upon being hit. Effect reduced if the attack is blocked or parried.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/43.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Purifying mace:** Swapping grants a quickly decaying shield to you and your ally.
-## 11. Scenarios & environmental obstacles
+## 10. Scenarios & environmental obstacles
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/44.png?raw=true" width = "610" height = "350" alt="Error loading img"><br>
 Players will be able to choose between different scenarios. Each scenario will have a certain type of obstacle. Obstacles will give a specific hint before appearing, and they will deal damage, as well as knocking the player’s character up, if they are not dodged. This will provide dynamism to matches.
 
@@ -241,17 +241,17 @@ Synn’s dungeon
 **Obstacle:**
 Synn, the dragon. Similar to the Goblin carriage, but affects both lanes. The dragon will show and, after a short while, spit fire. Players in the upper lane will have to jump and players in the bottom one will have to crouch in order to dodge it.
 
-## 10. Character Mechanics
+## 11. Character Mechanics
 In this part of the document, all the movesets for the different characters will be explained with detail. Attack properties (startup, recovery, damage, range…) will not be put with 100% accuracy, as it’s not possible to know it without testing the game first, but numbers from 1-6 (where 1 is really low and 6 is really high) will represent the values of the different properties.
-### 10.1. Warrior
+### 11.1. Warrior
 The warrior is the most balanced character. He can deal good offense as well as playing more of a zoning game, thanks to solid heavy attacks and his projectile.
-### 10.1.1. General properties
+### 11.1.1. General properties
 
 Move speed: 4
 Jump speed: 4
 Jump arc: Average
 Life: 5
-### 10.1.2. Basic attacks (Sprites still in production)
+### 11.1.2. Basic attacks (Sprites still in production)
 
 **Standing light attack:**
 **Standing heavy attack:**
@@ -262,7 +262,7 @@ Life: 5
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD1.JPG)
 
-### 10.1.3. Special moves (Sprites still in production)
+### 11.1.3. Special moves (Sprites still in production)
 
 **Standing special 1, Dagger throw:** The warrior throws a dagger. While it is in the screen no, other dagger can be thrown; and if it collides with another projectile both will disappear (unless it is a mage fireball, in that case only the dagger will). Comes out fast, travels fast and recovers fast, but doesn’t do much damage.
 
@@ -278,19 +278,19 @@ Life: 5
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD2.JPG)
 
-### 10.1.4. Super move
+### 11.1.4. Super move
 
 **Thirst for blood:** The warrior would tackle forward with the sword really quickly. If the attack connects, an animation would start in which he would deliver consecutive blows and finish with a powerful kick that forces the enemy team to swap.
-### 10.2. Mage
+### 11.2. Mage
 
 The mage is the zoning character. He moves slow and has few options upclose, but excels from the distance. His playstyle is based around keeping his enemy away with long ranged attacks
-### 10.2.1 General properties
+### 11.2.1 General properties
 
 Move speed: 2
 Jump speed: 2
 Jump arc: Wide
 Life: 4
-### 10.2.2. Basic attacks
+### 11.2.2. Basic attacks
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/49.png?raw=true" width = "120" height = "80" alt="Error loading img"><br>
 **Standing light attack**
@@ -311,7 +311,7 @@ Life: 4
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD3.JPG)
 
-### 10.2.2. Special moves
+### 11.2.2. Special moves
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/53.png?raw=true" width = "350" height = "100" alt="Error loading img"><br>
 **Standing special 1, Fireball:** A fireball that does considerable damage and travels slow enough to be followed up with pressure after using it.
@@ -332,21 +332,21 @@ Life: 4
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD4.JPG)
 
-### 10.2.3. Super move
+### 11.2.3. Super move
 
 **Apocalypsis:** A rain of meteors that affects both lanes.
 
 
-### 10.3. Rogue
+### 11.3. Rogue
 The Rogue is the offense based character. She is not capable of playing a zoning game but has lots of tools to open up the defenses of the opponent, and once she gets in, she has really good pressure up close.
 
-### 10.3.1. General properties
+### 11.3.1. General properties
 
 Move speed: 6
 Jump speed: 5
 Jump arc: Narrow
 Life: 3
-### 10.3.2. Basic attacks
+### 11.3.2. Basic attacks
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/58.png?raw=true" width = "110" height = "70" alt="Error loading img"><br>
 **Standing light attack**
@@ -368,7 +368,7 @@ Life: 3
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD5.JPG)
 
-### 10.3.2. Special moves
+### 11.3.2. Special moves
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/64.png?raw=true" width = "125" height = "140" alt="Error loading img"><br>
 **Standing special 1, Fetch it:** A knife is thrown in the air, which follows a narrow parabolic trajectory. It is a useful tool to pressure, as the rogue can keep attacking but the opponent while he has to mind that the knife is falling.
@@ -395,19 +395,19 @@ Last but not least, the player can cancel any of the Rekka part into any other o
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD6.JPG)
 	
-### 10.3.3. Super move
+### 11.3.3. Super move
 
 **Death's dance:** A power up mode in which the rogue is faster and her moves have less recovery.
 
-### 10.4. Cleric
+### 11.4. Cleric
 The Cleric is a heavy style support character. He has good defensive options and abilities that allow him to help his teammates more that any other character, but has a hard time opening up the opponent.
-### 10.4.1. General properties
+### 11.4.1. General properties
 
 Move speed: 2
 Jump speed: 3
 Jump arc: Average
 Life: 6
-### 10.4.2. Basic attacks
+### 11.4.2. Basic attacks
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric1.png)
 
@@ -435,7 +435,7 @@ Life: 6
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD7.JPG)
 
-### 10.4.2. Special moves (Sprites still in production)
+### 11.4.2. Special moves (Sprites still in production)
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric7.png)
 
@@ -465,7 +465,7 @@ If the counter is successful, the opponent will be marked, and if the cleric or 
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD8.JPG)
 
-### 10.4.3. Super move
+### 11.4.3. Super move
 
 **Last stand:** The Cleric can heal his ally or himself at the cost of his super gauge, which will slowly decay upon use. If he performs a quarter circle forward motion, the Cleric starts a channeling which can last until the gauge is over and heals himself. On the other hand, if he does it backwards, he can heal his ally. If the ally is dead and the Cleric has all the super gauge, he will instantly revive his ally with 20% of his total life instead. Any sort of damage will interrupt the channeling.
 
