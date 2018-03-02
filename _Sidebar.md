@@ -4,7 +4,7 @@
   * [License](https://github.com/AngryFrogDev/ProjectII/wiki#license)
 * [The Base Game](https://github.com/AngryFrogDev/ProjectII/wiki/The-Base-Game)
 * [Game Design Document](https://github.com/AngryFrogDev/ProjectII/wiki/Game-Design-Document)
-  * [Introduction](https://github.com/AngryFrogDev/ProjectII/wiki/Game-Design-Document##2.-Game-pillars)
+  * [Introduction](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#1-Introduction)
 * [UI Document](https://github.com/AngryFrogDev/ProjectII/wiki/User-Interface-Document)
 * [Audio Bible](https://github.com/AngryFrogDev/ProjectII/wiki/Audio-Bible)
 * [Art Bible](https://github.com/AngryFrogDev/ProjectII/wiki/Art-Bible)
