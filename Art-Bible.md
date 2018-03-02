@@ -78,7 +78,7 @@ When implementing scenarios, either existing ones or original ones, some conside
 ### Environment
 The setting of the game is a fantasy-medieval world. The environment of the stages should reflect that setting and do not contain anachronisms among its elements. 
 
-![](https://i.imgur.com/bHvtptw.png)
+![](https://i.imgur.com/0Weuhy7.png)
 *Example of the kind of scenarios that fit the desired environment of the game*
 
 ### Depth
