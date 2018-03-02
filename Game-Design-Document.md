@@ -32,7 +32,7 @@ We want to encourage players to use our very distinctive mechanics and have fun 
 **Blade & Soul.** Even when we are talking about a 3D action-based MMORPG, Blade & Soul has what probably is the closest instance of the 2vs2 mode we aim to achieve, bringing tag mode to the multiplayer scene.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/8.png?raw=true" width = "300" height = "160" alt="Error loading img"><br>
 **Battlerite.** Thanks to its upgrading mechanic, each Battlerite round feels different and fresh. We will use an item-based system inspired on Battlerite’s, so that our game provides the same feel to our players.
-## 4. World and story
+## 4. World and Story
 It’s been a hell of a ride. Mercenaries, monsters, smelly tavern fights, poorly rewarded quests… everything just to get to this goddamn treasure. Oh, and save the world from a basically inevitable destruction, of course! The only thing between you and your objectives are Synn, lord of the dragons, and this two dudes who dare to claim sharing your same goals. Show them who are the real bosses here!
 ## 5. Characters
 ### 4.1. The Warrior
