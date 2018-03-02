@@ -472,6 +472,8 @@ If the counter is successful, the opponent will be marked, and if the cleric or 
 ## 12. Controls
 We will use an Xbox controller. The default controls will be the following:
 
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Controller.png)
+
 ## 13. Budget & Monetization
 **Budget:**
 Our production cost is valued with time. On average, every member of the team will work 12 hours per week, during three and a half months, which means 1260 hours, or 53 days of work for each one of the 8 members.
