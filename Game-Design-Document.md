@@ -93,7 +93,7 @@ Both players can pick the same character.
 Regarding ties, same rules from 1vs1 matches apply.
 
 Each team has to pick two different characters, but both teams can have the same ones.
-## 6. General mechanics
+## 6. General Mechanics
 ### 6.1. Basic movement
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/15.png?raw=true" width = "410" height = "240" alt="Error loading img"><br>
 The player will be able to move left, right, crouch and jump (backwards, upwards or forward). Characters are unable to move while crouching, but they still can block and attack.
