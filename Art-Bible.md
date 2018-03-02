@@ -72,9 +72,11 @@ Secondary color palettes are created basically by modifying the original sprite 
 
 *NOTE: At the moment, we have just created a single secondary color palette. However, if it is needed, more will be added in the future.*
 
-## Atmosphere/Environment
-- Keep Fantasy-medieval feeling and style
-- Stages have to be wide, as there can be up to four players in the same stage.
+## Scenarios
+When implementing scenarios, either existing ones or original ones, some considerations have to be taken into account:
+
+### Environment
+The setting of the game is a fantasy-medieval world. The environment of the stages should reflect that setting and do not contain anachronisms among its elements. 
 
 ## Level of Detail
 ### What to detail?
