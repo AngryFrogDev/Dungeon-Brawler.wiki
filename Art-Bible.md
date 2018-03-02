@@ -78,11 +78,14 @@ When implementing scenarios, either existing ones or original ones, some conside
 ### Environment
 The setting of the game is a fantasy-medieval world. The environment of the stages should reflect that setting and do not contain anachronisms among its elements. 
 
+![](https://i.imgur.com/bHvtptw.png)
+*Example of the kind of scenarios that fit the desired environment of the game*
+
 ### Depth
 As matches can be up to 4 players at the same time, stages must be deep enough to provide space for the well development of the playing experience. 
 
 ### Disposal
-If the walkable area is too up in the screen, the action will be overlapped by the UI. 
+If the walkable area is too up in the screen, the action will be overlapped by the UI. The disposal of the area the player will be able to use during the match is key to provide a comfortable experience. 
 
 ## Level of Detail
 ### What to detail?
