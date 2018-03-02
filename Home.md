@@ -58,4 +58,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-[Next Page ->](https://github.com/AngryFrogDev/ProjectII/wiki/The-Base-Game)
+[Next Page →](https://github.com/AngryFrogDev/ProjectII/wiki/The-Base-Game)
