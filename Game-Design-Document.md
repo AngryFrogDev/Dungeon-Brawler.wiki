@@ -32,9 +32,9 @@ We want to encourage players to use our very distinctive mechanics and have fun 
 **Blade & Soul.** Even when we are talking about a 3D action-based MMORPG, Blade & Soul has what probably is the closest instance of the 2vs2 mode we aim to achieve, bringing tag mode to the multiplayer scene.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/8.png?raw=true" width = "300" height = "160" alt="Error loading img"><br>
 **Battlerite.** Thanks to its upgrading mechanic, each Battlerite round feels different and fresh. We will use an item-based system inspired on Battlerite’s, so that our game provides the same feel to our players.
-## 3. World and story
+## 4. World and story
 It’s been a hell of a ride. Mercenaries, monsters, smelly tavern fights, poorly rewarded quests… everything just to get to this goddamn treasure. Oh, and save the world from a basically inevitable destruction, of course! The only thing between you and your objectives are Synn, lord of the dragons, and this two dudes who dare to claim sharing your same goals. Show them who are the real bosses here!
-## 4. Characters
+## 5. Characters
 ### 4.1. The Warrior
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/9.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
 It’s been three days since the war started. The battlefield is covered in blood, and not even the slightest piece of land is safe from holding a knight’s dead body.
@@ -77,7 +77,7 @@ He goes back downstairs. He’s almost there, the door’s still open. He gets o
 The paladin goes downstairs, and picks the baby up, who’s crying got even louder with the sound the mace made. He puts him back in the cradle, and kneels in front of his mother’s dead body.
 After a blinding flash of light, the baby stops crying.
 -What’s wrong, sweetheart? She says.
-## 5. Rules
+## 6. Rules
 ### 5.1. 1vs1 combat
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_1.gif)
 
@@ -159,7 +159,7 @@ This can lead to unavoidable combinations of attacks or other strategies.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/22.png?raw=true" width = "130" height = "100" alt="Error loading img"><br>
 This mechanic is only available in 2vs2 matches. It has an individual cooldown (CD). When activated, if none of the team players are being attacked and the ability is out of CD, the user switches positions with their teammate. The ability then goes on cooldown only for the player who used it, so the partners’ is still available (assuming they hadn't used it).
 Characters perform a taunt upon swapping, leaving them vulnerable for a short while. Some characters have special items that improve their taunts, giving them special properties.
-## 7. Stats
+## 8. Stats
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/23.png?raw=true" width = "350" height = "250" alt="Error loading img"><br>
 Each character has certain base stats, and can be equipped with different items, empowering them.
 There are 4 different stats:
@@ -168,7 +168,7 @@ Constitution (CON): Decreases damage taken.
 Dexterity (DEX): Increases movement speed.
 Intelligence (INT): Increases damage with projectiles and healing/shielding.
 
-## 8. Items
+## 9. Items
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/24.png?raw=true" width = "530" height = "320" alt="Error loading img"><br>
 There are two types of items, the general ones, which can be used by any character, and the special ones, which are character-specific.
 Since matches are best of 5 based, the maximum amount of items a character can get per match will be 5. Before every round, the player will be able to pick one object. The first and fourth objects picked will be special ones, and the rest of them general ones. Here’s a scheme:
@@ -216,7 +216,7 @@ Every character has three special items: a helm, a chest piece of armor and a we
 **Mail armor:** Grants extra super points upon being hit. Effect reduced if the attack is blocked or parried.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/43.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Purifying mace:** Swapping grants a quickly decaying shield to you and your ally.
-## 9. Scenarios & environmental obstacles
+## 11. Scenarios & environmental obstacles
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/44.png?raw=true" width = "610" height = "350" alt="Error loading img"><br>
 Players will be able to choose between different scenarios. Each scenario will have a certain type of obstacle. Obstacles will give a specific hint before appearing, and they will deal damage, as well as knocking the player’s character up, if they are not dodged. This will provide dynamism to matches.
 
@@ -469,10 +469,10 @@ If the counter is successful, the opponent will be marked, and if the cleric or 
 
 **Last stand:** The Cleric can heal his ally or himself at the cost of his super gauge, which will slowly decay upon use. If he performs a quarter circle forward motion, the Cleric starts a channeling which can last until the gauge is over and heals himself. On the other hand, if he does it backwards, he can heal his ally. If the ally is dead and the Cleric has all the super gauge, he will instantly revive his ally with 20% of his total life instead. Any sort of damage will interrupt the channeling.
 
-## 11. Controls
+## 12. Controls
 We will use an Xbox controller. The default controls will be the following:
 
-## 12. Budget & Monetization
+## 13. Budget & Monetization
 **Budget:**
 Our production cost is valued with time. On average, every member of the team will work 12 hours per week, during three and a half months, which means 1260 hours, or 53 days of work for each one of the 8 members.
 
