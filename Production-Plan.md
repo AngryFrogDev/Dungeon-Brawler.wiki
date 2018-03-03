@@ -17,14 +17,20 @@ We will be renting a flat during the development of the project with the costs o
 As a team, we have decided not to hire any other member for the team during the project and we have not planned to do any trip before the gold release, meaning that we will not spent money for any of those things.
 
 * **Total Cost**
+
     * **Salaries:** Each member of the team will earn each month 1.200 € of salary. If we are 8 members, means 9.600 € each month. We will work for 3 and a half months for the project. **Total amount = 33.600 €.**
+
     * **Licenses:**: The licenses that we will use are mostly free with the exception of the creative cloud, that has a cost of 70 € each month. **Total amount = 245 €.**
+
     * **Travel and entertainment:** During the 3 and a half months we have not planned any travel of any activity day. **Total amount = 0 €.**
+
     * **General and administrative:** We will be working in a flat near the centre of Barcelona, with a cost of 1.200 € each month. Also we will use a good connectivity to the internet and also consuming as water, electricity and gas, with an amount of 130 € every month. **Total amount = 4.655 €**
+
 If we add all the money that we will spent during the entire project it will be around **38.500 €.**
 
 ## Risk and Contingency
 This is a list where all the possible risks that we can have during the project and also all the contingency methods in order to avoid them.
+
 The list of the contingencies is in order so the first contingency point is the one corresponding to the first of the risks list.
 # Risks
 * If someone cannot come to the meetings.
