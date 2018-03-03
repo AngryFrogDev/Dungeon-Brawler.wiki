@@ -156,7 +156,14 @@ To create a spritesheet that fulfills this goal, we will create a grid that will
 **Example:** Let's use these two sprites taken from the Mage spritesheet to show what explained above.
 
 First, we take the highest sprite:
+
 ![](https://i.imgur.com/1lt99Eg.png)
+
+Then, the widest one:
+
+![](https://i.imgur.com/iHO7TyI.png)
+
+
 
 ### Exporting Format
 When a spritesheet is finished, it must be exported in PNG format **keeping transparency**. 
