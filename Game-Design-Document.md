@@ -100,10 +100,13 @@ After a blinding flash of light, the baby stops crying.
 ## 6. Rules
 ### 6.1. 1vs1 combat
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_1.gif)
+_Ryu defeating Ken, from "Street Fighter 2 series"(Capcom, 1991)_
 
 This is the only kind of combat our game will dispose of. Players will confront each other in one-on-one duels until someone’s Health Points (HP) reach 0 or a certain time limit is exceeded.
 ### 6.2. 1vs1 matches
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/13.png?raw=true" width = "160" height = "160" alt="Error loading img"><br>
+_Profile picture of the Twitter Account "Best of 5"_
+
 1vs1 matches will be best of 5 based. Whichever player first extinguishes their opponent’s HP, or the healthier one after the time ends, wins the round. Whoever wins 3 rounds, wins the encounter. If both players’ HP reach 0, it results into a tie, and they both get a round. If both players win 3 rounds due to a tie, they fight again until someone wins a round and, therefore, the match.
 
 Both players can pick the same character.
@@ -116,21 +119,27 @@ Each team has to pick two different characters, but both teams can have the same
 ## 7. General Mechanics
 ### 7.1. Basic movement
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/15.png?raw=true" width = "410" height = "240" alt="Error loading img"><br>
+_Scheme done with the art of "Street Fighter 2 series"(Capcom, 1991)_
+
 The player will be able to move left, right, crouch and jump (backwards, upwards or forward). Characters are unable to move while crouching, but they still can block and attack.
 
 ### 7.2. Character orientation
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/16.png?raw=true" width = "900" height = "250" alt="Error loading img"><br>
+_Scheme done with the art of "Skullgirls(Reverge Labs,2012)_
+
 Characters will always face their opponent, which means that their front and back “sides” constantly change depending on their position.
 Moves are always directed towards the direction the character is facing.
 
 ### 7.3. Blocking
 ![](https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/17v2.png)
+_Screenshots of "Street Fighter 2 series"(Capcom, 1991)_
 
 Blocking is performed by moving back (standing block) or down + back (crouching block) while an attack is being performed at a certain distance.
 
 Some attacks must be blocked either while standing (overheads) or crouching (lows), and some of them can be blocked either way (mids). If an attack is blocked, it deals considerably reduced damage.
 ### 7.4 Knockdown
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_2.gif)
+_Chun Li and Ryu fighting from "Street Fighter 2 series"(Capcom, 1991)_
 
 When a character is knocked down, he first remains in the air, in a state where he still can be hit (juggle state). If, while in juggle state, the character is attacked, it leaves juggle state. If it hits the ground, it remains laying there for a moment and then stands up, being unable to neither attack nor be attacked.
 
@@ -141,10 +150,14 @@ The super gauge is a bar filled by both attacking and being attacked. If an atta
 We will now describe all the non-basic movement actions. Most of them consist of attacks that harm the player, but they can also have other purposes.
 ### 7.6.1. Basic attacks
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/19.png?raw=true" width = "690" height = "390" alt="Error loading img"><br>
+_Screenshot of "Skullgirls(Reverge Labs,2012)_
+
 Basic attacks have no special properties. They usually consist of punches, kicks and weapon strikes. The player can execute either light or heavy basic attacks; heavier attacks being slower, wider, dealing more damage and having a longer hitstun (more on that later), and lighter attacks being faster but narrower, dealing a lower amount of damage and having a shorter hitstun. In our game, attacks change depending on the characters’ state (idling, jumping or crouching). Considering each character has a heavy and a light attack, this gives us a total of 6 basic attacks per character. 
 
 Regardless of being heavy or light, all attacks share the same properties: 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/20.png?raw=true" width = "190" height = "120" alt="Error loading img"><br>
+_Picture of a magnifying glass and a book_
+
 **Startup:** Amount of frames in which the attack comes out once the player executes it.
 **Active frames:** Amount of frames in which the attack’s hitbox remains active.
 **Hitstun:** Amount of frames in which the opponent can’t move if they got hit.
@@ -164,11 +177,14 @@ They share some properties with Basic Attacks, but since they are so unique ther
 
 ### 7.6.3. Grab
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_3.gif)
+_Guile and Sagat fighting from "Street Fighter 2 series"(Capcom, 1991)_
 
 Grabs are close range attacks that can not be blocked. Their main purpose is to be able to punish opponents who use block too much. They always knock the enemy down, but their recovery prevent the player from being able to attack while the enemy is airborne.
 
 ### 7.6.4. Super
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/21.png?raw=true" width = "560" height = "320" alt="Error loading img"><br>
+_Beowulf preforming a super from "Skullgirls(Reverge Labs,2012)_
+
 Supers can only performed when the super gauge is filled. They are really powerful moves, and every character has its own.
 ### 7.7. Canceling
 Canceling means starting a move during the recovery time of another one (if it’s an attack, it must have connected first, even if it has been blocked), resulting on the recovery animation of the previous one getting skipped.
