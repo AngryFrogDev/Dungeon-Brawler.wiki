@@ -309,7 +309,7 @@ Synn, the dragon. Similar to the Goblin carriage, but affects both lanes. The dr
 
 _**DISCLAMER: All the sprites used to produce the attack examples in the "Character Mechanics" section are from "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"**_
 
-In this part of the document, all the movesets for the different characters will be explained with detail. Attack properties (startup, recovery, damage, range…) will not be put with 100% accuracy, as it’s not possible to know it without testing the game first, but numbers from 1-6 (where 1 is really low and 6 is really high) will represent the values of the different properties.
+In this part of the document, all the movesets for the different characters will be explained with detail. Attack properties (startup, recovery, damage, range…) will not be put with 100% accuracy, as it’s not possible to know it without testing the game first, but numbers from 1-6 (where 1 is really low and 6 is really high) will represent the values of the different properties.The red boxes in the attack examples are the colliders that should be user for said attacks.
 ### 11.1. Warrior
 The warrior is the most balanced character. He can deal good offense as well as playing more of a zoning game, thanks to solid heavy attacks and his projectile.
 ### 11.1.1. General properties
