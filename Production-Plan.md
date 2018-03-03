@@ -6,6 +6,7 @@ To manage this plan, we use the following tools.
 
 ## Grantt Chart
 
+![](https://cdn.discordapp.com/attachments/412280272424271882/419526331366375436/Chart.png)
 
 This [Gantt chart](https://docs.google.com/spreadsheets/d/1ayrTufr4BDuRtXUsWsj1xMvsHv1_JUl2r_M1ZvwKMeE/edit#gid=2073228093) represents all the tasks needed for each sprint. Each of the task required for the sprint will be distributed to the team members on the weekly meeting respecting their roles. 
 ## Budget
