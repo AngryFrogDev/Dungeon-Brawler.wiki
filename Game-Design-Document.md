@@ -114,7 +114,7 @@ Both players can pick the same character.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/14.png?raw=true" width = "240" height = "150" alt="Error loading img"><br>
 _Wallpaper from hdwallpaperfun.com_
 
-2vs2 matches will be best of 5 based as well, but rounds won’t be over until at least one player has lost all their HP. If the time limit is exceeded, players enter the overtime phase, in which they progressively get stronger (by getting their stats increased, more on that later), up to a healthy limit, just to speed up the match.
+2vs2 matches will be best of 5 based as well, where whichever team that takes down the two enemy players will win. If the time limit is exceeded, players enter the overtime phase, in which they progressively get stronger (by getting their offensive stats increased, more on that later), up to a healthy limit, just to speed up the match.
 Regarding ties, same rules from 1vs1 matches apply.
 
 Each team has to pick two different characters, but both teams can have the same ones.
@@ -206,8 +206,10 @@ Not all moves are cancelable, though. All basic attacks can be canceled into spe
 This can lead to unavoidable combinations of attacks or other strategies.
 ### 7.8. Swapping
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/22.png?raw=true" width = "130" height = "100" alt="Error loading img"><br>
-This mechanic is only available in 2vs2 matches. It has an individual cooldown (CD). When activated, if none of the team players are being attacked and the ability is out of CD, the user switches positions with their teammate. The ability then goes on cooldown only for the player who used it, so the partners’ is still available (assuming they hadn't used it).
+This mechanic is only available in 2vs2 matches. It has an individual cooldown (CD). When activated, if none of the team players are being attacked and the ability is out of CD, the user switches positions with their teammate. The ability then goes on cooldown only for the player who used it, so the partners’ is still available (assuming they hadn't used it shortly before).
 Characters perform a taunt upon swapping, leaving them vulnerable for a short while. Some characters have special items that improve their taunts, giving them special properties.
+
+If the player's partner is dead, their swap button won't do anything.
 
 ### 7.9. Camera
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_4.gif)
