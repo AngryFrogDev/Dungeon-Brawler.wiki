@@ -59,4 +59,7 @@ The list of the contingencies is in order so the first contingency point is the 
 * The players that play in the second line have visual or focus problems due to the first line fight: We will put the characters smaller or change the camera.
 
 * A gamepad disconnects: Pause the game and wait until is reconnected.
-[← Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/)
+
+
+
+[← Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan) | [ Next Page |[Home](https://github.com/AngryFrogDev/ProjectII/wiki/)
