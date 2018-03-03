@@ -44,7 +44,7 @@ The list of the contingencies is in order so the first contingency point is the 
 * A gamepad disconnects.
 
 ### Contingencies
-* If someone cannot come to the meetings: During the weekly meeting, we will put the milestones of this person for the next week and we will upload it on the Trello as fast as possible to avoid more problems. 
+* ****If someone cannot come to the meetings:**** During the weekly meeting, we will put the milestones of this person for the next week and we will upload it on the Trello as fast as possible to avoid more problems. 
 * If someone do not do the work: First, the leader will speak with that person and then this person would have to do less work for the next milestones. Then if it continues we will speak with the teacher taking the corresponding measures.
 * If the game is not fun enough: We will iterate the game as many times to fix all problems related with fun.
 
