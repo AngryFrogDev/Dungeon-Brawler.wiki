@@ -23,7 +23,7 @@ Our game’s 2vs2 mode will work as follows: there will be two simultaneous 1vs1
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/5.png?raw=true" width = "380" height = "220" alt="Error loading img"><br>
 _Screenshot of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)_
 
-In the picture, for instance, the dwarf and fighter would be fighting at the top, and the mage and thief at the bottom. Swapping would be the only way to interfere in the other fight.
+In the picture, for instance, the dwarf and fighter would be fighting at the top, and the mage and thief at the bottom. Swapping positions would be the only way to interfere in the other fight.
 ## 2. Game Pillars
 ### 2.1. Combat
 Every single mechanic must be cohesive with the rest in order to provide the best possible combat experience.
