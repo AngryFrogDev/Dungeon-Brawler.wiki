@@ -307,7 +307,7 @@ Synn, the dragon. Similar to the Goblin carriage, but affects both lanes. The dr
 
 ## 11. Character Mechanics
 
-_**DISCLAMER: All the sprites used to produce the attack schemes in the "Character Mechanics" section are from "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"**_
+_**DISCLAMER: All the sprites used to produce the attack examples in the "Character Mechanics" section are from "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"**_
 
 In this part of the document, all the movesets for the different characters will be explained with detail. Attack properties (startup, recovery, damage, range…) will not be put with 100% accuracy, as it’s not possible to know it without testing the game first, but numbers from 1-6 (where 1 is really low and 6 is really high) will represent the values of the different properties.
 ### 11.1. Warrior
@@ -318,7 +318,7 @@ Move speed: 4
 Jump speed: 4
 Jump arc: Average
 Life: 5
-### 11.1.2. Basic attacks (Sprites still in production)
+### 11.1.2. Basic attacks (Examples still in production)
 
 **Standing light attack:**
 **Standing heavy attack:**
@@ -329,7 +329,7 @@ Life: 5
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD1.JPG)
 
-### 11.1.3. Special moves (Sprites still in production)
+### 11.1.3. Special moves (Examples still in production)
 
 **Standing special 1, Dagger throw:** The warrior throws a dagger. While it is in the screen no, other dagger can be thrown; and if it collides with another projectile both will disappear (unless it is a mage fireball, in that case only the dagger will). Comes out fast, travels fast and recovers fast, but doesn’t do much damage.
 
@@ -365,7 +365,7 @@ Life: 4
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/50.png?raw=true" width = "150" height = "100" alt="Error loading img"><br>
 **Standing heavy attack**
 
-**Crouching light attack** “Yet to decide/ make”
+**Crouching light attack** “Attack example still in production”
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/51.png?raw=true" width = "130" height = "60" alt="Error loading img"><br>
 **Crouching heavy attack**
@@ -455,7 +455,7 @@ Last but not least, the player can cancel any of the Rekka part into any other o
 
 **Crouching special 2, Cross kick:** A grounded dash in which at the end of it the rogue performs a kick. If it has crossed the opponent, the kick will be directed towards the opponent anyways.
 
-**Jumping special 1, Arrow shot:** An arrow shot that travels diagonally with a wide angle respect to the ground. If thrown from the maximum height, the rogue should be able to airdash after it  “Still has to be ripped off”
+**Jumping special 1, Arrow shot:** An arrow shot that travels diagonally with a wide angle respect to the ground. If thrown from the maximum height, the rogue should be able to airdash after it  “Attack exaple still in production”
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/72.png?raw=true" width = "170" height = "60" alt="Error loading img"><br>
 **Jumping special 2, Airdash:** An airdash.
