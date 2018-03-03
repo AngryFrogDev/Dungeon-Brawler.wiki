@@ -159,7 +159,7 @@ In order to organize assets, they have to be named in a certain way depending, f
    - **R**evised and **A**pproved: *assetname_spritesheet_RA*.
    - Revised but a **M**odification is **N**eeded: *assetname_spritesheet_MN*.
 
-*Example on how the name of a file evolves during process:*
+*Example of how the name of a file evolves during process:*
 
 ![](https://i.imgur.com/OXedXnQ.png)
 
