@@ -208,6 +208,13 @@ This can lead to unavoidable combinations of attacks or other strategies.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/22.png?raw=true" width = "130" height = "100" alt="Error loading img"><br>
 This mechanic is only available in 2vs2 matches. It has an individual cooldown (CD). When activated, if none of the team players are being attacked and the ability is out of CD, the user switches positions with their teammate. The ability then goes on cooldown only for the player who used it, so the partners’ is still available (assuming they hadn't used it).
 Characters perform a taunt upon swapping, leaving them vulnerable for a short while. Some characters have special items that improve their taunts, giving them special properties.
+
+### 7.9. Camera
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_4.gif)
+_Combat between Luigi and Bowser in "Super Smash Bros 4" (Nintendo, 2014)_
+
+The camera will zoom in up to a minimum distance and zoom out up to a maximum one, depending on the separation of the players.
+
 ## 8. Stats
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/23.png?raw=true" width = "350" height = "250" alt="Error loading img"><br>
 _Snorg tees T-Shirt "Coffee Plus To Stats"_
