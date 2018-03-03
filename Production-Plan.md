@@ -45,20 +45,20 @@ The list of the contingencies is in order so the first contingency point is the 
 
 ### Contingencies
 * ****If someone cannot come to the meetings:**** During the weekly meeting, we will put the milestones of this person for the next week and we will upload it on the Trello as fast as possible to avoid more problems. 
-* If someone do not do the work: First, the leader will speak with that person and then this person would have to do less work for the next milestones. Then if it continues we will speak with the teacher taking the corresponding measures.
-* If the game is not fun enough: We will iterate the game as many times to fix all problems related with fun.
+* **If someone do not do the work:** First, the leader will speak with that person and then this person would have to do less work for the next milestones. Then if it continues we will speak with the teacher taking the corresponding measures.
+* **If the game is not fun enough:** We will iterate the game as many times to fix all problems related with fun.
 
-* If there is a character that is not fun to play: If a character is not fun to play we will change the attacks or the special in order to do it more fun to play. Maybe we would also change the stats.
+* **If there is a character that is not fun to play:** If a character is not fun to play we will change the attacks or the special in order to do it more fun to play. Maybe we would also change the stats.
 
-* If we don’t have gam pads to play or even headphones: Each member of the team will bring a gamepad and headphones for all the meetings.
+* **If we don’t have gam pads to play or even headphones:** Each member of the team will bring a gamepad and headphones for all the meetings.
 
-* If the players do not understand the mechanics of the swap: We will try to put more emphasis because is one of our core features, maybe by a little tutorial or making the symbol of the swap bigger.
+* **If the players do not understand the mechanics of the swap:** We will try to put more emphasis because is one of our core features, maybe by a little tutorial or making the symbol of the swap bigger.
 
-* The character scene selector is not clear enough: If the champion selector screen is not clear we will change it from the beginning. 
+* **The character scene selector is not clear enough:** If the champion selector screen is not clear we will change it from the beginning. 
 
-* The players that play in the second line have visual or focus problems due to the first line fight: We will put the characters smaller or change the camera.
+* **The players that play in the second line have visual or focus problems due to the first line fight:** We will put the characters smaller or change the camera.
 
-* A gamepad disconnects: Pause the game and wait until is reconnected.
+* **A gamepad disconnects:** Pause the game and wait until is reconnected.
 
 
 
