@@ -41,5 +41,7 @@
   * [Braces](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document#braces)
   * [Branching Policy](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Tech-Design-Document#branching-policy)
 * [QA Plan](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan)
+  * [QA testing plan](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/QA-Plan#qa-testing-plan)
+  * [Bug classification](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/QA-Plan#bug-classification)
 * [Production Plan](https://github.com/AngryFrogDev/ProjectII/wiki/Production-Plan)
 
