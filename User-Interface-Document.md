@@ -4,9 +4,10 @@ User Interface is incredibly important in a fighting game, it is crucial for pla
 
 The UI will be made with pixel art, keeping the cohesion with the original game's art. For a more detailed view on art guidelines, check the [Art Bible](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Art-Bible). 
 
-### Flowchart
+## Flowchart
 ![Pic](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/UI%20Images/ui_flowchart_RA.png)
-### Menu Layouts
+
+## Menu Layouts
 
 **Main Menu**
 
