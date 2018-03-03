@@ -159,16 +159,27 @@ Regardless of being heavy or light, all attacks share the same properties:
 _Picture of a magnifying glass and a book_
 
 **Startup:** Amount of frames in which the attack comes out once the player executes it.
+
 **Active frames:** Amount of frames in which the attack’s hitbox remains active.
+
 **Hitstun:** Amount of frames in which the opponent can’t move if they got hit.
+
 **Blockstun:** Amount of frames in which the opponent can’t move if they have blocked the attack.
+
 **Pushhit:** Distance that the opponent is moved when they get hit.
+
 **Pushblock:** Distance that the opponent is moved when they block.
+
 **Recovery:** Amount of frames in which the player can’t move once the active frames are over.
+
 **Knockdown:** Indicates if the opponent is knocked down by the attack or not.
+
 **Low/Mid/Overhead:** Indicates if the attack hits Low, Mid or Overhead.
+
 **Range:** How far the attack reaches.
+
 **Damage:** Amount of life that the opponent loses if the attack hits him
+
 ### 7.6.2. Special moves
 Special moves are what really make characters unique. They can consist of a wide variety of actions: tackles, projectiles, defensive moves (counter attacks), special movements (dashes, double jumps... ), etc.
 
