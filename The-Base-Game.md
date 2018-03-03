@@ -18,7 +18,7 @@ The game’s market positioning is mainly due to the extra layer of complexity p
 
 The CP System II used a motorola ‘68000’ as the main CPU, with a zilog Z80 sound CPU. It maintains the same GPU as the CPS-1, a CPS-A & CPS-B Graphics Processors. For the sound chip, it used a Q-Sound. It had 1328 KB of RAM. 
 
-The CP System II had a Palette with 16,777,216 colors. The alpha transparency had 256 levels and the colors on screen were 4096 (12-bit). These colors could be displayed with an active resolution of  384×224 p.
+**CP System II's technical specifications:**
 
 * Main CPU : 68000 @ 16 MHz
 * Sound CPU : Z80 @ 8 MHz
