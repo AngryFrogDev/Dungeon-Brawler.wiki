@@ -2,7 +2,7 @@
 
 Why should we care about code styles? Isn’t it enough that our code works? Well there are a couple of reasons to care about our code styles. 
 
-The first is **consistency**. Any large code base with multiple team members should looks as if only one programmer wrote it. As a consequence source code revision will be more comfortable.
+The first one is **consistency**. Any large code base with multiple team members should look as if only one programmer wrote it. As a consequence source code revision will be more comfortable.
 
 The second reason is better **code readability**. If all the programmers follow the same style, the code will be easier to read, which is key.
 
