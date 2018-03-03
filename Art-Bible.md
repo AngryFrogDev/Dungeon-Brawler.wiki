@@ -20,7 +20,8 @@ As stated above, our main intention is to use as many existing assets from the [
 ## Character Art
 ### Character creation pipeline
 When creating original art, the process that has to be followed is the following: 
-![](https://i.imgur.com/RhSGMM0.png)
+<br><img src="https://i.imgur.com/RhSGMM0.png?raw=true" width = "1000" height = "300" alt="Error loading img"><br>
+
 *Character creation flowchart*
 
 **1. Brainstorming:** First, a brainstorming is done in order to gather ideas. In this step, no idea should be judged or discarted. 
