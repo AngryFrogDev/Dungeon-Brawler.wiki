@@ -2,7 +2,7 @@
 
 ## QA Testing Plan
 
-![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/QA_plan.png?raw=true)
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/QA_Plan.png?raw=true)
 
 ## Bugs Classification
 
@@ -13,7 +13,7 @@
 - **C**: Minor bugs (a text has some errors, a background sprite sometimes blinks...).
 
 
-## By type (marked with a label):
+### By type (marked with a label):
 
 - **Visual**: Sprites are sometimes invisible, animations are not well displayed...
 - **Audio**: Music does not stop when it should, a punch does not triggers a feedback sound...
