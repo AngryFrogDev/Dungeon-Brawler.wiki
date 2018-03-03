@@ -34,7 +34,7 @@ As a team, we have decided not to hire any other member during the project and w
 
 If we add all the money that we will spend during the entire project it will be around **38.500 €.**
 
-## Risk and Contingency
+## Risks and Contingencies
 This is a list of the possible risks that we can have during the project and also all the contingency methods in order to avoid them.
 
 The list of the contingencies is in order; so the first contingency point is the one corresponding to the first on the risks list.
