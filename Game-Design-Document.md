@@ -226,7 +226,7 @@ Since matches are best of 5 based, the maximum amount of items a character can g
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/25.png?raw=true" width = "700" height = "200" alt="Error loading img"><br>
 ### 9.1. General Items
 
-**DISCLAMER: All the following images are from "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"**
+_**DISCLAMER: All the following images are from "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"**_
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/26.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Gauntlets of power:** +2 STR. **Description:** This gauntlets sure give power.
