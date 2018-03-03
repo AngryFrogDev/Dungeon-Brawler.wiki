@@ -1,5 +1,3 @@
-## Introduction
-
 # Audio Needed
 
 Audio | Type
