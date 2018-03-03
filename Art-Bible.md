@@ -148,6 +148,10 @@ Background color can be changed if it is similar to one in the sprite by going t
 
 ## How to create spritesheets?
 ### Sprite Distribution
+When building a spritesheet we have to know that how we place each sequence of sprites is important. Our goal will be to place each sprite at the same distance as the previous, which will require a considerable amount of time but will ease and speed up the implementation to the game. 
+To create a spritesheet that fulfills this goal, we will create a grid that will have:
+-	Height of the highest sprite as height value
+-	Width of the widest sprite as width value
 
 ### Exporting Format
 When a spritesheet is finished, it must be exported in PNG format **keeping transparency**. 
