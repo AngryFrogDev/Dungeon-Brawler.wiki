@@ -173,7 +173,7 @@ When a spritesheet is finished, it must be exported in PNG format **keeping tran
 ## Naming Conventions
 In order to organize assets, they have to be named in a certain way depending, firt of all, on their type, and then, on their current status:
 
-* Spritesheets
+* Spritesheets & Stages
    - **W**ork **I**n **P**rogress: *assetname_spritsheet_WIP*. 
    - Done but **Y**et **T**o **R**evise: *assetname_spritesheet_YTR*.
    - **R**evised and **A**pproved: *assetname_spritesheet_RA*.
@@ -186,8 +186,8 @@ In order to organize assets, they have to be named in a certain way depending, f
 * Portraits*
    - *assetname_portrait*.
 
-* Stages*
-   - *assetname_stage_status.
+* Other
+   - *assetname_stage_status*.
 
  *Some assets, like Portraits, may not go through an editing process. In that case, they should just be named *assetname_type*.
 
