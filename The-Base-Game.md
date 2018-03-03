@@ -50,6 +50,7 @@ After some troubles, the heroes finally arrive to a 1000 years old giant tree, w
 ![](https://i.imgur.com/cL5vZHq.png) ![](https://i.imgur.com/TLGBw2W.png)
 
 In the castle, the Heroes face the final battle against Synn, who reveals her true form as a giant Red Dragon. Although Synn is finally defeated, The Fiend awakes, but it is killed by the airships of the Kingdom of Glantri. 
+
 ![](https://i.imgur.com/dNiDw6W.png)
 
 
