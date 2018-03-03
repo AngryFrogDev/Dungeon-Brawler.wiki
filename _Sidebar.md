@@ -20,7 +20,7 @@
   * [Scenarios & environmental obstacles](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#10-scenarios--environmental-obstacles)
   * [Character Mechanics](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#11-character-mechanics)
   * [Controls](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#12-controls)
-  * [Budget & Monetization](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#13-budget--monetization)
+  * [Monetization](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#13-monetization)
 * [UI Document](https://github.com/AngryFrogDev/ProjectII/wiki/User-Interface-Document)
   * [Introduction](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/User-Interface-Document#introduction)
   * [Flowchart](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/User-Interface-Document#flowchart)
