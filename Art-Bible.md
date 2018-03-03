@@ -193,4 +193,9 @@ In order to organize assets, they have to be named in a certain way depending, f
 
  *Some assets, like Portraits, may not go through an editing process. In that case, they should just be named *assetname_type*.
 
+
+# **Assets**
+
+You can check all the game art assets in the following [folder](https://github.com/AngryFrogDev/Dungeon-Brawler/tree/gh-pages/images/Art%20assets)
+
 [← Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/Audio-Bible) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page →](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document)
