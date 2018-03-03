@@ -1,3 +1,5 @@
+## Introduction
+
 The following structure explains the steps we will follow in order to develop _Dungeon Brawl_'s gold version before the 6th of June.
 
 The main strategy we will be using during the process of development consists of doing weekly sprints that will start each Thursday and will finish at Wednesday night. The first day of each sprint is the same day that we do our weekly team meetings, because we will identify if there are any problems, check if the milestones of the previous week have been completed and, finally, set the milestones for the next week. 
