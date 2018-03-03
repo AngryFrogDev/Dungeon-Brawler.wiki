@@ -198,4 +198,6 @@ In order to organize assets, they have to be named in a certain way depending, f
 
 You can check all the game art assets in the following [folder](https://github.com/AngryFrogDev/Dungeon-Brawler/tree/gh-pages/images/Art%20assets)
 
+The folder will be updated as new assets are extracted or created during the whole development process.
+
 [← Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/Audio-Bible) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page →](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document)
