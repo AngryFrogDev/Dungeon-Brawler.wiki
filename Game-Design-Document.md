@@ -8,6 +8,8 @@ By Genís Bayó and Lucas García
 ## 1. Introduction
 ### 1.1. What
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/2.png?raw=true" width = "270" height = "350" alt="Error loading img"><br>
+_Cover of the game "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)_
+
 Our goal is to create a fighting game based, in some way, on the arcade game Dungeons and Dragons: Shadow over Mystara. We will use its art and ambientation to provide a gameplay experience that reminds of the legendary role-playing game Dungeons and Dragons.
 
 ### 1.2. Why
@@ -15,6 +17,8 @@ We want to make a fun, dynamic and fast paced game that you can play with your f
 ### 1.3. How
 There already exist games that incorporate different characters in a fighting-based 1vs1 combat through an intervention system, such as Skullgirls, in which the player can choose up to two extra characters for the match and switch between them or make them interfere momentarily during the main fight. Some games, like Blade and Soul, take this mechanic one step further, and bring it to the online multiplayer scene, supporting from four to six players (2vs2 or 3vs3) in the so-called tag matches.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/4.png?raw=true" width = "550" height = "300" alt="Error loading img"><br>
+_Screenshot of "Blade and Soul"(Team Bloodlust, 2016)_
+
 Our game’s 2vs2 mode will work as follows: there will be two simultaneous 1vs1 combats in two lanes (the upper one and the bottom one), one above the other, and the players will be able to swap with their teammate in order to switch opponents as well.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/5.png?raw=true" width = "380" height = "220" alt="Error loading img"><br>
 In the picture, for instance, the dwarf and fighter would be fighting at the top, and the mage and rogue at the bottom. Swapping would be the only way to interfere in the other fight.
