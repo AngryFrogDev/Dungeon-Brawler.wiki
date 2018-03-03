@@ -60,6 +60,24 @@ The list of the contingencies is in order so the first contingency point is the 
 
 * **A gamepad disconnects:** Pause the game and wait until is reconnected.
 
+## Milestones
+During one of the team weekly meetings we decided to release one version of our game each week, exactly every Thursday, but the first two weeks have been used to create all the respective documents of each area in order to success in our game.
 
+* **February 13 - Presentation and game idea:** We prepared the presentation for the team presentation and we also decided which game were we finally going to develop.
+
+* **February 22 – Documents:** During this week all the team will work in their respective area in order to advance as maximum as possible with all the documents, such as the GDD, TDD, the bible art and others.
+
+* **March 1 - Documents, presentation:** During this week discussed that we would have to finish all the documents (before the 4th of march), how the team will do the presentation (6th of march). 
+
+* **March 8 - 0.1:** We will start the V 0.1. In this version we will have the first basic collisions, the start menu and also the basic attacks of the warrior. We will still not have combat 1 vs 1.
+
+* **March 15 - 0.2:** We will implement the combat 1 vs 1 (hitstun, blockstun, projectile, rough block), an UI sketch, we will also add the options and the credits menu, SFX, music and we will add more sprites.
+* **March 22 - 0.3:** In this meeting we will put for the next sprint to implement the combat 2 vs 2, the basic idea of the swap, the character selection more special moves for the Warrior, the paladin sprites and finally we will add more UI features, such as HP, time, swap CD. 
+* **April 5 - 0.4:** In this version we will have all special moves implemented, the items and a particle system.
+* **April 12 - 0.5:** We will polish everything for the Vertical Slice that will be shown the 15th of April.
+* **April 19 - 0.6:** New characters available to play like the wizard and the paladin (these new features will not be included in the Vertical Slice).
+* **April 26 - 0.8:** We will include all the characters, we will have all the UI and we will do the map features.
+* **May 3 - 0.9:** We will polish the previous releases and we also will iterate in order to have a fun game for the Alpha.
+* **May 17 - 1.0:** During the last two weeks we will polish and finish everything to have our gam ready to deliver (Gold Version).
 
 [← Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/)
