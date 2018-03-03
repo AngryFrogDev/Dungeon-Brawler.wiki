@@ -66,6 +66,8 @@ The list of the contingencies is in order so the first contingency point is the 
 
 ## Milestones
 During one of the team weekly meetings we decided to release one version of our game each week, exactly every Thursday, but the first two weeks have been used to create all the respective documents of each area in order to success in our game.
+Ww will control all tasks with with [schedual](https://docs.google.com/spreadsheets/d/1Jc2Uu0o4NBaMYhwsZpZyrq6gRAzQTSddtHZcfipY5AI/edit#gid=583961330) that there is also the time that we will spent for each task.
+
 
 * **February 13 - Presentation and game idea:** We prepared the presentation for the team presentation and we also decided which game were we finally going to develop.
 
