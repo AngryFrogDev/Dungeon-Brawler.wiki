@@ -63,4 +63,4 @@ The list of the contingencies is in order so the first contingency point is the 
 
 
 [← Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan) | [Home]
-(https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page →] ()
+(https://github.com/AngryFrogDev/ProjectII/wiki/)
