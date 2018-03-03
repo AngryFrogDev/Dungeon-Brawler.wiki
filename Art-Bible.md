@@ -20,7 +20,7 @@ As stated above, our main intention is to use as many existing assets from the [
 ## Character Art
 ### Character creation pipeline
 When creating original art, the process that has to be followed is the following: 
-<br><img src="https://i.imgur.com/RhSGMM0.png?raw=true" width = "1000" height = "300" alt="Error loading img"><br>
+<br><img src="https://i.imgur.com/RhSGMM0.png?raw=true" width = "900" height = "200" alt="Error loading img"><br>
 
 *Character creation flowchart*
 
