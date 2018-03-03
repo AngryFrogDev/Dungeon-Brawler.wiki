@@ -163,7 +163,7 @@ Then, the widest one, which is 430 pixels:
 
 ![](https://i.imgur.com/iHO7TyI.png)
 
-Assuming there are no sprites with higher values for height and width, the grid he would create would be 384x430 pixels. 
+Assuming there are no sprites with higher values for height and width, the grid we would create would be 384x430 pixels. 
 
 ### Exporting Format
 When a spritesheet is finished, it must be exported in PNG format **keeping transparency**. 
