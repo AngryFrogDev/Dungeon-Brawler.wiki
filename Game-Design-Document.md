@@ -337,30 +337,45 @@ Jump arc: Average
 Life: 5
 ### 11.1.2. Basic attacks 
 
-![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior1.png)
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%201.png)
 **Standing light attack:**
 
-![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior2.png)
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%202.png)
 **Standing heavy attack:**
+
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%203.png)
 **Crouching light attack:**
+
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%204.png)
 **Crouching heavy attack:**
+
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%205.png)
 **Jumping light attack:**
+
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%206.png)
 **Jumping heavy attack:**
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD1.JPG)
 
 ### 11.1.3. Special moves (Examples still in production)
 
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%207.png)
 **Standing special 1, Dagger throw:** The warrior throws a dagger. While it is in the screen no, other dagger can be thrown; and if it collides with another projectile both will disappear (unless it is a mage fireball, in that case only the dagger will). Comes out fast, travels fast and recovers fast, but doesn’t do much damage.
 
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%208.png)
 **Standing special 2, Bladestorm:** A spin with the sword that travels forward avoiding all kinds of projectiles and dealing massive damage, but starts and recovers slowly. It hits multiple times
 
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%209.png)
 **Crouching special 1, Charge:** A tackle with the sword that travels more distance than the “Standing special 2”, has less recovery and allows leaves the opponent airborne to follow up with other attack.
+
 
 **Crouching special 2, Swordyuken:** An invincible upper slash with the sword that can be used as an anti air but can be severely punished if blocked.
 
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%2011.png)
 **Jumping special 1, Glory fall:** A dive kick that modifies the expected jump trajectory.
 
+
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%2012.png)
 **Jumping special 2, Cross slash:** A jump stab which hitbox is behind the warrior, useful to cross the opponent while airborne and forcing them to quickly change the guard.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD2.JPG)
