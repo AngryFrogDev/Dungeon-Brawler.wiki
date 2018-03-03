@@ -226,7 +226,7 @@ Since matches are best of 5 based, the maximum amount of items a character can g
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/25.png?raw=true" width = "700" height = "200" alt="Error loading img"><br>
 ### 9.1. General Items
 
-_**DISCLAMER: All the following images are from "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"**_
+_**DISCLAMER: All the images in the "General Items" section are from "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"**_
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/26.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Gauntlets of power:** +2 STR. **Description:** This gauntlets sure give power.
@@ -272,30 +272,43 @@ Every character has three special items: a helm, a chest piece of armor and a we
 **Purifying mace:** Swapping grants a quickly decaying shield to you and your ally.
 ## 10. Scenarios & environmental obstacles
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/44.png?raw=true" width = "610" height = "350" alt="Error loading img"><br>
+_Stage selection from "Super Smash Bros 4"(Nintendo, 2014)_
+
 Players will be able to choose between different scenarios. Each scenario will have a certain type of obstacle. Obstacles will give a specific hint before appearing, and they will deal damage, as well as knocking the player’s character up, if they are not dodged. This will provide dynamism to matches.
 
 Here is a list of the different available scenarios and a description of their respective obstacles:
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/45.png?raw=true" width = "300" height = "225" alt="Error loading img"><br>
+_Screenshot of "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"_
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/46.png?raw=true" width = "250" height = "250" alt="Error loading img"><br>
+_Screenshot of "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"_
+
 **Name:**
 Village
 **Obstacle:**
 Goblin carriage. There will be a horn sound queue, and the lane where it will appear will turn darker. The carriage will then burst in and players will have to jump over it.
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/47.png?raw=true" width = "350" height = "200" alt="Error loading img"><br>
+_Screenshot of "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"_
+
 **Name:**
 Land of Death
 **Obstacle:**
 Lightnings. There will be a visual queue (some bursts of light, for example) in the place where they will fall. They have a narrow hurtbox but are faster and more likely to appear.
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/48.png?raw=true" width = "350" height = "250" alt="Error loading img"><br>
+_Screenshot of "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"_
+
 **Name:**
 Synn’s dungeon
 **Obstacle:**
 Synn, the dragon. Similar to the Goblin carriage, but affects both lanes. The dragon will show and, after a short while, spit fire. Players in the upper lane will have to jump and players in the bottom one will have to crouch in order to dodge it.
 
 ## 11. Character Mechanics
+
+_**DISCLAMER: All the sprites used to produce the attack schemes in the "Character Mechanics" section are from "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"**_
+
 In this part of the document, all the movesets for the different characters will be explained with detail. Attack properties (startup, recovery, damage, range…) will not be put with 100% accuracy, as it’s not possible to know it without testing the game first, but numbers from 1-6 (where 1 is really low and 6 is really high) will represent the values of the different properties.
 ### 11.1. Warrior
 The warrior is the most balanced character. He can deal good offense as well as playing more of a zoning game, thanks to solid heavy attacks and his projectile.
