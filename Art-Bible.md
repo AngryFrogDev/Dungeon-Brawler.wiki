@@ -141,7 +141,7 @@ Background color can be changed if it is similar to one in the sprite by going t
 ![](https://i.imgur.com/1NEkroi.png)![](https://i.imgur.com/dgHMnL6.png)
 
 3. Now is the moment to turn on ScreenGet. While it is recording, perform whatever you want to export. 
-4. Finally, press *"Save"* and all the recorded frames will be saved, as separated images, in the same folder where the Emulator is located. 
+4. Finally, press *"Save"* and all the recorded frames will be saved as separated images, in the same folder where the Emulator is located. 
 ![](https://i.imgur.com/gE9zeaf.png)
 
 5. Now just edit the image with Photoshop and we are done!
