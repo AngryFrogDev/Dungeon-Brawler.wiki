@@ -155,9 +155,9 @@ To create a spritesheet that fulfills this goal, we will create a grid that will
 
 **Example:** Let's use these two sprites taken from the Mage spritesheet to show what explained above.
 
-First, we take the highest sprite, which is 384 pixels:
+First, we take the highest sprite, which is 128 pixels:
 
-![](https://i.imgur.com/1lt99Eg.png)
+![](https://i.imgur.com/t6WFkB2.png)
 
 Then, the widest one, which is 430 pixels:
 
