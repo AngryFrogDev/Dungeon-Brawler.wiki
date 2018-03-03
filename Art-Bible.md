@@ -187,7 +187,7 @@ In order to organize assets, they have to be named in a certain way depending, f
    - *assetname_portrait*.
 
 * Stages*
-   - *assetname_stage*.
+   - *assetname_stage_status.
 
  *Some assets, like Portraits, may not go through an editing process. In that case, they should just be named *assetname_type*.
 
