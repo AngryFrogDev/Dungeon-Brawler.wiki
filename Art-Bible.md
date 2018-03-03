@@ -1,3 +1,5 @@
+by Cristian Palos
+
 # **Art Style**
 ## Overall Mood Analysis
 When talking about the mood of the game, what **must** stand out is its old-fashioned style which immediately has to bring the player back to the arcade era. In order to do that, our intention is to keep as faithful to the original art style of Dungeons and Dragons: Shadow over Mystara as possible, which means that new art won't be required except in some specific cases, like:
