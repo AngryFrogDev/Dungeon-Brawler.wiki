@@ -337,10 +337,10 @@ Jump arc: Average
 Life: 5
 ### 11.1.2. Basic attacks 
 
-![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior 1.png)
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior1.png)
 **Standing light attack:**
 
-![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior 2.png)
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior2.png)
 **Standing heavy attack:**
 **Crouching light attack:**
 **Crouching heavy attack:**
