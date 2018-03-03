@@ -377,6 +377,7 @@ Life: 5
 
 **Crouching special 1, Charge:** A tackle with the sword that travels more distance than the “Standing special 2”, has less recovery and allows leaves the opponent airborne to follow up with other attack.
 
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%210.png)
 
 **Crouching special 2, Swordyuken:** An invincible upper slash with the sword that can be used as an anti air but can be severely punished if blocked.
 
@@ -411,7 +412,9 @@ Life: 4
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/50.png?raw=true" width = "150" height = "100" alt="Error loading img"><br>
 **Standing heavy attack**
 
-**Crouching light attack** “Attack example still in production”
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Mage_crouching_light.png)
+
+**Crouching light attack** 
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/51.png?raw=true" width = "130" height = "60" alt="Error loading img"><br>
 **Crouching heavy attack**
@@ -501,7 +504,9 @@ Last but not least, the player can cancel any of the Rekka part into any other o
 
 **Crouching special 2, Cross kick:** A grounded dash in which at the end of it the rogue performs a kick. If it has crossed the opponent, the kick will be directed towards the opponent anyways.
 
-**Jumping special 1, Arrow shot:** An arrow shot that travels diagonally with a wide angle respect to the ground. If thrown from the maximum height, the rogue should be able to airdash after it  “Attack exaple still in production”
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Rogue_jumping_special_1.png)
+
+**Jumping special 1, Arrow shot:** An arrow shot that travels diagonally with a wide angle respect to the ground. If thrown from the maximum height, the rogue should be able to airdash after it.
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/72.png?raw=true" width = "170" height = "60" alt="Error loading img"><br>
 **Jumping special 2, Airdash:** An airdash.
