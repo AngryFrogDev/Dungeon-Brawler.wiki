@@ -8,7 +8,7 @@ By Genís Bayó and Lucas García
 ## 1. Introduction
 ### 1.1. What
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/2.png?raw=true" width = "270" height = "350" alt="Error loading img"><br>
-_Cover of "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)_
+_Cover of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)_
 
 Our goal is to create a fighting game based, in some way, on the arcade game Dungeons and Dragons: Shadow over Mystara. We will use its art and ambientation to provide a gameplay experience that reminds of the legendary role-playing game Dungeons and Dragons.
 
@@ -17,11 +17,11 @@ We want to make a fun, dynamic and fast paced game that you can play with your f
 ### 1.3. How
 There already exist games that incorporate different characters in a fighting-based 1vs1 combat through an intervention system, such as Skullgirls, in which the player can choose up to two extra characters for the match and switch between them or make them interfere momentarily during the main fight. Some games, like Blade and Soul, take this mechanic one step further, and bring it to the online multiplayer scene, supporting from four to six players (2vs2 or 3vs3) in the so-called tag matches.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/4.png?raw=true" width = "550" height = "300" alt="Error loading img"><br>
-_Screenshot of "Blade & Soul"(Team Bloodlust, 2016)_
+_Screenshot of "Blade & Soul" (Team Bloodlust, 2016)_
 
 Our game’s 2vs2 mode will work as follows: there will be two simultaneous 1vs1 combats in two lanes (the upper one and the bottom one), one above the other, and the players will be able to swap with their teammate in order to switch opponents as well.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/5.png?raw=true" width = "380" height = "220" alt="Error loading img"><br>
-_Screenshot of "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)_
+_Screenshot of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)_
 
 In the picture, for instance, the dwarf and fighter would be fighting at the top, and the mage and rogue at the bottom. Swapping would be the only way to interfere in the other fight.
 ## 2. Game Pillars
@@ -33,15 +33,15 @@ Our game must be accessible and simple enough so that a new player can win some 
 We want to encourage players to use our very distinctive mechanics and have fun with them, so mechanics related to 2vs2 encounters must feel rewarding and relevant.
 ## 3. References
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/6.png?raw=true" width = "200" height = "140" alt="Error loading img"><br>
-_Ryu preforming a Hadouken from "Street Fighter 2 series"(Capcom, 1991)_
+_Ryu preforming a Hadouken from "Street Fighter 2 series" (Capcom, 1991)_
 
 **Street Fighter 2.** A tree can’t grow without roots. We will keep in mind this classic game in order to develop our very own character mechanics and movesets.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/7.png?raw=true" width = "350" height = "170" alt="Error loading img"><br>
-_Cover of "Blade & Soul"(Team Bloodlust, 2016)_
+_Cover of "Blade & Soul" (Team Bloodlust, 2016)_
 
 **Blade & Soul.** Even when we are talking about a 3D action-based MMORPG, Blade & Soul has what probably is the closest instance of the 2vs2 mode we aim to achieve, bringing tag mode to the multiplayer scene.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/8.png?raw=true" width = "300" height = "160" alt="Error loading img"><br>
-_Cover of "Battlerite"(Stunlock Studios, 2016)_
+_Cover of "Battlerite" (Stunlock Studios, 2016)_
 
 **Battlerite.** Thanks to its upgrading mechanic, each Battlerite round feels different and fresh. We will use an item-based system inspired on Battlerite’s, so that our game provides the same feel to our players.
 ## 4. World and Story
@@ -49,7 +49,7 @@ It’s been a hell of a ride. Mercenaries, monsters, smelly tavern fights, poorl
 ## 5. Characters
 ### 5.1. The Warrior
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/9.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
-_Artwork of the Fighter from "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"_
+_Artwork of the Fighter from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"_
 
 It’s been three days since the war started. The battlefield is covered in blood, and not even the slightest piece of land is safe from holding a knight’s dead body.
 
@@ -66,7 +66,7 @@ The warrior, about to lose consciousness, mumbles:
 
 ### 5.2. The Mage
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/10.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
-_Artwork of the Mage from "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"_
+_Artwork of the Mage from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"_
 
 I was eleven years old. My sister and I were harvesting the few vegetables that had managed to grow that year when the orcs arrived. There were dozens of them, and they were armed and hungry.
 Everyone started panicking. I ran as fast as I could, while holding my sister’s hand, but she was too slow. An orc who was riding a huge boar grabbed her by her leg. My sister, who still had her sickle, stabbed the orc’s abdomen with it, who immediately let her go, making her roll on the floor for several meters before stopping, unconscious. The orc was furious.
@@ -76,7 +76,7 @@ The sky was clear. There wasn’t a single lonely cloud; it hadn’t rained for 
 The next day, the mysterious mage summoned rain, and our vegetation magically grew, healthier and stronger than ever. We offered him all the rewards we could afford, but he only accepted an old book one of the villagers’ family had had for hundreds of years. Then, just as he appeared, he vanished.
 ### 5.3. The Rogue
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/11.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
-_Artwork of the Thief from "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"_
+_Artwork of the Thief from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"_
 
 It's a cold night in the forest. All anyone can hear are the slight, quiet whistlings of the tree leaves dancing to a calm, sweet breeze, and the hushed murmurs of a group of mercenaries, conversing around a bonfire about what they will spend their generous reward on after they successfully escort the suspicious, but nevertheless wealthy dealer.
 
@@ -84,7 +84,7 @@ One of them stands up, it's time to guard shift. He then walks all the way to th
 Bewildered, he runs back to the bonfire, to alarm the other mercenaries... but no one is there. The last thing he sees is a blurred shadow, and the last thing he hears is the slight, quiet whistling of a knife’s blade.
 ### 5.4. The Paladin
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/12.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
-_Artwork of the Cleric from "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"_
+_Artwork of the Cleric from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)_
 
 The baby is crying, and the whole village is on fire. The baby is crying, but his mother isn’t moving.
 
@@ -100,7 +100,7 @@ After a blinding flash of light, the baby stops crying.
 ## 6. Rules
 ### 6.1. 1vs1 combat
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_1.gif)
-_Ryu defeating Ken, from "Street Fighter 2 series"(Capcom, 1991)_
+_Ryu defeating Ken, from "Street Fighter 2 series" (Capcom, 1991)_
 
 This is the only kind of combat our game will dispose of. Players will confront each other in one-on-one duels until someone’s Health Points (HP) reach 0 or a certain time limit is exceeded.
 ### 6.2. 1vs1 matches
@@ -112,6 +112,8 @@ _Profile picture of the Twitter Account "Best of 5"_
 Both players can pick the same character.
 ### 6.3. 2vs2 matches
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/14.png?raw=true" width = "240" height = "150" alt="Error loading img"><br>
+_Wallpaper from hdwallpaperfun.com_
+
 2vs2 matches will be best of 5 based as well, but rounds won’t be over until at least one player has lost all their HP. If the time limit is exceeded, players enter the overtime phase, in which they progressively get stronger (by getting their stats increased, more on that later), up to a healthy limit, just to speed up the match.
 Regarding ties, same rules from 1vs1 matches apply.
 
@@ -119,27 +121,27 @@ Each team has to pick two different characters, but both teams can have the same
 ## 7. General Mechanics
 ### 7.1. Basic movement
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/15.png?raw=true" width = "410" height = "240" alt="Error loading img"><br>
-_Scheme done with the art of "Street Fighter 2 series"(Capcom, 1991)_
+_Scheme done with the art of "Street Fighter 2 series" (Capcom, 1991)_
 
 The player will be able to move left, right, crouch and jump (backwards, upwards or forward). Characters are unable to move while crouching, but they still can block and attack.
 
 ### 7.2. Character orientation
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/16.png?raw=true" width = "900" height = "250" alt="Error loading img"><br>
-_Scheme done with the art of "Skullgirls(Reverge Labs,2012)_
+_Scheme done with the art of "Skullgirls (Reverge Labs,2012)_
 
 Characters will always face their opponent, which means that their front and back “sides” constantly change depending on their position.
 Moves are always directed towards the direction the character is facing.
 
 ### 7.3. Blocking
 ![](https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/17v2.png)
-_Screenshots of "Street Fighter 2 series"(Capcom, 1991)_
+_Screenshots of "Street Fighter 2 series" (Capcom, 1991)_
 
 Blocking is performed by moving back (standing block) or down + back (crouching block) while an attack is being performed at a certain distance.
 
 Some attacks must be blocked either while standing (overheads) or crouching (lows), and some of them can be blocked either way (mids). If an attack is blocked, it deals considerably reduced damage.
 ### 7.4 Knockdown
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_2.gif)
-_Chun Li and Ryu fighting from "Street Fighter 2 series"(Capcom, 1991)_
+_Chun Li and Ryu fighting from "Street Fighter 2 series" (Capcom, 1991)_
 
 When a character is knocked down, he first remains in the air, in a state where he still can be hit (juggle state). If, while in juggle state, the character is attacked, it leaves juggle state. If it hits the ground, it remains laying there for a moment and then stands up, being unable to neither attack nor be attacked.
 
@@ -150,7 +152,7 @@ The super gauge is a bar filled by both attacking and being attacked. If an atta
 We will now describe all the non-basic movement actions. Most of them consist of attacks that harm the player, but they can also have other purposes.
 ### 7.6.1. Basic attacks
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/19.png?raw=true" width = "690" height = "390" alt="Error loading img"><br>
-_Screenshot of "Skullgirls(Reverge Labs,2012)_
+_Screenshot of "Skullgirls (Reverge Labs,2012)_
 
 Basic attacks have no special properties. They usually consist of punches, kicks and weapon strikes. The player can execute either light or heavy basic attacks; heavier attacks being slower, wider, dealing more damage and having a longer hitstun (more on that later), and lighter attacks being faster but narrower, dealing a lower amount of damage and having a shorter hitstun. In our game, attacks change depending on the characters’ state (idling, jumping or crouching). Considering each character has a heavy and a light attack, this gives us a total of 6 basic attacks per character. 
 
@@ -188,13 +190,13 @@ They share some properties with Basic Attacks, but since they are so unique ther
 
 ### 7.6.3. Grab
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_3.gif)
-_Guile and Sagat fighting from "Street Fighter 2 series"(Capcom, 1991)_
+_Guile and Sagat fighting from "Street Fighter 2 series" (Capcom, 1991)_
 
 Grabs are close range attacks that can not be blocked. Their main purpose is to be able to punish opponents who use block too much. They always knock the enemy down, but their recovery prevent the player from being able to attack while the enemy is airborne.
 
 ### 7.6.4. Super
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/21.png?raw=true" width = "560" height = "320" alt="Error loading img"><br>
-_Beowulf preforming a super from "Skullgirls(Reverge Labs,2012)_
+_Beowulf preforming a super from "Skullgirls (Reverge Labs,2012)_
 
 Supers can only performed when the super gauge is filled. They are really powerful moves, and every character has its own.
 ### 7.7. Canceling
@@ -212,21 +214,27 @@ _Snorg tees T-Shirt "Coffee Plus To Stats"_
 
 Each character has certain base stats, and can be equipped with different items, empowering them.
 There are 4 different stats:
+
 Strength (STR): Increases melee attacks’ damage.
+
 Constitution (CON): Decreases damage taken.
+
 Dexterity (DEX): Increases movement speed.
+
 Intelligence (INT): Increases damage with projectiles and healing/shielding.
 
 ## 9. Items
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/24.png?raw=true" width = "530" height = "320" alt="Error loading img"><br>
-_Teemo from "League of Legends"(Riot,2009) artwork, by Tvonn9 on DeviantArt_
+_Teemo from "League of Legends" (Riot, 2009) artwork, by Tvonn9 on DeviantArt_
 
 There are two types of items, the general ones, which can be used by any character, and the special ones, which are character-specific.
-Since matches are best of 5 based, the maximum amount of items a character can get per match will be 5. Before every round, the player will be able to pick one object. The first and fourth objects picked will be special ones, and the rest of them general ones. Here’s a scheme:
+Since matches are best of 5 based, the maximum amount of items a character can get per match will be 5. Before every round, the player will be able to pick one object. The first and fourth picked objects will be special ones, and the rest of them general ones. Here’s a scheme:
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/25.png?raw=true" width = "700" height = "200" alt="Error loading img"><br>
+
+Players can not equip the same item more than once in a match.
 ### 9.1. General Items
 
-_**DISCLAMER: All the images in the "General Items" section are from "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"**_
+_**DISCLAMER: All the images in the "General Items" section are from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"**_
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/26.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Gauntlets of power:** +2 STR. **Description:** This gauntlets sure give power.
@@ -272,17 +280,17 @@ Every character has three special items: a helm, a chest piece of armor and a we
 **Purifying mace:** Swapping grants a quickly decaying shield to you and your ally.
 ## 10. Scenarios & environmental obstacles
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/44.png?raw=true" width = "610" height = "350" alt="Error loading img"><br>
-_Stage selection from "Super Smash Bros 4"(Nintendo, 2014)_
+_Stage selection from "Super Smash Bros 4" (Nintendo, 2014)_
 
 Players will be able to choose between different scenarios. Each scenario will have a certain type of obstacle. Obstacles will give a specific hint before appearing, and they will deal damage, as well as knocking the player’s character up, if they are not dodged. This will provide dynamism to matches.
 
 Here is a list of the different available scenarios and a description of their respective obstacles:
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/45.png?raw=true" width = "300" height = "225" alt="Error loading img"><br>
-_Screenshot of "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"_
+_Screenshot of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"_
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/46.png?raw=true" width = "250" height = "250" alt="Error loading img"><br>
-_Screenshot of "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"_
+_Screenshot of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"_
 
 **Name:**
 Village
@@ -290,7 +298,7 @@ Village
 Goblin carriage. There will be a horn sound queue, and the lane where it will appear will turn darker. The carriage will then burst in and players will have to jump over it.
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/47.png?raw=true" width = "350" height = "200" alt="Error loading img"><br>
-_Screenshot of "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"_
+_Screenshot of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"_
 
 **Name:**
 Land of Death
@@ -298,7 +306,7 @@ Land of Death
 Lightnings. There will be a visual queue (some bursts of light, for example) in the place where they will fall. They have a narrow hurtbox but are faster and more likely to appear.
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/48.png?raw=true" width = "350" height = "250" alt="Error loading img"><br>
-_Screenshot of "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"_
+_Screenshot of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"_
 
 **Name:**
 Synn’s dungeon
@@ -307,7 +315,7 @@ Synn, the dragon. Similar to the Goblin carriage, but affects both lanes. The dr
 
 ## 11. Character Mechanics
 
-_**DISCLAMER: All the sprites used to produce the attack examples in the "Character Mechanics" section are from "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"**_
+_**DISCLAMER: All the sprites used to produce the attack examples in the "Character Mechanics" section are from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"**_
 
 In this part of the document, all the movesets for the different characters will be explained with detail. Attack properties (startup, recovery, damage, range…) will not be put with 100% accuracy, as it’s not possible to know it without testing the game first, but numbers from 1-6 (where 1 is really low and 6 is really high) will represent the values of the different properties.The red boxes in the attack examples are the colliders that should be user for said attacks.
 ### 11.1. Warrior
