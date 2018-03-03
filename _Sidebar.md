@@ -29,6 +29,7 @@
   * [Extracting Sprites](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Art-Bible#how-to-extract-existing-sprites-from-the-original-game)
   * [Creating Spritesheets](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Art-Bible#how-to-create-spritesheets)
   * [Naming Conventions](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Art-Bible#naming-conventions)
+  * [Assets](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Art-Bible#assets)
 * [Technical Design Document](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document)
   * [Naming Conventions](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document#naming-conventions)
   * [Variable Initialization](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document#variable-initialization)
