@@ -10,12 +10,12 @@ When talking about the mood of the game, what **must** stand out is its old-fash
 In any other case, original art should not be used.
 
 ## References
-As stated above, our main intention is to use as many existing assets from the [base game](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/The-Base-Game) as we find it possible. Due to that, our major reference is, precisely, the original game, Dungeons and Dragons: Shadow over Mystara. 
+As stated above, our main intention is to use as many existing assets from the [base game](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/The-Base-Game) as we find it possible. Due to that, our major reference is, precisely, the original game, _Dungeons and Dragons: Shadow over Mystara_. 
 
 ![](https://i.imgur.com/2Ovf0QC.png)  ![](https://i.imgur.com/7tu2k0Y.png) 
 ![](https://i.imgur.com/XE4CU1f.png)  ![](https://i.imgur.com/s56bX2K.png)
 
-*(All images taken from D&D: Shadow over Mystara)*
+*(All images taken from "D&D: Shadow over Mystara" (Capcom, 1996))*
 
 ## Character Art
 ### Character creation pipeline
@@ -52,11 +52,11 @@ Characters are placed in a 2D environment facing each other. However, the player
 
 ![](https://i.imgur.com/mjcZbMl.png)
 
-*How it **SHOULD NOT** be seen. (Screenshot from Super Metroid)* 
+*How it **SHOULD NOT** be seen. (Screenshot from Super Metroid (Nintendo, 1994))* 
 
 ![](https://i.imgur.com/l3Ujk9v.jpg)
 
-*How it **SHOULD** be seen. (Screenshot from Street Fighter V)*
+*How it **SHOULD** be seen. (Screenshot from Street Fighter V (Capcom, 2016))*
 
 ### Color Palette
 #### Main color palette
@@ -81,25 +81,25 @@ Secondary color palettes are created basically by modifying the original sprite 
 When implementing scenarios, either existing ones or original ones, some considerations have to be taken into account:
 
 ### Environment
-The setting of the game is a fantasy-medieval world. The environment of the stages should reflect that setting and do not contain anachronisms among its elements. 
+The setting of the game is a fantasy-medieval world. The environment of the stages should reflect that setting and not contain anachronisms among its elements. 
 
 ![](https://i.imgur.com/0Weuhy7.png)
 
 *Example of the kind of scenarios that fit the desired environment of the game*
 
 ### Depth
-As matches can be up to 4 players at the same time, stages must be deep enough to provide space for the well development of the playing experience. 
+As matches can be up to 4 players at the same time, stages must be deep enough to provide space for the proper development of the playing experience. 
 
 ![](https://i.imgur.com/z9jkEhk.png)
 
-*Example of a non valid scenario because of its depth. (Screenshot taken from the base game, D&D: Shadow over Mystara)*
+*Example of a non valid scenario because of its depth. (Screenshot taken from the base game, D&D: Shadow over Mystara (Capcom, 1996)*
 
 ### Disposal
 If the walkable area is too up in the screen, the action will be overlapped by the UI. The disposal of the area the player will be able to use during the match is key to provide a comfortable experience. 
 
 ## Level of Detail
 ### What to detail?
-As players have to be more focused on the opponent's moves rather than on their own ones, characters must have clear and defined shapes to distinguish as fast as possible each action. Taking that into account, what required more level of detail is the shape and silhouette of a character. 
+As players have to be more focused on the opponent's moves rather than on their own ones, characters must have clear and defined shapes to distinguish as fast as possible each action. Taking that into account, what requires more level of detail is the shape and silhouette of a character. 
 
 ![](https://i.imgur.com/MW5Rb1b.png)
 ![](https://i.imgur.com/aXe17DY.png)
@@ -129,17 +129,17 @@ Kawaks is the Emulator we will use when extracting sprites. The main reason of u
 ScreenGet is a complementary program we will use alongside Kawaks. It is useful to record the screen while performing animations because it automatically deletes redundant frames. 
 
 ## How to extract existing sprites from the original game?
-1. **IMPORTANT:** First, make sure *Video-> Correct Full Screen Ratio* is set to *"Smaller Display"* in order to get sprites without deformations.
+1. **IMPORTANT:** First, make sure *Video→ Correct Full Screen Ratio* is set to *"Smaller Display"* in order to get sprites without deformations.
 
 ![](https://i.imgur.com/RRtZrJX.png)
 ![](https://i.imgur.com/f8f3R18.png)
 
-2. In *Video-> Disable*, Disable all layers needed to leave alone what is intended to extract. In our case, to extract the animation of a character, all layers must be disabled except *"Sprite Layer 4"*. 
+2. In *Video→ Disable*, Disable all layers needed to leave alone what is intended to extract. In our case, to extract the animation of a character, all layers must be disabled except *"Sprite Layer 4"*. 
 
 ![](https://i.imgur.com/xazVxFc.png)
 ![](https://i.imgur.com/PQ3YwZe.png)
 
-Background color can be changed if it is similar to one in the sprite by going to *Video-> Set Background Color*.
+Background color can be changed if it is similar to one in the sprite by going to *Video→ Set Background Color*.
 
 ![](https://i.imgur.com/1NEkroi.png)![](https://i.imgur.com/dgHMnL6.png)
 
@@ -151,12 +151,12 @@ Background color can be changed if it is similar to one in the sprite by going t
 
 ## How to create spritesheets?
 ### Sprite Distribution
-When building a spritesheet we have to know that how we place each sequence of sprites is important. Our goal will be to create a **regular sprite distribution**, which will require a considerable amount of time but will ease and speed up the implementation to the game. 
+When building a spritesheet we have to know that how we place each sequence of sprites is important. Our goal will be to create a **regular sprite distribution**, which will require a considerable amount of time but will ease and speed up their implementation to the game. 
 To create a spritesheet that fulfills this goal, we will create a grid that will have:
 -	Height of the highest sprite as height value
 -	Width of the widest sprite as width value
 
-**Example:** Let's use these two sprites taken from the Mage spritesheet to show what explained above.
+**Example:** Let's use these two sprites taken from the Mage spritesheet to show what's explained above.
 
 First, we take the highest sprite, which is 128 pixels:
 
@@ -174,13 +174,13 @@ Assuming there are no sprites with higher values for height and width, the grid 
 When a spritesheet is finished, it must be exported in PNG format **keeping transparency**. 
 
 ## Naming Conventions
-In order to organize assets, they have to be named in a certain way depending, firt of all, on their type, and then, on their current status:
+In order to organize assets, they have to be named in a certain way depending, first of all, on their type, and then, on their current status:
 
 * Spritesheets & Stages
    - **W**ork **I**n **P**rogress: *assetname_spritsheet_WIP*/*assetname_stage_WIP*. 
-   - Done but **Y**et **T**o **R**evise: *assetname_spritesheet_YTR*/*assetname_stage_YTR*.
+   - **D**one but **Y**et **T**o **R**evise: *assetname_spritesheet_YTR*/*assetname_stage_YTR*.
    - **R**evised and **A**pproved: *assetname_spritesheet_RA*/*assetname_stage_RA*.
-   - Revised but a **M**odification is **N**eeded: *assetname_spritesheet_MN*/*assetname_stage_MN*.
+   - **R**evised but a **M**odification is **N**eeded: *assetname_spritesheet_MN*/*assetname_stage_MN*.
 
 *Example of how the name of a file evolves during process:*
 
