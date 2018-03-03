@@ -1,14 +1,14 @@
 The following structure explains the steps we will follow in order to develop _Dungeon Brawl_'s gold version before the 6th of June.
 
-Our main strategy that we will use during the process of development consist on doing weekly sprints that will start each Thursday and will finish at Wednesday night. The first day of each sprint is the same day that we do our weekly team meetings, because we will identify if there are any problems, if the milestones of the previous week have been completed and finally to put the next milestones for the next week. 
+The main strategy we will be using during the process of development consists of doing weekly sprints that will start each Thursday and will finish at Wednesday night. The first day of each sprint is the same day that we do our weekly team meetings, because we will identify if there are any problems, check if the milestones of the previous week have been completed and, finally, set the milestones for the next week. 
 
-To manage this plan, we use the following tools.
+To manage this plan, we'll use the following tools.
 
 ## Grantt Chart
 
 ![](https://cdn.discordapp.com/attachments/412280272424271882/419526331366375436/Chart.png)
 
-This [Gantt chart](https://docs.google.com/spreadsheets/d/1ayrTufr4BDuRtXUsWsj1xMvsHv1_JUl2r_M1ZvwKMeE/edit#gid=2073228093) represents all the tasks needed for each sprint. Each of the task required for the sprint will be distributed to the team members on the weekly meeting respecting their roles. 
+This [Gantt chart](https://docs.google.com/spreadsheets/d/1ayrTufr4BDuRtXUsWsj1xMvsHv1_JUl2r_M1ZvwKMeE/edit#gid=2073228093) represents all the tasks needed for each sprint. Each one of the tasks required for the sprint will be distributed to the team members on the weekly meetings, respecting their roles. 
 ## Budget
 
 * **Fixed Cost**
@@ -18,11 +18,11 @@ We will be renting a flat during the development of the project with the costs o
 
 * **Variable Cost**
 
-As a team, we have decided not to hire any other member for the team during the project and we have not planned to do any trip before the gold release, meaning that we will not spent money for any of those things.
+As a team, we have decided not to hire any other member during the project and we have not planned to do any trip before the gold release, meaning that we will not spent money for any of those aspects.
 
 * **Total Cost**
 
-    * **Salaries:** Each member of the team will earn each month 1.200 € of salary. If we are 8 members, means 9.600 € each month. We will work for 3 and a half months for the project. **Total amount = 33.600 €.**
+    * **Salaries:** Each member of the team will earn 1.200 € of salary each month. If we are 8 members, this means 9.600 € each month. We will work for three and a half months on the project. **Total amount = 33.600 €.**
 
     * **Licenses:**: The licenses that we will use are mostly free with the exception of the creative cloud, that has a cost of 70 € each month. **Total amount = 245 €.**
 
