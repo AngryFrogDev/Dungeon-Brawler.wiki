@@ -163,13 +163,21 @@ _Picture of a magnifying glass and a book_
 **Active frames:** Amount of frames in which the attack’s hitbox remains active.
 
 **Hitstun:** Amount of frames in which the opponent can’t move if they got hit.
+
 **Blockstun:** Amount of frames in which the opponent can’t move if they have blocked the attack.
+
 **Pushhit:** Distance that the opponent is moved when they get hit.
+
 **Pushblock:** Distance that the opponent is moved when they block.
+
 **Recovery:** Amount of frames in which the player can’t move once the active frames are over.
+
 **Knockdown:** Indicates if the opponent is knocked down by the attack or not.
+
 **Low/Mid/Overhead:** Indicates if the attack hits Low, Mid or Overhead.
+
 **Range:** How far the attack reaches.
+
 **Damage:** Amount of life that the opponent loses if the attack hits him
 
 ### 7.6.2. Special moves
@@ -200,6 +208,8 @@ This mechanic is only available in 2vs2 matches. It has an individual cooldown (
 Characters perform a taunt upon swapping, leaving them vulnerable for a short while. Some characters have special items that improve their taunts, giving them special properties.
 ## 8. Stats
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/23.png?raw=true" width = "350" height = "250" alt="Error loading img"><br>
+_Snorg tees T-Shirt "Coffee Plus To Stats"_
+
 Each character has certain base stats, and can be equipped with different items, empowering them.
 There are 4 different stats:
 Strength (STR): Increases melee attacks’ damage.
@@ -209,10 +219,15 @@ Intelligence (INT): Increases damage with projectiles and healing/shielding.
 
 ## 9. Items
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/24.png?raw=true" width = "530" height = "320" alt="Error loading img"><br>
+_Teemo from "League of Legends"(Riot,2009) artwork, by Tvonn9 on DeviantArt_
+
 There are two types of items, the general ones, which can be used by any character, and the special ones, which are character-specific.
 Since matches are best of 5 based, the maximum amount of items a character can get per match will be 5. Before every round, the player will be able to pick one object. The first and fourth objects picked will be special ones, and the rest of them general ones. Here’s a scheme:
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/25.png?raw=true" width = "700" height = "200" alt="Error loading img"><br>
 ### 9.1. General Items
+
+**DISCLAMER: All the following images are from "Dungeons and Dragons: Shadow Over Mystara"(Capcom, 1996)"**
+
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/26.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Gauntlets of power:** +2 STR. **Description:** This gauntlets sure give power.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/27.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
