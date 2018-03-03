@@ -592,9 +592,7 @@ We will use an Xbox controller. The default controls will be the following:
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Controller.png)
 
-## 13. Budget & Monetization
-**Budget:**
-Our production cost is valued with time. On average, every member of the team will work 12 hours per week, during three and a half months, which means 1260 hours, or 53 days of work for each one of the 8 members.
+## 13. Monetization
 
 **Monetization plan:**
 The game will feature a pay-to-play monetization model, and it would be quite affordable so that our target audience is encouraged to buy it. We would also release some purchasable DLC’s with new characters for the roaster.
