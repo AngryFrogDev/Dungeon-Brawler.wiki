@@ -153,6 +153,11 @@ To create a spritesheet that fulfills this goal, we will create a grid that will
 -	Height of the highest sprite as height value
 -	Width of the widest sprite as width value
 
+**Example:** Let's use these two sprites taken from the Mage spritesheet to show what explained above.
+
+First, we take the highest sprite:
+![](https://i.imgur.com/1lt99Eg.png)
+
 ### Exporting Format
 When a spritesheet is finished, it must be exported in PNG format **keeping transparency**. 
 
