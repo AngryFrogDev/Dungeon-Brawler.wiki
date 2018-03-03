@@ -13,6 +13,8 @@ As stated above, our main intention is to use as many existing assets from the [
 ![](https://i.imgur.com/2Ovf0QC.png)  ![](https://i.imgur.com/7tu2k0Y.png) 
 ![](https://i.imgur.com/XE4CU1f.png)  ![](https://i.imgur.com/s56bX2K.png)
 
+*All images taken from D&D: Shadow over Mystara)*
+
 ## Character Art
 ### Character creation pipeline
 When creating original art, the process that has to be followed is the following: 
