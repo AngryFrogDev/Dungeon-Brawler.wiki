@@ -246,7 +246,7 @@ Intelligence (INT): Increases damage with projectiles and healing/shielding.
 _Teemo from "League of Legends" (Riot, 2009) artwork, by Tvonn9 on DeviantArt_
 
 There are two types of items, the general ones, which can be used by any character, and the special ones, which are character-specific.
-Since matches are best of 5 based, the maximum amount of items a character can get per match will be 5. Before every round, the player will be able to pick one object. The first and fourth picked objects will be special ones, and the rest of them general ones. Here’s a scheme:
+Since matches are best of 5 based, the maximum amount of items a character can get per match will be 5. Before each round, the player will be able to pick one object. The first and fourth picked objects will be special ones, and the rest of them general ones. Here’s a scheme:
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/25.png?raw=true" width = "700" height = "200" alt="Error loading img"><br>
 
 Players can not equip the same item more than once in a match.
