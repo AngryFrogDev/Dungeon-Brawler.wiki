@@ -212,7 +212,7 @@ _**release-*** (* being release version)_
 Release branches are used to prepare the next release, as well as some final preparations and some minor bug-fixing. These will be created some days before the release date and will be created once _develop_ has all features for the next release, thus freeing _develop_ to receive features for the next release.
 
 Merging procedure:  
-To merge a release branch first a pull request must be made [inside the GitHub repository](https://github.com/AngryFrogDev/Dungeon-Brawler/pulls) to merge into **_master_**. Once the pull request is made, whoever is reponsible for accepting it must check everything is in order in the branch and then accept the pull request and merge into master, once that is done, then the branch must be merged into develop following the next procedure.
+To merge a release branch first a pull request must be made [inside the GitHub repository](https://github.com/AngryFrogDev/Dungeon-Brawler/pulls) to merge into **_master_**. Once the pull request is made, whoever is reponsible for accepting it must check everything is in order in the branch and then accept the pull request and merge into master, once that is done, then the branch must be merged into develop
 ```git
 git checkout develop
 git pull
@@ -227,6 +227,35 @@ Then the branch may be deleted through GitHub or through git like so
 ```git
 git push -d origin feature-*
 git branch -d feature-*
+```
+
+**Hotfix branches**
+
+Will branch off from:  
+**_master_**  
+Must merge back to:  
+_**develop** and **master**_  
+Naming convention:  
+_**hotfix-*** (* being hotfix version)_
+
+Hotfix branches are created when a critical bug is detected in the current release and are used to fix said bug quickly and push a new release.
+
+Merging procedure:  
+To merge a hotfix branch first a pull request must be made [inside the GitHub repository](https://github.com/AngryFrogDev/Dungeon-Brawler/pulls) to merge into **_master_**. Once the pull request is made, whoever is reponsible for accepting it must check everything is in order in the branch and then accept the pull request and merge into master, once that is done, then the branch must be merged into develop
+```git
+git checkout develop
+git pull
+git merge --no-commit hotfix-*
+```
+Once the code has been checked and all conflicts have been fixed, then the following commit can be created:
+```git
+git commit -a -m "Merging hotfix-* into develop"
+git push -u origin develop
+```
+Then the branch may be deleted through GitHub or through git like so
+```git
+git push -d origin hotfix-*
+git branch -d hotfix-*
 ```
 
 ## UML
