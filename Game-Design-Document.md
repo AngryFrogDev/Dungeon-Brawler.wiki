@@ -134,7 +134,7 @@ The player will be able to move left, right, crouch and jump (backwards, upwards
 
 ### 7.2. Character orientation
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/16.png?raw=true" width = "900" height = "250" alt="Error loading img"><br>
-_Scheme done with the art of "Skullgirls (Reverge Labs,2012)_
+_Scheme done with the art of "Skullgirls (Reverge Labs, 2012)_
 
 Characters will always face their opponent, which means that their front and back “sides” constantly change depending on their position.
 Moves are always directed towards the direction the character is facing.
@@ -161,7 +161,7 @@ The super gauge is a bar filled by both attacking and being attacked. If an atta
 We will now describe all the non-basic movement actions. Most of them consist of attacks that harm the player, but they can also have other purposes.
 ### 7.6.1. Basic attacks
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/19.png?raw=true" width = "690" height = "390" alt="Error loading img"><br>
-_Screenshot of "Skullgirls (Reverge Labs,2012)_
+_Screenshot of "Skullgirls (Reverge Labs, 2012)_
 
 Basic attacks have no special properties. They usually consist of punches, kicks and weapon strikes. The player can execute either light or heavy basic attacks; heavier attacks being slower, wider, dealing more damage and having a longer hitstun (more on that later), and lighter attacks being faster but narrower, dealing a lower amount of damage and having a shorter hitstun. In our game, attacks change depending on the characters’ state (idling, jumping or crouching). Considering each character has a heavy and a light attack, this gives us a total of 6 basic attacks per character. 
 
@@ -205,7 +205,7 @@ Grabs are close range attacks that can not be blocked. Their main purpose is to 
 
 ### 7.6.4. Super
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/21.png?raw=true" width = "560" height = "320" alt="Error loading img"><br>
-_Beowulf preforming a super from "Skullgirls (Reverge Labs,2012)_
+_Beowulf preforming a super from "Skullgirls (Reverge Labs, 2012)_
 
 Supers can only performed when the super gauge is filled. They are really powerful moves, and every character has its own.
 ### 7.7. Canceling
