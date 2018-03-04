@@ -189,7 +189,7 @@ _Picture of a magnifying glass and a book_
 
 **Range:** How far the attack reaches.
 
-**Damage:** Amount of life that the opponent loses if the attack hits him
+**Damage:** Amount of life that the opponent loses if the attack hits him.
 
 ### 7.6.2. Special moves
 Special moves are what really make characters unique. They can consist of a wide variety of actions: tackles, projectiles, defensive moves (counter attacks), special movements (dashes, double jumps... ), etc.
