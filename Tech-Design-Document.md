@@ -261,6 +261,73 @@ git branch -d hotfix-*
 ## UML
 You can check our project's UML diagram [over here](https://creately.com/diagram/je2xbmy91/CR0GoigWCF5sXzBN7t4ngdQitc%3D).
 
+## Version list
+
+* **v0.1** - Code backbone  
+```
+First basic collisions  
+Start menu  
+Basic attacks of the Warrior
+```
+
+* **v0.2** - First combat
+```
+1vs1 combat (with hitstun, blockstun, projectiles and a rough block)
+First UI sketch
+Options and credits menus
+First SFX, music
+Adding more sprites.
+```
+* **v0.3** - Swap mechanic and 2v2
+```
+2vs2 basic combat
+Introduction of the swap mechanic
+Character selection screen
+More special moves for the Warrior
+Paladin sprites
+More UI features, such as HP, time, swap CD... 
+```
+* **v0.4** - 2v2 Combat
+```
+Finalize the 2v2 combat mechanics
+```
+* **v0.5** - Vertical Slice
+```
+All of the warrior's special moves implemented
+Item system
+Warrior's special items, the general ones
+Particle system
+```
+* **v0.6** - Finalization of the item system
+```
+Polish of the v0.5 features
+Item system finalization
+``` 
+* **v0.7** - New characters
+```
+Implementation of paladin/wizard
+```
+* **v0.8** - Finalization
+```
+All the characters included,
+Full UI implemented
+Adding the map features.
+```
+
+### Development freeze
+
+* **v0.9** - Alpha
+```
+Gameplay balancing
+General polish
+Bugtesting
+```
+* **v1.0** - Gold
+```
+Bug free version
+Final mechanics
+```
+
 ## Target Hardware
 Win64 (x64_86 architecture)  
 RAM: 8.00 GB  
