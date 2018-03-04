@@ -261,8 +261,16 @@ git branch -d hotfix-*
 ## UML
 You can check our project's UML diagram [over here](https://creately.com/diagram/je2xbmy91/CR0GoigWCF5sXzBN7t4ngdQitc%3D).
 
+## Target Hardware
+Win64 (x64_86 architecture)  
+RAM: 8.00 GB  
+Processor: Intel Core i7-3770 3.4GHz  
+Graphic Card: NVIDIA Quadro 600 1GB DDR3  
+Running Windows 7 or higher.
+
 ## Performance budget
-- Game starting and loading: 6000 ms, 
+The game should be running at 60 frames per second.  
+- Game starting and loading: 6000 ms.  
 - Map printing: 6 - 10 ms.
 - Input handling and printing characters: 1 ms.
 - Attacks logic and printing: 0.5 ms.
