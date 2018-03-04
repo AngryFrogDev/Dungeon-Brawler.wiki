@@ -150,7 +150,7 @@ Some attacks must be blocked either while standing (overheads) or crouching (low
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_2.gif)
 _Chun Li and Ryu fighting from "Street Fighter 2 series" (Capcom, 1991)_
 
-When a character is knocked down, he first remains in the air, in a state where he still can be hit (juggle state). If, while in juggle state, the character is attacked, it leaves juggle state. If it hits the ground, it remains laying there for a moment and then stands up, being unable to neither attack nor be attacked.
+When a character is knocked down, it first remains in the air, in a state where it can still be hit (juggle state). If, while in juggle state. If it hits the ground, it remains laying there for a moment and then stands up, being unable to neither attack nor be attacked.
 
 ### 7.5. Super gauge
 
