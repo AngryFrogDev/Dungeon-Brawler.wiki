@@ -1,5 +1,8 @@
 # DUNGEON BRAWLER
 
+![](https://i.imgur.com/nwXstXX.png)
+
+
 Our game takes the visuals from Shadow Over Mystara and puts them into a 1vs1 or **2vs2 2D fighting game** without screen splitting. With a new take on fighting games, mixing it with RPG elements, players will face their opponents on **2 simultaneous 1vs1 combats** that can affect each other! Our new **swapping** mechanic allows for new cooperation between players and the **RPG elements** can help change the tide of the combat by selecting items that modify characteristics of the player before each new round.
 
 ## ANGRY FROG
