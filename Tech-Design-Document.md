@@ -183,6 +183,10 @@ Must merge back to:
 Naming convention:  
 _**my-feature-name** (master, develop, release-* and hotfix-* are **not** allowed_)
 
-Feature branches are used to develop new features for the next or a future release. When starting development of a feature, the target release in which this feature will be does not need to be known. The essence of a feature branch is that it exists as long as the feature is in development, but will eventually be merged back into develop (to definitely add the new feature to the next release) or discarded (in case the feature is cut from the game, or if it was an unsucessful experiment).
+Feature branches are used to develop new features for the next or a future release. When starting development of a feature, the target release in which this feature will be does not need to be known. The essence of a feature branch is that it exists as long as the feature is in development, but will eventually be merged back into develop (to definitely add the new feature to the next release) or discarded (in case the feature is cut from the game, or if it was an 
+unsucessful experiment).
+
+## UML
+You can check our project's UML diagram [over here](https://creately.com/diagram/je2xbmy91/CR0GoigWCF5sXzBN7t4ngdQitc%3D).
 
 [← Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/Art-Bible) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page →](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan)
