@@ -183,7 +183,7 @@ _Picture of a magnifying glass and a book_
 
 **Recovery:** Amount of frames in which the player can’t move once the active frames are over.
 
-**Knockdown:** Indicates if the opponent is knocked down by the attack or not.
+**Knockdown:** Indicates wether or not the opponent is knocked down by the attack.
 
 **Low/Mid/Overhead:** Indicates if the attack hits Low, Mid or Overhead.
 
