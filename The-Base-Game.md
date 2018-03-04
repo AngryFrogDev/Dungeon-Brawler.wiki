@@ -37,6 +37,10 @@ The CP System II used a motorola ‘68000’ as the main CPU, with a zilog Z80 s
 _**DISCLAMER: Data taken from Wikipedia.**_
 
 ## History of the Game
+Dungeons & Dragons: Shadow over Mystara was developed and published by Capcom in 1996 as a sequel to Dungeons & Dragons: Tower of Doom. 
+
+It was one of the last 2-D arcade side-scrollers created by Capcom. Only Battle Circuit (1997) came after Shadow over Mystara. The game has seen two home releases as part of the compilations: Dungeons & Dragons Collection published for the Sega Saturn in 1999, and Dungeons & Dragons: Chronicles of Mystara made available on the Nintendo eShop, PlayStation Network, Xbox Live Arcade and Steam in 2013.
+
 
 ## Plot and Narrative
 The events of the game start right after the end of the previous game, _Dungeons and Dragons: Tower of Doom_, when the Heroes defeated the Arch Lich Deimos.
