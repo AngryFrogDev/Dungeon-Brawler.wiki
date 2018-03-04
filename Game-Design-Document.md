@@ -448,7 +448,7 @@ Life: 4
 **Crouching special 1, Lightning bolt:** A lightning bolt directed upwards diagonally intended to be used as an anti air or combo extender.
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/56.png?raw=true" width = "260" height = "75" alt="Error loading img"><br>
-**Crouching special 2, Arcane seal:** Places an arcane symbol on the ground, which can be detonated, regardless of the lane in which the player is in, by using the same input. The explosion will hit if the enemy is in contact with the ground as well.
+**Crouching special 2, Arcane seal:** Places an arcane symbol on the ground, which can be detonated, regardless of the lane in which the player is, by using the same input. The explosion will hit if the enemy is in contact with the ground as well.
 Both the Mage and his ally's crouching heavy and light attacks push the seal forward (heavier attacks pushing it further away).
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/57.png?raw=true" width = "150" height = "150" alt="Error loading img"><br>
