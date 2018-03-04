@@ -335,9 +335,11 @@ Synn, Queen of the dragons. Similar to the Goblin carriage, but affects both lan
 
 _**DISCLAMER: All the sprites used to produce the attack examples in the "Character Mechanics" section are from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"**_
 
-In this part of the document, all the movesets for the different characters will be explained with detail. Attack properties (startup, recovery, damage, range…) will not be put with 100% accuracy, as it’s not possible to know it without testing the game first, but numbers from 1-6 (where 1 is really low and 6 is really high) will represent the values of the different properties.The red boxes in the attack examples are the colliders that should be user for said attacks.
+In this part of the document, all the movesets for the different characters will be explained with detail. Attack properties (startup, recovery, damage, range…) will not be put with 100% accuracy, as it’s not possible to know them without testing the game first; but numbers from 1-6 (where 1 is really low and 6 is really high) will represent the values of the different properties. The red boxes in the attack examples are the colliders that should be used for the respective attacks.
+
+Due to similar reasons, characters' stat values will be decided later on in the development process.
 ### 11.1. Warrior
-The warrior is the most balanced character. He can deal good offense as well as playing more of a zoning game, thanks to solid heavy attacks and his projectile.
+The warrior is the most balanced character in what moveset refers. He can play both an offensive and/or zoning game, thanks to his solid heavy attacks and projectile.
 ### 11.1.1. General properties
 
 Move speed: 4
@@ -372,23 +374,23 @@ Life: 5
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD1.JPG)
 
-### 11.1.3. Special moves (Examples still in production)
+### 11.1.3. Special moves
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%207.png)
 
-**Standing special 1, Dagger throw:** The warrior throws a dagger. While it is in the screen no, other dagger can be thrown; and if it collides with another projectile both will disappear (unless it is a mage fireball, in that case only the dagger will). Comes out fast, travels fast and recovers fast, but doesn’t do much damage.
+**Standing special 1, Dagger throw:** The warrior throws a dagger. While it is in the scree, no other dagger can be thrown; and if it collides with another projectile both of them will disappear (unless it is a mage fireball, in which case only the dagger will). Comes out fast, travels fast and recovers fast, but doesn’t do much damage.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%208.png)
 
-**Standing special 2, Bladestorm:** A spin with the sword that travels forward avoiding all kinds of projectiles and dealing massive damage, but starts and recovers slowly. It hits multiple times
+**Standing special 2, Bladestorm:** The warrior starts spinning with his sword, while traveling forward, avoiding all kinds of projectiles and dealing massive damage, but starts and recovers slowly. It hits multiple times
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%209.png)
 
-**Crouching special 1, Charge:** A tackle with the sword that travels more distance than the “Standing special 2”, has less recovery and allows leaves the opponent airborne to follow up with other attack.
+**Crouching special 1, Charge:** A tackle with the sword that travels more distance than the “Standing special 2”, has less recovery and leaves the opponent airborne to follow up with other attacks.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%210.png)
 
-**Crouching special 2, Swordyuken:** An invincible upper slash with the sword that can be used as an anti air but can be severely punished if blocked.
+**Crouching special 2, Swordyuken:** An invincible upper slash with the sword that can be used as an anti air. If blocked, it can be severely punished.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%2011.png)
 
@@ -397,16 +399,16 @@ Life: 5
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%2012.png)
 
-**Jumping special 2, Cross slash:** A jump stab which hitbox is behind the warrior, useful to cross the opponent while airborne and forcing them to quickly change the guard.
+**Jumping special 2, Cross slash:** A jump stab whose hitbox is behind the warrior, useful to cross the opponent while airborne and forcing them to quickly change the guard.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD2.JPG)
 
 ### 11.1.4. Super move
 
-**Thirst for blood:** The warrior would tackle forward with the sword really quickly. If the attack connects, an animation would start in which he would deliver consecutive blows and finish with a powerful kick that forces the enemy team to swap.
+**Thirst for blood:** The warrior tackles forward with the sword really quickly. If the attack connects, an animation will start in which he will deliver consecutive blows and finish with a powerful kick that forces the enemy team to swap.
 ### 11.2. Mage
 
-The mage is the zoning character. He moves slow and has few options upclose, but excels from the distance. His playstyle is based around keeping his enemy away with long ranged attacks
+The mage is the zoning character. He moves slow and has few options up close, but excels from the distance. His playstyle is based around keeping his enemy away with long ranged attacks
 ### 11.2.1 General properties
 
 Move speed: 2
@@ -448,12 +450,12 @@ Life: 4
 **Crouching special 1, Lightning bolt:** A lightning bolt directed upwards diagonally intended to be used as an anti air or combo extender.
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/56.png?raw=true" width = "260" height = "75" alt="Error loading img"><br>
-**Crouching special 2, Arcane seal:** Places an arcane symbol in the ground, and can be detonated using the same input. It can be detonated regardless of the lane in which the player is in.
+**Crouching special 2, Arcane seal:** Places an arcane symbol on the ground, which can be detonated, regardless of the lane in which the player is in, by using the same input.
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/57.png?raw=true" width = "150" height = "150" alt="Error loading img"><br>
-**Jumping special 1, Dive-fireball:** A fireball similar to the one that is thrown in the standing special 1, but it travels diagonally and it pushes the mage backwards in air.
+**Jumping special 1, Dive-fireball:** A fireball similar to the one that is thrown in the standing special 1, but it travels diagonally and it pushes the mage backwards.
 
-**Jumping special 2, Double jump:** Double jump.
+**Jumping special 2, Double jump:** A double jump.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD4.JPG)
 
@@ -496,7 +498,7 @@ Life: 3
 ### 11.3.2. Special moves
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/64.png?raw=true" width = "125" height = "140" alt="Error loading img"><br>
-**Standing special 1, Fetch it:** A knife is thrown in the air, which follows a narrow parabolic trajectory. It is a useful tool to pressure, as the rogue can keep attacking but the opponent while he has to mind that the knife is falling.
+**Standing special 1, Fetch it:** A knife is thrown in the air, which follows a narrow parabolic trajectory. It is a useful tool to pressure, as the rogue can keep attacking but the opponent has to keep in mind that the knife is falling.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Rekka.png)
 
@@ -580,7 +582,7 @@ If the counter is successful, the opponent will be marked, and if the cleric or 
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric10.png)
 
-**Crouching special 2, Ground slam:** A heavy hit in the floor that is punishable if blocked up close but not if spaced correctly. If it hits the enemy it should launch them into the air, which should allow the paladin to confirm Boomacerang or Charge of faith.
+**Crouching special 2, Ground slam:** A heavy hit against the floor that is punishable if blocked up close but not if spaced correctly. If it hits the enemy it should launch them into the air, which should allow the paladin to confirm Boomacerang or Charge of faith.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric11.png)
 
