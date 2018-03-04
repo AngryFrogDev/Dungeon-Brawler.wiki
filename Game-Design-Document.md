@@ -88,7 +88,8 @@ Bewildered, he runs back to the bonfire, to alarm the other mercenaries... but n
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/12.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
 _Artwork of the Cleric from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)_
 
-The baby is crying, and the whole village is on fire. The baby is crying, but his mother isn’t moving.
+The baby is crying, and the whole village is on fire.
+The baby is crying, but his mother isn’t moving.
 
 One of the pirates finds him.
 -Check this out guys! Looks like I found a new lil’ pal here! ...What’s up with all that noise up there?
