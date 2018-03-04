@@ -200,6 +200,35 @@ git push -u origin my-feature-branch
 ```
 Then the branch may be merged to develop via GitHub pull request and subsequently deleted afterwards.
 
+**Release branches**
+
+Will branch off from:  
+**_develop_**  
+Must merge back to:  
+_**develop** and **master**_  
+Naming convention:  
+_**release-*** (* being release version)_
+
+Release branches are used to prepare the next release, as well as some final preparations and some minor bug-fixing. These will be created some days before the release date and will be created once _develop_ has all features for the next release, thus freeing _develop_ to receive features for the next release.
+
+Merging procedure:  
+To merge a release branch first a pull request must be made [inside the GitHub repository](https://github.com/AngryFrogDev/Dungeon-Brawler/pulls) to merge into **_master_**. Once the pull request is made, whoever is reponsible for accepting it must check everything is in order in the branch and then accept the pull request and merge into master, once that is done, then the branch must be merged into develop following the next procedure.
+```git
+git checkout develop
+git pull
+git merge --no-commit release-*
+```
+Once the code has been checked and all conflicts have been fixed, then the following commit can be created:
+```git
+git commit -a -m "Merging release-* into develop"
+git push -u origin develop
+```
+Then the branch may be deleted through GitHub or through git like so
+```git
+git push -d origin feature-*
+git branch -d feature-*
+```
+
 ## UML
 You can check our project's UML diagram [over here](https://creately.com/diagram/je2xbmy91/CR0GoigWCF5sXzBN7t4ngdQitc%3D).
 
