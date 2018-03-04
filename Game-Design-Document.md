@@ -498,26 +498,26 @@ Life: 3
 ### 11.3.2. Special moves
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/64.png?raw=true" width = "125" height = "140" alt="Error loading img"><br>
-**Standing special 1, Fetch it:** A knife is thrown in the air, which follows a narrow parabolic trajectory. It is a useful tool to pressure, as the rogue can keep attacking but the opponent has to keep in mind that the knife is falling.
+**Standing special 1, Fetch it:** A knife is thrown in the air, which follows a narrow parabolic trajectory. It is a useful tool to pressure, as the rogue can keep attacking but the opponent has to keep in mind where the knife is falling.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Rekka.png)
 
-**Standing special 2, Sword dance:** This is a Rekka move, which consists of 3 different consecutive strikes. The player has to press the special button again in order to do the next phase of the chain.
+**Standing special 2, Sword dance:** This is a [Rekka](http://iplaywinner.com/glossary/general-terms/rekka.html) move, which consists of 3 different consecutive strikes. The player has to press the special three times with the correct timing in order to perform each phase of the chain.
 
-The first part is similar to the standing heavy attack, but it moves the Rogue a bit forward. The second part is a overhead move, and the third one is a powerful kick that knocks down the opponent. This moves should be able to naturally combo. 
+The first part is similar to the standing heavy attack, but it moves the Rogue a bit forward. The second part is an overhead move, and the third one is a powerful kick that knocks down the opponent. These moves should be able to naturally combo. 
 
-Last but not least, the player can cancel any of the Rekka part into any other of his specials.  
+Last but not least, the player can cancel any of the Rekka's individual moves into any other of his specials.  
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/68.png?raw=true" width = "40" height = "60" alt="Error loading img"><br>
-**Crouching special 1, Roll:** An evasive maneuver forward which is invincible but doesn’t do any damage.
+**Crouching special 1, Roll:** An evasive maneuver that travels forward and grants invincibility, but does not deal any damage.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cross_kick.png)
 
-**Crouching special 2, Cross kick:** A grounded dash in which at the end of it the rogue performs a kick. If it has crossed the opponent, the kick will be directed towards the opponent anyways.
+**Crouching special 2, Cross kick:** A grounded dash at the end of which the rogue performs a kick. If it has crossed the opponent, the kick will be directed towards them anyways.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Rogue_jumping_special_1.png)
 
-**Jumping special 1, Arrow shot:** An arrow shot that travels diagonally with a wide angle respect to the ground. If thrown from the maximum height, the rogue should be able to airdash after it.
+**Jumping special 1, Arrow shot:** An arrow shot that travels diagonally with a wide angle respect to the ground. If thrown from the maximum height, the rogue should still be able to airdash after it.
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/72.png?raw=true" width = "170" height = "60" alt="Error loading img"><br>
 **Jumping special 2, Airdash:** An airdash.
@@ -526,10 +526,10 @@ Last but not least, the player can cancel any of the Rekka part into any other o
 	
 ### 11.3.3. Super move
 
-**Death's dance:** A power up mode in which the rogue is faster and her moves have less recovery.
+**Death's dance:** A power up mode in which the rogue is faster and has a reduced recovery time on her moves.
 
 ### 11.4. Cleric
-The Cleric is a heavy style support character. He has good defensive options and abilities that allow him to help his teammates more that any other character, but has a hard time opening up the opponent.
+The Cleric is a heavy style support character. He has good defensive options and abilities that allow him to help his teammate more than any other character, but has a hard time opening up the opponent.
 ### 11.4.1. General properties
 
 Move speed: 2
@@ -568,13 +568,14 @@ Life: 6
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric7.png)
 
-**Standing special 1, Boomacerang:** A mace throw that will behave like a boomerang, hitting once when it goes and another one when it comes back. It will always travel a certain distance before coming back  .
+**Standing special 1, Boomacerang:** A mace throw that will behave like a boomerang, beign able to hit when it's traveling fordward or when it's returning back, but not both. It will always travel the same distance before coming back.
+If the players swap while the mace is still traveling, and it makes contact with the Paladin's partner, the ally will be granted a quickly decaying shield.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric8.png)
 
 **Standing special 2, Holy mark:** A counter move, in which the character will enter a defensive stance and then, if attacked, counter attack. If he is not attacked during the counter state he can be punished. The character can be grabbed while in the counter state.
 
-If the counter is successful, the opponent will be marked, and if the cleric or his ally hit the opponent while marked, they will be healed (only the attacker).
+If the counter is successful, the opponent will be marked, and if the cleric or his ally hit the opponent while marked, the attacker will be healed.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric9.png)
 
@@ -586,27 +587,27 @@ If the counter is successful, the opponent will be marked, and if the cleric or 
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric11.png)
 
-**Jumping special 1, Sacred light:** An air projectile that travels horizontally and slowly. It should only be thrown from the highest point of the jumping arc.
+**Jumping special 1, Sacred light:** An air projectile that travels horizontally and slowly. It should only be thrown from the highest point of the jump's arc.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric12.png)
 
-**Jumping special 2, Air slam:** A vertical slam into the ground that knocks the opponent. It should have a lot of recovery, but also enough blockstun in order for it to be safe on block.“Show animation frame”
+**Jumping special 2, Air slam:** A vertical slam into the ground that knocks the opponent. It should have a lot of recovery, but also enough blockstun in order for it to be safe on block.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD8.JPG)
 
 ### 11.4.3. Super move
 
-**Last stand:** The Cleric can heal his ally or himself at the cost of his super gauge, which will slowly decay upon use. If he performs a quarter circle forward motion, the Cleric starts a channeling which can last until the gauge is over and heals himself. On the other hand, if he does it backwards, he can heal his ally. If the ally is dead and the Cleric has all the super gauge, he will instantly revive his ally with 20% of his total life instead. Any sort of damage will interrupt the channeling.
+**Last stand:** The Cleric can heal his ally or himself at the cost of his super gauge, which will slowly decay upon use. If he performs a quarter circle forward motion, the Cleric starts a channeling which can last until the gauge is over and heals himself. On the other hand, if he does it backwards, he can heal his ally. If the ally is dead and the Cleric has all the super gauge, he will instantly revive his ally with 20% of his total life instead. Any source of damage will interrupt the channeling.
 
 ## 12. Controls
-We will use an Xbox controller. The default controls will be the following:
+Players will use an Xbox controller. The default controls will be the following:
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Controller.png)
 
 ## 13. Monetization
 
 **Monetization plan:**
-The game will feature a pay-to-play monetization model, and it would be quite affordable so that our target audience is encouraged to buy it. We would also release some purchasable DLC’s with new characters for the roaster.
+The game would feature a pay-to-play monetization model, and it would be quite affordable so that our target audience is encouraged to buy it. We would also release some purchasable DLC’s with new characters for the roaster.
 
 
 
