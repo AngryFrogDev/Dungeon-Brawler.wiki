@@ -89,6 +89,7 @@ Bewildered, he runs back to the bonfire, to alarm the other mercenaries... but n
 _Artwork of the Cleric from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)_
 
 The baby is crying, and the whole village is on fire.
+
 The baby is crying, but his mother isn’t moving.
 
 One of the pirates finds him.
