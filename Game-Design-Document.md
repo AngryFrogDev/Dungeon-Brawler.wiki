@@ -3,7 +3,7 @@
 ## Fighting game design document (for PC)
 
 By Genís Bayó and Lucas García
-<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/angryfrog-logo-nobg.png" width = "250" height= "240" alt="Error loading img"><br>
+<br><img src="https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/1.png" width = "250" height= "240" alt="Error loading img"><br>
 ## 1. Introduction
 ### 1.1. What
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/2.png?raw=true" width = "270" height = "350" alt="Error loading img"><br>
