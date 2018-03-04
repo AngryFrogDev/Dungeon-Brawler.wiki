@@ -140,13 +140,13 @@ Characters have, aside some exceptions*, the same amount of animations, which is
       - Crouching Special 2
       - Jumping Special 1
       - Jumping Special 2
-   - ** Super Moves**
+   - **Super Moves**
       - Super Move 1
       - Super Move 2*
 
 
 *Only the Paladin has access to a second Super Move.*
-
+To see more about Attack animations, check [this](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#11-character-mechanics) section of the GDD page
 
 # **Technical Guidelines**
 ## Tools
