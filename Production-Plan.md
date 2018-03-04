@@ -69,21 +69,23 @@ During one of the team weekly meetings we decided to release a version of our ga
 We will control all tasks with with [schedule](https://docs.google.com/spreadsheets/d/1Jc2Uu0o4NBaMYhwsZpZyrq6gRAzQTSddtHZcfipY5AI/edit#gid=583961330), which also specifies the time that we will spend on each task.
 
 
-* **February 13th - Presentation and game idea:** We prepared the presentation of the team and decided which game were we finally going to develop.
+* **February 13rd - Presentation and game idea:** We prepared the presentation of the team and decided which game were we finally going to develop.
 
-* **February 22th – Documents:** During this week all the team will work in their respective area in order to advance as much as possible with all the documents, such as the GDD, TDD, the art bible and others.
+* **February 22nd – Documents:** During this week all the team will work in their respective area in order to advance as much as possible with all the documents, such as the GDD, TDD, the art bible and others.
 
 * **March 1th - Documents, presentation:** During this week we discussed that we would have to finish all the documents (before the 4th of March), and how the team will perform the presentation (6th of March). 
 
 * **March 8th - 0.1:** We will start the V 0.1. In this version we will have the first basic collisions, the start menu and also the basic attacks of the Warrior. We will still not have 1vs1 combat.
 
 * **March 15th - 0.2:** We will implement the 1vs1 combat (with hitstun, blockstun, projectiles and a rough block), an UI sketch, the options and credits menus, SFX, music and add more sprites.
-* **March 22th - 0.3:** In this meeting we will put milestones for the next sprint in order to implement the combat 2vs2, the basic idea of the swap mechanic, the character selection, more special moves for the Warrior, the Paladin sprites and finally we will add more UI features, such as HP, time, swap CD... 
-* **April 5th - 0.4:** In this version we will have all Warrior's special moves implemented, as well as all his special items, the general ones and a particle system.
-* **April 12th - 0.5:** We will polish everything for the Vertical Slice that will be shown the 15th of April.
-* **April 19th - 0.6:** New characters available to play like the Wizard and the Paladin will be added (these new features will not be included in the Vertical Slice).
+* **March 22nd - 0.3:** We will start to implement the combat 2vs2, the basic idea of the swap mechanic, the character selection, more special moves for the Warrior, the Paladin sprites and finally we will add more UI features, such as HP, time, swap CD... 
+* **March 29th - 0.4:** Polish the 2v2 combat and the multiple bugs that it will produce, as well as test it in order to see that it works properly and if it doesn't fix it.
+* **April 5th - 0.5:** In this version we will have all Warrior's special moves implemented, as well as all his special items, the general ones and a particle system.
+* **April 12th - 0.6:** We will polish everything for the Vertical Slice that will be shown the 15th of April.
+* **April 19th - 0.7:** New characters available to play like the Wizard and the Paladin will be added (these new features will not be included in the Vertical Slice).
+* **
 * **April 26th - 0.8:** We will include all the characters, we will have all the UI implemented and we will add the map features.
-* **May 3th - 0.9:** We will polish the previous releases and we will also iterate in order to have a fun game for the Alpha.
+* **May 3rd - 0.9:** We will polish the previous releases and we will also iterate in order to have a fun game for the Alpha.
 * **May 17th - 1.0:** During the last two weeks we will polish and finish everything to have our game ready to deliver (Gold Version).
 
 [← Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/)
