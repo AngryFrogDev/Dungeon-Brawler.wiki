@@ -261,6 +261,14 @@ git branch -d hotfix-*
 ## UML
 You can check our project's UML diagram [over here](https://creately.com/diagram/je2xbmy91/CR0GoigWCF5sXzBN7t4ngdQitc%3D).
 
+## Performance budget
+- Game starting and loading: 6000 ms, 
+- Map printing: 6 - 10 ms.
+- Input handling and printing characters: 1 ms.
+- Attacks logic and printing: 0.5 ms.
+- UI: 3 ms.
+- Audio: 1 ms
+
 ## External libraries
 We will use as external libraries:
 
