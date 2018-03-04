@@ -26,6 +26,7 @@
   * [Flowchart](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/User-Interface-Document#flowchart)
   * [Menu layouts](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/User-Interface-Document#menu-layouts)
 * [Audio Bible](https://github.com/AngryFrogDev/ProjectII/wiki/Audio-Bible)
+  * [Introduction](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Audio-Bible#introduction)
   * [Audio needed](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Audio-Bible#audio-needed)
   * [Audio description](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Audio-Bible#audio-description)
 * [Art Bible](https://github.com/AngryFrogDev/ProjectII/wiki/Art-Bible)
