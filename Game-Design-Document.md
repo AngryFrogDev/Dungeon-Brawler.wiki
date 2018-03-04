@@ -102,6 +102,7 @@ He goes back downstairs. He’s almost there, the door’s still open. He gets o
 
 The paladin goes downstairs, and picks the baby up, who’s crying got even louder with the sound the mace made. He puts him back in the cradle, and kneels in front of his mother’s dead body.
 After a blinding flash of light, the baby stops crying.
+
 -What’s wrong, sweetheart? She says.
 ## 6. Rules
 ### 6.1. 1vs1 combat
