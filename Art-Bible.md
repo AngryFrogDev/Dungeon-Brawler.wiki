@@ -168,7 +168,7 @@ Scenarios will have, in general, simple animation, as huge movement on the back 
 
 ![](https://i.imgur.com/Ncf1T49.gif)
 
-*Example of a Background using simple Looping animtions. (GIF from Street Fighter II (Capcom, 1997))*
+*Example of a Background using simple Looping animtions. (GIF from Street Fighter II (Capcom, 1991))*
 
 # **Technical Guidelines**
 ## Tools
