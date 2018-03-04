@@ -113,6 +113,38 @@ On the other hand, it is not required for characters to have so much detail on t
 
 *Characters' faces are really undetailed but it does not affect gameplay in any way.*
 
+## Animation Analysis
+### Characters
+Characters have, aside some exceptions*, the same amount of animations, which is about 30. Those animations are classified in three different kinds:
+* Movement
+   - Idle
+   - Walking 
+   - Forward Dash
+   - Backward Evasive Move
+   - Crouch
+   - Crouch Walking
+   - Jump
+
+* Attacks
+   - Standing Light Attack
+   - Standing Heavy Attack
+   - Crouching Light Attack
+   - Crouching Heavy Attack
+   - Jumping Light Attack
+   - Jumping Heavy Attack
+
+
+   - Standing Special 1
+   - Standing Special 2
+   - Crouching Special 1
+   - Crouching Special 2
+   - Jumping Special 1
+   - Jumping Special 2
+
+
+   - **Super Move** * 
+
+
 # **Technical Guidelines**
 ## Tools
 ### Photoshop
