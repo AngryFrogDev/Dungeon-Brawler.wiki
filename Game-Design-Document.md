@@ -21,7 +21,7 @@ Our game’s 2vs2 mode will work as follows: there will be two simultaneous 1vs1
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/5.png?raw=true" width = "380" height = "220" alt="Error loading img"><br>
 _Screenshot of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)_
 
-In the picture, for instance, the dwarf and fighter would be fighting at the top, and the mage and thief at the bottom. Swapping positions would be the only way to interfere in the other fight.
+In the picture, for instance, the dwarf and fighter would be fighting at the top, and the Mage and thief at the bottom. Swapping positions would be the only way to interfere in the other fight.
 ## 2. Game Pillars
 ### 2.1. Combat
 Every single mechanic must be cohesive with the rest in order to provide the best possible combat experience.
@@ -54,11 +54,11 @@ It’s been three days since the war started. The battlefield is covered in bloo
 The thrill of battle is kept alive by the unmistakable sound of blades clashing in the frenzy of combat. Of a combat. Of a man. Of a hero.
 The last few standing forces attack coordinately, to set the slaughter into an end. One firm, blunt blow of a sword devastates the attackers, and they all fall against the ground, as their lives slowly perish away.
 
-The warrior, covered in blood, falls on his knees. He can’t help to notice the boiling-red river of blood that stands in front of him, feeding off the soldiers from both factions.
+The Warrior, covered in blood, falls on his knees. He can’t help to notice the boiling-red river of blood that stands in front of him, feeding off the soldiers from both factions.
 One of them manages to whisper a last breath of words.
 
 -Why did you not succumb?
-The warrior, about to lose consciousness, mumbles:
+The Warrior, about to lose consciousness, mumbles:
 
 -For honor…- he thrusts his sword into the blood river, as he leans on it.
 
@@ -98,7 +98,7 @@ With the baby on his arms, he goes upstairs. As he peeks through the door, he se
 As he tries to draw his gun, the beast rapidly reacts. With a faster mace swing than what anyone would have expected, it takes down two of the pirates. It slams it against the floor, causing the other two to fall down. The pirate has now his gun in hand. Stunned, he desperately shoots. The bullet hits, but the beast still stands. The pirate takes a closer look, and sees how the monstrous man has what seem to be bullet wounds and saber slashes all over his body. With the baby still in his left hand, he starts running. He has to run. What is this monster?
 He goes back downstairs. He’s almost there, the door’s still open. He gets one feet out of the humble house, as he smiles... but he falls flat. The mace makes a tremulous noise as it crashes against the floor.
 
-The paladin goes downstairs, and picks the baby up, who’s crying got even louder with the sound the mace made. He puts him back in the cradle, and kneels in front of his mother’s dead body.
+The Paladin goes downstairs, and picks the baby up, who’s crying got even louder with the sound the mace made. He puts him back in the cradle, and kneels in front of his mother’s dead body.
 After a blinding flash of light, the baby stops crying.
 
 -What’s wrong, sweetheart? She says.
@@ -277,9 +277,9 @@ Every character has three special items: a helm, a chest piece of armor and a we
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/35.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Wizard hat:** +25% of speed to Fireball.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/36.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
-**Mage robe:** Increases melee attacks’ range. (To do so, particles are added at the end of the mage’s staff).
+**Mage robe:** Increases melee attacks’ range. (To do so, particles are added at the end of the Mage’s staff).
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/37.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
-**Elemental staff:** After swapping, the mage casts an air shield that protects him from any harm during the duration of the swap recovery.
+**Elemental staff:** After swapping, the Mage casts an air shield that protects him from any harm during the duration of the swap recovery.
 ### 9.2.1. Rogue Items
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/38.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Thief hood:** After using Airdash backwards, gain 1 second of invisibility.
@@ -337,7 +337,7 @@ In this part of the document, all the movesets for the different characters will
 
 Due to similar reasons, characters' stat values will be decided later on in the development process.
 ### 11.1. Warrior
-The warrior is the most balanced character in what moveset refers. He can play both an offensive and/or zoning game, thanks to his solid heavy attacks and projectile.
+The Warrior is the most balanced character in what moveset refers. He can play both an offensive and/or zoning game, thanks to his solid heavy attacks and projectile.
 ### 11.1.1. General properties
 
 Move speed: 4
@@ -376,11 +376,11 @@ Life: 5
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%207.png)
 
-**Standing special 1, Dagger throw:** The warrior throws a dagger. While it is in the scree, no other dagger can be thrown; and if it collides with another projectile both of them will disappear (unless it is a mage fireball, in which case only the dagger will). Comes out fast, travels fast and recovers fast, but doesn’t do much damage.
+**Standing special 1, Dagger throw:** The Warrior throws a dagger. While it is in the scree, no other dagger can be thrown; and if it collides with another projectile both of them will disappear (unless it is a Mage's fireball, in which case only the dagger will). Comes out fast, travels fast and recovers fast, but doesn’t do much damage.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%208.png)
 
-**Standing special 2, Bladestorm:** The warrior starts spinning with his sword, while traveling forward, avoiding all kinds of projectiles and dealing massive damage, but starts and recovers slowly. It hits multiple times
+**Standing special 2, Bladestorm:** The Warrior starts spinning with his sword, while traveling forward, avoiding all kinds of projectiles and dealing massive damage, but starts and recovers slowly. It hits multiple times
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%209.png)
 
@@ -397,16 +397,16 @@ Life: 5
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%2012.png)
 
-**Jumping special 2, Cross slash:** A jump stab whose hitbox is behind the warrior, useful to cross the opponent while airborne and forcing them to quickly change the guard.
+**Jumping special 2, Cross slash:** A jump stab whose hitbox is behind the Warrior, useful to cross the opponent while airborne and forcing them to quickly change the guard.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD2.JPG)
 
 ### 11.1.4. Super move
 
-**Thirst for blood:** The warrior tackles forward with the sword really quickly. If the attack connects, an animation will start in which he will deliver consecutive blows and finish with a powerful kick that forces the enemy team to swap.
+**Thirst for blood:** The Warrior tackles forward with the sword really quickly. If the attack connects, an animation will start in which he will deliver consecutive blows and finish with a powerful kick that forces the enemy team to swap.
 ### 11.2. Mage
 
-The mage is the zoning character. He moves slow and has few options up close, but excels from the distance. His playstyle is based around keeping his enemy away with long ranged attacks
+The Mage is the zoning character. He moves slow and has few options up close, but excels from the distance. His playstyle is based around keeping his enemy away with long ranged attacks
 ### 11.2.1 General properties
 
 Move speed: 2
@@ -442,16 +442,17 @@ Life: 4
 **Standing special 1, Fireball:** A fireball that does considerable damage and travels slow enough to be followed up with pressure after using it.
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/54.png?raw=true" width = "375" height = "210" alt="Error loading img"><br>
-**Standing special 2, Pillar of flames:** A pillar of flames that will come out at a certain distance. If blocked it will leave the mage at advantage (high blockstun).
+**Standing special 2, Pillar of flames:** A pillar of flames that will come out at a certain distance. If blocked it will leave the Mage at advantage (high blockstun).
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/55.png?raw=true" width = "380" height = "220" alt="Error loading img"><br>
 **Crouching special 1, Lightning bolt:** A lightning bolt directed upwards diagonally intended to be used as an anti air or combo extender.
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/56.png?raw=true" width = "260" height = "75" alt="Error loading img"><br>
-**Crouching special 2, Arcane seal:** Places an arcane symbol on the ground, which can be detonated, regardless of the lane in which the player is in, by using the same input.
+**Crouching special 2, Arcane seal:** Places an arcane symbol on the ground, which can be detonated, regardless of the lane in which the player is in, by using the same input. The explosion will hit if the enemy is in contact with the ground as well.
+Both the Mage and his ally's crouching heavy and light attacks push the seal forward (heavier attacks pushing it further away).
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/57.png?raw=true" width = "150" height = "150" alt="Error loading img"><br>
-**Jumping special 1, Dive-fireball:** A fireball similar to the one that is thrown in the standing special 1, but it travels diagonally and it pushes the mage backwards.
+**Jumping special 1, Dive-fireball:** A fireball similar to the one that is thrown in the standing special 1, but it travels diagonally and it pushes the Mage backwards.
 
 **Jumping special 2, Double jump:** A double jump.
 
@@ -496,7 +497,7 @@ Life: 3
 ### 11.3.2. Special moves
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/64.png?raw=true" width = "125" height = "140" alt="Error loading img"><br>
-**Standing special 1, Fetch it:** A knife is thrown in the air, which follows a narrow parabolic trajectory. It is a useful tool to pressure, as the rogue can keep attacking but the opponent has to keep in mind where the knife is falling.
+**Standing special 1, Fetch it:** A knife is thrown in the air, which follows a narrow parabolic trajectory. It is a useful tool to pressure, as the Rogue can keep attacking but the opponent has to keep in mind where the knife is falling.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Rekka.png)
 
@@ -511,11 +512,11 @@ Last but not least, the player can cancel any of the Rekka's individual moves in
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cross_kick.png)
 
-**Crouching special 2, Cross kick:** A grounded dash at the end of which the rogue performs a kick. If it has crossed the opponent, the kick will be directed towards them anyways.
+**Crouching special 2, Cross kick:** A grounded dash at the end of which the Rogue performs a kick. If it has crossed the opponent, the kick will be directed towards them anyways.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Rogue_jumping_special_1.png)
 
-**Jumping special 1, Arrow shot:** An arrow shot that travels diagonally with a wide angle respect to the ground. If thrown from the maximum height, the rogue should still be able to airdash after it.
+**Jumping special 1, Arrow shot:** An arrow shot that travels diagonally with a wide angle respect to the ground. If thrown from the maximum height, the Rogue should still be able to airdash after it.
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/72.png?raw=true" width = "170" height = "60" alt="Error loading img"><br>
 **Jumping special 2, Airdash:** An airdash.
@@ -524,7 +525,7 @@ Last but not least, the player can cancel any of the Rekka's individual moves in
 	
 ### 11.3.3. Super move
 
-**Death's dance:** A power up mode in which the rogue is faster and has a reduced recovery time on her moves.
+**Death's dance:** A power up mode in which the Rogue is faster and has a reduced recovery time on her moves.
 
 ### 11.4. Cleric
 The Cleric is a heavy style support character. He has good defensive options and abilities that allow him to help his teammate more than any other character, but has a hard time opening up the opponent.
@@ -581,7 +582,7 @@ If the counter is successful, the opponent will be marked, and if the cleric or 
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric10.png)
 
-**Crouching special 2, Ground slam:** A heavy hit against the floor that is punishable if blocked up close but not if spaced correctly. If it hits the enemy it should launch them into the air, which should allow the paladin to confirm Boomacerang or Charge of faith.
+**Crouching special 2, Ground slam:** A heavy hit against the floor that is punishable if blocked up close but not if spaced correctly. If it hits the enemy it should launch them into the air, which should allow the Paladin to confirm Boomacerang or Charge of faith.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric11.png)
 
