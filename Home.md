@@ -8,20 +8,21 @@ We are a team of 8 UPC's [Bachelor's Degree in Video Game Design and Development
 
 ## OUR TEAM by responsibilities
 
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Team%20Pictures/lucas_garcia_RA.jpg)
 **Lead** | [Lucas García](https://github.com/Skyway666)
-
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Team%20Pictures/genis_bayo_RA.jpg)
 **Design** | [Genís Bayó](https://github.com/retsnom9)
-
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Team%20Pictures/cristian_palos_RA.jpg)
 **Art & Audio** | [Cristian Palos](https://github.com/kistofe)
-
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Team%20Pictures/clara_ratera_RA.jpg)
 **UI** | [Clara Ratera](https://github.com/RustikTie)
-
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Team%20Pictures/pol_ferrando_RA.jpg)
 **Code** | [Pol Ferrando](https://github.com/polferrando98)
-
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Team%20Pictures/sergi_parra_RA.jpg)
 **Code** | [Sergi Parra](https://github.com/t3m1X)
-
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Team%20Pictures/marc_gascon_RA.jpg)
 **Manager** | [Marc Gascón](https://github.com/Bbaayyuu)
-
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Team%20Pictures/raul_morente_RA.jpg)
 **QA** | [Raul Morente](https://github.com/Akarumbra)
 
 
