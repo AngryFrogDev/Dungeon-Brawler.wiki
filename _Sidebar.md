@@ -49,6 +49,7 @@
   * [Braces](https://github.com/AngryFrogDev/ProjectII/wiki/Tech-Design-Document#braces)
   * [Branching Policy](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Tech-Design-Document#branching-policy)
   * [UML](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Tech-Design-Document#uml)
+  * [Performance Budget](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Tech-Design-Document#performance-budget)
   * [External Libraries](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Tech-Design-Document#external-libraries)
   * [Delivery Method](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Tech-Design-Document#delivery-method)
 * [QA Plan](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan)
