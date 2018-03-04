@@ -83,7 +83,6 @@ We will control all tasks with with [schedule](https://docs.google.com/spreadshe
 * **April 5th - 0.5:** In this version we will have all Warrior's special moves implemented, as well as all his special items, the general ones and a particle system.
 * **April 12th - 0.6:** We will polish everything for the Vertical Slice that will be shown the 15th of April.
 * **April 19th - 0.7:** New characters available to play like the Wizard and the Paladin will be added (these new features will not be included in the Vertical Slice).
-* **
 * **April 26th - 0.8:** We will include all the characters, we will have all the UI implemented and we will add the map features.
 * **May 3rd - 0.9:** We will polish the previous releases and we will also iterate in order to have a fun game for the Alpha.
 * **May 17th - 1.0:** During the last two weeks we will polish and finish everything to have our game ready to deliver (Gold Version).
