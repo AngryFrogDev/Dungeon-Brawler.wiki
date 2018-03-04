@@ -210,9 +210,9 @@ _Beowulf preforming a super from "Skullgirls (Reverge Labs, 2012)_
 Supers can only be performed when the super gauge is filled. They are really powerful moves, and every character has its own.
 ### 7.7. Canceling
 Canceling means starting a move during the recovery time of another one (if it’s an attack, it must have connected first, even if it has been blocked), resulting on the recovery animation of the previous one getting skipped.
-Not all moves are cancelable, though. All basic attacks can be canceled into special moves, and both basic attacks and special moves can be canceled into super ones.
+Not all moves are cancelable, though. In our game, all basic attacks can be canceled into special moves, and both basic attacks and special moves can be canceled into super ones.
 
-This can lead to unavoidable combinations of attacks or other strategies.
+This can lead to unavoidable combinations of attacks (combos) or other strategies.
 ### 7.8. Swapping
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/22.png?raw=true" width = "130" height = "100" alt="Error loading img"><br>
 This mechanic is only available in 2vs2 matches. It has an individual cooldown (CD). When activated, if none of the team players are being attacked and the ability is out of CD, the user switches positions with their teammate. The ability then goes on cooldown only for the player who used it, so the partners’ is still available (assuming they hadn't used it shortly before).
