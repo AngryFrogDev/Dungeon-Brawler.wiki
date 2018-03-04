@@ -61,7 +61,9 @@ One of them manages to whisper a last breath of words.
 
 -Why did you not succumb?
 The warrior, about to lose consciousness, mumbles:
+
 -For honor…- he thrusts his sword into the blood river, as he leans on it.
+
 -And glory.
 
 ### 5.2. The Mage
