@@ -186,6 +186,20 @@ _**my-feature-name** (master, develop, release-* and hotfix-* are **not** allowe
 Feature branches are used to develop new features for the next or a future release. When starting development of a feature, the target release in which this feature will be does not need to be known. The essence of a feature branch is that it exists as long as the feature is in development, but will eventually be merged back into develop (to definitely add the new feature to the next release) or discarded (in case the feature is cut from the game, or if it was an 
 unsucessful experiment).
 
+Merging procedure:  
+To merge a feature branch first a pull request must be made [inside the GitHub repository](https://github.com/AngryFrogDev/Dungeon-Brawler/pulls). Once the pull request is made, whoever is reponsible for accepting it must check first if that feature is for the next release (if not it must remain unmerged until the appropiate release) and then merge the develop branch into the feature branch to check for conflicts and bugs.
+```git
+git checkout my-feature-branch
+git pull
+git merge --no-commit develop
+```
+Once the code has been checked and all conflicts have been fixed, then the following commit can be created:
+```git
+git commit -a -m "Preparing branch for merge with develop"
+git push -u origin my-feature-branch
+```
+Then the branch may be merged to develop via GitHub pull request and subsequently deleted afterwards.
+
 ## UML
 You can check our project's UML diagram [over here](https://creately.com/diagram/je2xbmy91/CR0GoigWCF5sXzBN7t4ngdQitc%3D).
 
