@@ -264,13 +264,13 @@ You can check our project's UML diagram [over here](https://creately.com/diagram
 ## External libraries
 We will use as external libraries:
 
-*SDL*: For drawing graphics, reproducing sound and control time.
+**SDL**: For drawing graphics, reproducing sound and control time.
 
-*Pugixml*: To be able to iterate fast by reading important values from an xml file instead of having to recompile the project.
+**Pugixml**: To be able to iterate fast by reading important values from an xml file instead of having to recompile the project.
 
-*STD*: To use safe containers.
+**STD**: To use safe containers.
 
-*Box2D*: To have a good collision detection.
+**Box2D**: To have a good collision detection.
 
 ## Delivery Method
 Every milestone will be released using AppVeyor to automatically publish a release when pushes to the master branch are made. All releases will be inside a .zip containing a folder with the executable, needed dlls as well as the binaries needed for the game.
