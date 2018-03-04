@@ -144,9 +144,20 @@ Characters have, aside some exceptions*, the same amount of animations, which is
       - Super Move 1
       - Super Move 2*
 
+* Other
+   - Damaged Standing
+   - Damaged while Crouching
+   - Damaged while Jumping
+   - Standing Block
+   - Crouching Block
+   - Jumping Block
+   - Standing up from ground
+   - Taunt
+   - Death
 
 *Only the Paladin has access to a second Super Move.*
-To see more about Attack animations, check [this](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#11-character-mechanics) section of the GDD page
+
+To see a more detailed explanation about Character Attacks with examples, check [this](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#11-character-mechanics) section of the GDD page
 
 # **Technical Guidelines**
 ## Tools
