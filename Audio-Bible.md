@@ -1,6 +1,7 @@
 ## Introduction
 
-Audio in fighting games has a big importance. In games that requiere a big amount precision, it is very important to give feedback to every action the player does. With the sounds, the player must be able to know if it is or not a powerful punch, if he's doing a fast attack, etc. because it is not easy to be focused only in the visual part. The background music has to create a feeling of tension without distracting the players. 
+In fighting games, which requiere a big amount precision, it is very important to give feedback to every action the player does. With each sound, the player must be able to know if a powerful punch is being performed, if he's doing a fast attack, if their attack got blocked, etc. because it is not easy to be focused only in the visual part. Furthermore, the background music has to create a feeling of tension without distracting the players.
+
 ## Audio Needed
 
 Audio | Type
