@@ -125,24 +125,27 @@ Characters have, aside some exceptions*, the same amount of animations, which is
    - Crouch Walking
    - Jump
 
-* Attacks
-   - Standing Light Attack
-   - Standing Heavy Attack
-   - Crouching Light Attack
-   - Crouching Heavy Attack
-   - Jumping Light Attack
-   - Jumping Heavy Attack
+* Attacks, where we can find **3** different kind of attack animations:
+   - **Basic Attacks**
+      - Standing Light Attack
+      - Standing Heavy Attack
+      - Crouching Light Attack
+      - Crouching Heavy Attack
+      - Jumping Light Attack
+      - Jumping Heavy Attack
+   - **Special Moves**
+      - Standing Special 1
+      - Standing Special 2
+      - Crouching Special 1
+      - Crouching Special 2
+      - Jumping Special 1
+      - Jumping Special 2
+   - ** Super Moves**
+      - Super Move 1
+      - Super Move 2*
 
 
-   - Standing Special 1
-   - Standing Special 2
-   - Crouching Special 1
-   - Crouching Special 2
-   - Jumping Special 1
-   - Jumping Special 2
-
-
-   - **Super Move** * 
+*Only the Paladin has access to a second Super Move.*
 
 
 # **Technical Guidelines**
