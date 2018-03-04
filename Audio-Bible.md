@@ -18,7 +18,7 @@ Blocked attack | Feedback
 
 ## Audio description
 
-**Start screen music** will be similar to the arcade games’ one.
+**Start screen music** will be similar to the arcade games’ ones.
 
 Fight music references:
 Ryu Theme (Street Fighter II): https://www.youtube.com/watch?v=hO7JEqIPQv0
@@ -27,7 +27,7 @@ Easy to loop and difficult to be distracted by.
 
 **Pause music** can be a version of the fight music but with lowered volume, or a different version with less instruments.
 
-**After fight screen music** will be similar to arcade games’ score screen.
+**After fight screen music** will be similar to arcade games’ score screen ones.
 
 **Selection sound** will be applied when moving the selection cursor from a choice to another.
 
