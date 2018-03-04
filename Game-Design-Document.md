@@ -43,7 +43,7 @@ _Cover of "Blade & Soul" (Team Bloodlust, 2016)_
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/8.png?raw=true" width = "300" height = "160" alt="Error loading img"><br>
 _Cover of "Battlerite" (Stunlock Studios, 2016)_
 
-**Battlerite.** Thanks to its upgrading mechanic, each Battlerite round feels different and fresh. We will use an item-based system inspired on Battlerite’s, so that our game provides the same feel to our players.
+**Battlerite.** Thanks to its upgrading mechanic, each Battlerite round feels different and fresh, since it grants the option to adapt to the particular matches and oponents' playstyles. We will use an item-based system inspired on Battlerite’s, so that our game provides the same feel to our players.
 ## 4. World and Story
 It’s been a hell of a ride. Mercenaries, monsters, smelly tavern fights, poorly rewarded quests… everything just to get to this goddamn treasure. Oh, and save the world from a basically inevitable destruction, of course! The only thing between you and your objectives are Synn, lord of the dragons, and this two dudes who dare to claim sharing your same goals. Show them who are the real bosses here!
 ## 5. Characters
@@ -250,6 +250,9 @@ Since matches are best of 5 based, the maximum amount of items a character can g
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/25.png?raw=true" width = "700" height = "200" alt="Error loading img"><br>
 
 Players can not equip the same item more than once in a match.
+
+General items are meant to give an RPG-like growth feel to every match, making the character stronger as it progresses through rounds. Special items, on the other hand, allow players to adapt their moveset to their own playstyle, as well as their opponents'.
+
 ### 9.1. General Items
 
 _**DISCLAIMER: All the images in the "General Items" section are from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"**_
