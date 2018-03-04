@@ -1,4 +1,6 @@
 # DUNGEON BRAWLER
+![](https://i.imgur.com/nwXstXX.png)
+
 ## Fighting game design document (for PC)
 
 By Genís Bayó and Lucas García
