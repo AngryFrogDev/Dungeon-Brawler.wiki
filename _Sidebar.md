@@ -34,6 +34,7 @@
   * [Character Art](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Art-Bible#character-art)
   * [Scenarios](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Art-Bible#scenarios)
   * [Level of Detail](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Art-Bible#level-of-detail)
+  * [Animation Analysis](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Art-Bible#animation-analysis)
   * [Tools](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Art-Bible#tools)
   * [Extracting Sprites](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Art-Bible#how-to-extract-existing-sprites-from-the-original-game)
   * [Creating Spritesheets](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Art-Bible#how-to-create-spritesheets)
