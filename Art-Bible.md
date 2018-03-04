@@ -155,6 +155,9 @@ Characters have, aside some exceptions*, the same amount of animations, which is
    - Taunt
    - Death
 
+
+As said above, in the Level of Detail section, what most stands out about animations is its motion transmission which will help players to recognize easily which kind of action their opponent is performing and react properly. 
+
 *Only the Paladin has access to a second Super Move.*
 
 To see a more detailed explanation about Character Attacks with examples, check [this](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#11-character-mechanics) section of the GDD page
