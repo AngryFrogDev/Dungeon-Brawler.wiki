@@ -121,7 +121,7 @@ Both players can pick the same character.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/14.png?raw=true" width = "240" height = "150" alt="Error loading img"><br>
 _Wallpaper from hdwallpaperfun.com_
 
-2vs2 matches will be best of 5 based as well, where whichever team that takes down the two enemy players will win. If the time limit is exceeded, players enter the overtime phase, in which they progressively get stronger (by getting their offensive stats increased, more on that later), up to a healthy limit, just to speed up the match.
+2vs2 matches will be best of 5 based as well. Whichever team takes down the two enemy players will win. If the time limit is exceeded, players enter the overtime phase, in which they progressively get stronger (by getting their offensive stats increased, more on that later), up to a healthy limit, just to speed up the match.
 Regarding ties, same rules from 1vs1 matches apply.
 
 Each team has to pick two different characters, but both teams can have the same ones.
