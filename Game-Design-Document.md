@@ -10,12 +10,12 @@ By Genís Bayó and Lucas García
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/2.png?raw=true" width = "270" height = "350" alt="Error loading img"><br>
 _Cover of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)_
 
-Our goal is to create a fighting game based, in some way, on the arcade game Dungeons and Dragons: Shadow over Mystara. We will use its art and ambientation to provide a gameplay experience that reminds of the legendary role-playing game Dungeons and Dragons.
+Our goal is to create a fighting game based, in some way, on the arcade game _Dungeons and Dragons: Shadow over Mystara_. We will use its art and ambientation to provide a gameplay experience that reminds of the legendary role-playing game _Dungeons and Dragons_.
 
 ### 1.2. Why
 We want to make a fun, dynamic and fast paced game that you can play with your friends, while beating the hell up of them and showcasing your skills, which screams... “Fighting game!”. To make it unique, though, we also wanted to make it accessible to newcomers, and expand the maximum amount of simultaneous players to 4, while keeping the iconic 1vs1 combat of the genre, which screams... “learn to count!”; and brings us to our next point.
 ### 1.3. How
-There already exist games that incorporate different characters in a fighting-based 1vs1 combat through an intervention system, such as Skullgirls, in which the player can choose up to two extra characters for the match and switch between them or make them interfere momentarily during the main fight. Some games, like Blade and Soul, take this mechanic one step further, and bring it to the online multiplayer scene, supporting from four to six players (2vs2 or 3vs3) in the so-called tag matches.
+There already exist games that incorporate different characters in a fighting-based 1vs1 combat through an intervention system, such as _Skullgirls_, in which the player can choose up to two extra characters for the match and switch between them or make them interfere momentarily during the main fight. Some games, like _Blade and Soul_, take this mechanic one step further, and bring it to the online multiplayer scene, supporting from four to six players (2vs2 or 3vs3) in the so-called tag matches.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/4.png?raw=true" width = "550" height = "300" alt="Error loading img"><br>
 _Screenshot of "Blade & Soul" (Team Bloodlust, 2016)_
 
@@ -39,7 +39,7 @@ _Ryu preforming a Hadouken from "Street Fighter 2 series" (Capcom, 1991)_
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/7.png?raw=true" width = "350" height = "170" alt="Error loading img"><br>
 _Cover of "Blade & Soul" (Team Bloodlust, 2016)_
 
-**Blade & Soul.** Even when we are talking about a 3D action-based MMORPG, Blade & Soul has what probably is the closest instance of the 2vs2 mode we aim to achieve, bringing tag mode to the multiplayer scene.
+**Blade & Soul.** Even when we are talking about a 3D action-based MMORPG, _Blade & Soul_ has what probably is the closest instance of the 2vs2 mode we aim to achieve, bringing tag mode to the multiplayer scene.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/8.png?raw=true" width = "300" height = "160" alt="Error loading img"><br>
 _Cover of "Battlerite" (Stunlock Studios, 2016)_
 
@@ -252,7 +252,7 @@ Since matches are best of 5 based, the maximum amount of items a character can g
 Players can not equip the same item more than once in a match.
 ### 9.1. General Items
 
-_**DISCLAMER: All the images in the "General Items" section are from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"**_
+_**DISCLAIMER: All the images in the "General Items" section are from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"**_
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/26.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Gauntlets of power:** +2 STR. **Description:** This gauntlets sure give power.
@@ -333,7 +333,7 @@ Synn, Queen of the dragons. Similar to the Goblin carriage, but affects both lan
 
 ## 11. Character Mechanics
 
-_**DISCLAMER: All the sprites used to produce the attack examples in the "Character Mechanics" section are from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"**_
+_**DISCLAIMER: All the sprites used to produce the attack examples in the "Character Mechanics" section are from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"**_
 
 In this part of the document, all the movesets for the different characters will be explained with detail. Attack properties (startup, recovery, damage, range…) will not be put with 100% accuracy, as it’s not possible to know them without testing the game first; but numbers from 1-6 (where 1 is really low and 6 is really high) will represent the values of the different properties. The red boxes in the attack examples are the colliders that should be used for the respective attacks.
 
