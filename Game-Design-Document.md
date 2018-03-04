@@ -329,7 +329,7 @@ _Screenshot of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"_
 **Name:**
 Synn’s dungeon
 **Obstacle:**
-Synn, the dragon. Similar to the Goblin carriage, but affects both lanes. The dragon will show and, after a short while, spit fire. Players in the upper lane will have to jump and players in the bottom one will have to crouch in order to dodge it.
+Synn, the dragon. Similar to the Goblin carriage, but affects both lanes. Synn will show and, after a short while, spit fire. Players in the upper lane will have to jump and players in the bottom one will have to crouch in order to dodge it.
 
 ## 11. Character Mechanics
 
