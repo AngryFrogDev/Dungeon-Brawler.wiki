@@ -1,4 +1,4 @@
-##Code Style
+## Code Style
 
 Why should we care about code styles? Isn’t it enough that our code works? Well there are a couple of reasons to care about our code styles. 
 
