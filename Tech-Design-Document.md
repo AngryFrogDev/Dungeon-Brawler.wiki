@@ -264,11 +264,9 @@ You can check our project's UML diagram [over here](https://creately.com/diagram
 ## External libraries
 We will use as external libraries:
 
-**SDL**: For drawing graphics, reproducing sound and control time.
+**SDL**: For graphics drawing, reproducing sound and time control.
 
 **Pugixml**: To be able to iterate fast by reading important values from an xml file instead of having to recompile the project.
-
-**STD**: To use safe containers.
 
 **Box2D**: To have a good collision detection.
 
