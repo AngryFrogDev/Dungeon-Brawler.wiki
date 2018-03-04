@@ -34,12 +34,10 @@ The CP System II used a motorola ‘68000’ as the main CPU, with a zilog Z80 s
 * Alpha transparency: 256 levels (8-bit)
 * Colors on screen: 4096 (12-bit)
 
-_**DISCLAMER: Data taken from Wikipedia.**_
-
 ## History of the Game
-Dungeons & Dragons: Shadow over Mystara was developed and published by Capcom in 1996 as a sequel to Dungeons & Dragons: Tower of Doom. 
+_Dungeons & Dragons: Shadow over Mystara_ was developed and published by Capcom in 1996 as a sequel to _Dungeons & Dragons: Tower of Doom_. 
 
-It was one of the last 2-D arcade side-scrollers created by Capcom. Only Battle Circuit (1997) came after Shadow over Mystara. The game has seen two home releases as part of the compilations: Dungeons & Dragons Collection published for the Sega Saturn in 1999, and Dungeons & Dragons: Chronicles of Mystara made available on the Nintendo eShop, PlayStation Network, Xbox Live Arcade and Steam in 2013.
+It was one of the last 2D arcade side-scrollers created by Capcom. Only _Battle Circuit_ (1997) came after _Shadow over Mystara_. The game has seen two home releases as part of the compilations: _Dungeons & Dragons Collection_, published for the Sega Saturn in 1999, and _Dungeons & Dragons: Chronicles of Mystara_, made available on the Nintendo eShop, PlayStation Network, Xbox Live Arcade and Steam in 2013.
 
 
 ## Plot and Narrative
