@@ -126,6 +126,9 @@ _Wallpaper from hdwallpaperfun.com_
 Regarding ties, same rules from 1vs1 matches apply.
 
 Each team has to pick two different characters, but both teams can have the same ones.
+
+If one player takes down their lane opponent and their teammate died, they are automatically teleported to the other lane in order to fight against the second enemy.
+
 ## 7. General Mechanics
 ### 7.1. Basic movement
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/15.png?raw=true" width = "410" height = "240" alt="Error loading img"><br>
