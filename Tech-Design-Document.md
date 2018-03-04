@@ -261,4 +261,7 @@ git branch -d hotfix-*
 ## UML
 You can check our project's UML diagram [over here](https://creately.com/diagram/je2xbmy91/CR0GoigWCF5sXzBN7t4ngdQitc%3D).
 
+## Delivery Method
+Every milestone will be released using AppVeyor to automatically publish a release when pushes to the master branch are made. All releases will be inside a .zip containing a folder with the executable, needed dlls as well as the binaries needed for the game.
+
 [← Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/Art-Bible) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/) | [Next Page →](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan)
