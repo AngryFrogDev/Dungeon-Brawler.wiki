@@ -261,7 +261,7 @@ git branch -d hotfix-*
 ## UML
 You can check our project's UML diagram [over here](https://creately.com/diagram/je2xbmy91/CR0GoigWCF5sXzBN7t4ngdQitc%3D).
 
-##External libraries
+## External libraries
 We will use as external libraries:
 
 ** SDL: For drawing graphics, reproducing sound and control time.
