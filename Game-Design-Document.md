@@ -219,8 +219,10 @@ Not all moves are cancelable, though. In our game, all basic attacks can be canc
 This can lead to unavoidable combinations of attacks (combos) or other strategies.
 ### 7.8. Swapping
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/22.png?raw=true" width = "130" height = "100" alt="Error loading img"><br>
-This mechanic is only available in 2vs2 matches. It has an individual cooldown (CD). When activated, if none of the team players are being attacked and the ability is out of CD, the user switches positions with their teammate. The ability then goes on cooldown only for the player who used it, so the partners’ is still available (assuming they hadn't used it shortly before).
+This mechanic is only available in 2vs2 matches. It has an individual cooldown (CD). When activated, if none of the team players are being attacked and the ability is out of CD, the user switches positions with their teammate after a short delay. The ability then goes on cooldown only for the player who used it, so the partners’ is still available (assuming they hadn't used it shortly before).
 Characters perform a taunt upon swapping, leaving them vulnerable for a short while. Some characters have special items that improve their taunts, giving them special properties.
+
+Players can't activate their swap ability while jumping.
 
 If the player's partner is dead, their swap button won't do anything.
 
