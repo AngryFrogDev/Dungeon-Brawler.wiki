@@ -301,27 +301,27 @@ Life: 5
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%201.png)
 
-**Standing light attack:**
+**Standing light attack**
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%202.png)
 
-**Standing heavy attack:**
+**Standing heavy attack**
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%203.png)
 
-**Crouching light attack:**
+**Crouching light attack**
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%204.png)
 
-**Crouching heavy attack:**
+**Crouching heavy attack**
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%206.png)
 
-**Jumping light attack:**
+**Jumping light attack**
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%205.png)
 
-**Jumping heavy attack:**
+**Jumping heavy attack**
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD1.JPG)
 
