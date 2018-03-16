@@ -315,11 +315,11 @@ Life: 5
 
 **Crouching heavy attack:**
 
-![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%205.png)
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%206.png)
 
 **Jumping light attack:**
 
-![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%206.png)
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%205.png)
 
 **Jumping heavy attack:**
 
@@ -339,7 +339,7 @@ Life: 5
 
 **Crouching special 1, Charge:** A tackle with the sword that travels more distance than the “Standing special 2”, has less recovery and leaves the opponent airborne to follow up with other attacks.
 
-![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%210.png)
+![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%2010.png)
 
 **Crouching special 2, Swordyuken:** An invincible upper slash with the sword that can be used as an anti air. If blocked, it can be severely punished.
 
