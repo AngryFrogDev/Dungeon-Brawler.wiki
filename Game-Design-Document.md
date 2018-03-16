@@ -84,7 +84,7 @@ _Artwork of the Thief from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 
 It's a cold night in the forest. All anyone can hear are the slight, quiet whistlings of the tree leaves dancing to a calm, sweet breeze, and the hushed murmurs of a group of mercenaries, conversing around a bonfire about what they will spend their generous reward on after they successfully escort the suspicious, but nevertheless wealthy dealer.
 
 One of them stands up, it's time to guard shift. He then walks all the way to the back of the carriage, but his fellow is not there. It's too dark to see anything... anything except for a dim light he can't help to notice. It's coming from the chariot, where the priceless mercancy is supposed to be. He checks his surroundings; nothing. No one is there. Driven by curiosity, he carefully proceeds to open the curtain, just to reveal the lying corpses of the dealer and his partner.
-Bewildered, he runs back to the bonfire, to alarm the other mercenaries... but no one is there. The last thing he sees is a blurred shadow, and the last thing he hears is the slight, quiet whistling of a knife’s blade.
+Bewildered, he runs back to the bonfire, to alarm the other mercenaries... but no one is there either. The last thing he sees is a blurred shadow, and the last thing he hears is the slight, quiet whistling of a knife’s blade.
 ### 5.4. The Paladin
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/12.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
 _Artwork of the Cleric from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)_
