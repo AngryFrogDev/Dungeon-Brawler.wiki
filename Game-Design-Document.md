@@ -478,8 +478,8 @@ Last but not least, the player can cancel any of the Rekka's individual moves in
 
 **Death's dance:** A power up mode in which the Rogue is faster and has a reduced recovery time on her moves.
 
-### 10.4. Cleric
-The Cleric is a heavy style support character. He has good defensive options and abilities that allow him to help his teammate more than any other character, but has a hard time opening up the opponent.
+### 10.4. Paladin
+The Paladin is a heavy style support character. He has good defensive options and abilities that allow him to help his teammate more than any other character, but has a hard time opening up the opponent.
 ### 10.4.1. General properties
 
 Move speed: 2
@@ -525,7 +525,7 @@ If the players swap while the mace is still traveling, and it makes contact with
 
 **Standing special 2, Holy mark:** A counter move, in which the character will enter a defensive stance and then, if attacked, counter attack. If he is not attacked during the counter state he can be punished. The character can be grabbed while in the counter state.
 
-If the counter is successful, the opponent will be marked, and if the cleric or his ally hit the opponent while marked, the attacker will be healed.
+If the counter is successful, the opponent will be marked, and if the Paladin or his ally hit the opponent while marked, the attacker will be healed.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric9.png)
 
@@ -547,7 +547,7 @@ If the counter is successful, the opponent will be marked, and if the cleric or 
 
 ### 10.4.3. Super move
 
-**Last stand:** The Cleric can heal his ally or himself at the cost of his super gauge, which will slowly decay upon use. If he performs a quarter circle forward motion, the Cleric starts a channeling which can last until the gauge is over and heals himself. On the other hand, if he does it backwards, he can heal his ally. If the ally is dead and the Cleric has all the super gauge, he will instantly revive his ally with 20% of his total life instead. Any source of damage will interrupt the channeling.
+**Last stand:** The Paladin can heal his ally or himself at the cost of his super gauge, which will slowly decay upon use. If he performs a quarter circle forward motion, the Paladin starts a channeling which can last until the gauge is over and heals himself. On the other hand, if he does it backwards, he can heal his ally. If the ally is dead and the Paladin has all the super gauge, he will instantly revive his ally with 20% of his total life instead. Any source of damage will interrupt the channeling.
 
 ## 11. Items
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/24.png?raw=true" width = "530" height = "320" alt="Error loading img"><br>
