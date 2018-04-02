@@ -75,16 +75,20 @@ We will control all tasks with with [schedule](https://docs.google.com/spreadshe
 
 * **March 1th - Documents, presentation:** During this week we discussed that we would have to finish all the documents (before the 4th of March), and how the team will perform the presentation (6th of March). 
 
-* **March 8th - 0.1:** We will start the V 0.1. In this version we will have the first basic collisions, the start menu and also the basic attacks of the Warrior. We will still not have 1vs1 combat.
+* **March 8th - 0.1:** We will start the V 0.1. In this version we will have the first basic collision and basic attacks of the Warrior. We will still not have 1vs1 combat.
 
-* **March 15th - 0.2:** We will implement the 1vs1 combat (with hitstun, blockstun, projectiles and a rough block), an UI sketch, the options and credits menus, SFX, music and add more sprites.
-* **March 22nd - 0.3:** We will start to implement the combat 2vs2, the basic idea of the swap mechanic, the character selection, more special moves for the Warrior, the Paladin sprites and finally we will add more UI features, such as HP, time, swap CD... 
-* **March 29th - 0.4:** Polish the 2v2 combat and the multiple bugs that it will produce, as well as test it in order to see that it works properly and if it doesn't fix it.
-* **April 5th - 0.5:** In this version we will have all Warrior's special moves implemented, as well as all his special items, the general ones and a particle system.
-* **April 12th - 0.6:** We will polish everything for the Vertical Slice that will be shown the 15th of April.
-* **April 19th - 0.7:** New characters available to play like the Wizard and the Paladin will be added (these new features will not be included in the Vertical Slice).
-* **April 26th - 0.8:** We will include all the characters, we will have all the UI implemented and we will add the map features.
-* **May 3rd - 0.9:** We will polish the previous releases and we will also iterate in order to have a fun game for the Alpha.
-* **May 17th - 1.0:** During the last two weeks we will polish and finish everything to have our game ready to deliver (Gold Version).
+* **April 2th - 0.2:** We will implement the 1vs1 combat (with hitstun,block, blockstun, standing specials ...), an UI sketch, music and add more sprites.
+
+* **April 8th - 0.3:** Start menu with 1v1, 2v2 and exit. Combat UI (rough) with life, time, swap cooldown.  2vs2 with swap working. Warrior all  specials (charge, swordyuken and dive kick), camera combat.
+
+* **April 11th - 0.5:** Polish combat (cancels, transitions, combat rounds), variable load from xml.
+
+* **April 22th - 0.7:** Add wizard, add item selection after combat.
+
+* **April 29th - 0.8:** Add rogue, add items, keep polishing.
+
+* **May 8th - 0.9:** We will polish the previous releases and we will also iterate in order to have a fun game for the Alpha. (Alpha)
+
+* **May 30th - 1.0:** Add paladin, Testing, balance and polish.
 
 [← Previous Page](https://github.com/AngryFrogDev/ProjectII/wiki/QA-Plan) | [Home](https://github.com/AngryFrogDev/ProjectII/wiki/)
