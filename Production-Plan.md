@@ -77,11 +77,11 @@ We will control all tasks with with [schedule](https://docs.google.com/spreadshe
 
 * **March 8th - 0.1:** We will start the V 0.1. In this version we will have the first basic collision and basic attacks of the Warrior. We will still not have 1vs1 combat.
 
-* **April 2th - 0.2:** We will implement the 1vs1 combat (with hitstun,block, blockstun, standing specials ...), an UI sketch, music and add more sprites.
+* **April 2th - 0.2:** We will implement the 1vs1 combat (with hitstun,block, blockstun, standing specials ...), an UI sketch, and add more sprites.
 
 * **April 8th - 0.3:** Start menu with 1v1, 2v2 and exit. Combat UI (rough) with life, time, swap cooldown.  2vs2 with swap working. Warrior all  specials (charge, swordyuken and dive kick), camera combat.
 
-* **April 11th - 0.5:** Polish combat (cancels, transitions, combat rounds), variable load from xml, sfx, particles (?).
+* **April 11th - 0.5:** Polish combat (cancels, transitions, combat rounds), variable load from xml, sfx, music, particles (?).
 
 * **April 22th - 0.7:** Add wizard, add item selection after combat.
 
