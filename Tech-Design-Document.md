@@ -52,9 +52,9 @@ fPoint     fp = NULLPOINT;
 
 **Enums**
 
-Enums names will also follow the **snake_case** style:
+Enums names will also follow the **snake_case** style but in all caps:
 
-While enum items will be written in **all caps**. It is mandatory to include a DEFAULT variable corresponding to 0 for initialization.
+While enum items will be written in **all caps**. It is mandatory to include a DEFAULT (or NULL) variable corresponding to 0 for initialization.
 
 **Defines**
 
