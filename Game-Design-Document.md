@@ -201,22 +201,22 @@ _Combat between Luigi and Bowser in "Super Smash Bros 4" (Nintendo, 2014)_
 
 The camera will zoom in up to a minimum distance and zoom out up to a maximum one, depending on the separation of the players.
 
-## 10. Character Mechanics
+## 8. Character Mechanics
 
 _**DISCLAIMER: All the sprites used to produce the attack examples in the "Character Mechanics" section are from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"**_
 
 In this part of the document, all the movesets for the different characters will be explained with detail. Attack properties (startup, recovery, damage, range…) will not be put with 100% accuracy, as it’s not possible to know them without testing the game first; but numbers from 1-6 (where 1 is really low and 6 is really high) will represent the values of the different properties. The red boxes in the attack examples are the colliders that should be used for the respective attacks.
 
 Due to similar reasons, characters' stat values will be decided later on in the development process.
-### 10.1. Warrior
+### 8.1. Warrior
 The Warrior is the most balanced character in what moveset refers. He can play both an offensive and/or zoning game, thanks to his solid heavy attacks and projectile.
-### 10.1.1. General properties
+### 8.1.1. General properties
 
 Move speed: 4
 Jump speed: 4
 Jump arc: Average
 Life: 5
-### 10.1.2. Basic attacks 
+### 8.1.2. Basic attacks 
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%201.png)
 
@@ -244,7 +244,7 @@ Life: 5
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD1.JPG)
 
-### 10.1.3. Special moves
+### 8.1.3. Special moves
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Warrior%207.png)
 
@@ -273,19 +273,19 @@ Life: 5
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD2.JPG)
 
-### 10.1.4. Super move
+### 8.1.4. Super move
 
 **Thirst for blood:** The Warrior tackles forward with the sword really quickly. If the attack connects, an animation will start in which he will deliver several, powerful blows.
-### 10.2. Mage
+### 8.2. Mage
 
 The Mage is the zoning character. He moves slow and has few options up close, but excels from the distance. His playstyle is based around keeping his enemy away with long ranged attacks
-### 10.2.1 General properties
+### 8.2.1 General properties
 
 Move speed: 2
 Jump speed: 2
 Jump arc: Wide
 Life: 4
-### 10.2.2. Basic attacks
+### 8.2.2. Basic attacks
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/49.png?raw=true" width = "120" height = "80" alt="Error loading img"><br>
 **Standing light attack**
@@ -308,7 +308,7 @@ Life: 4
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD3.JPG)
 
-### 10.2.2. Special moves
+### 8.2.2. Special moves
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/53.png?raw=true" width = "350" height = "100" alt="Error loading img"><br>
 **Standing special 1, Fireball:** A fireball that does considerable damage and travels slow enough to be followed up with pressure after using it.
@@ -329,21 +329,21 @@ Life: 4
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD4.JPG)
 
-### 10.2.3. Super move
+### 8.2.3. Super move
 
 **Apocalypsis:** A rain of meteors that affects both lanes.
 
 
-### 10.3. Rogue
+### 8.3. Rogue
 The Rogue is the offense based character. She is not capable of playing a zoning game but has lots of tools to open up the defenses of the opponent, and once she gets in, she has really good pressure up close.
 
-### 10.3.1. General properties
+### 8.3.1. General properties
 
 Move speed: 6
 Jump speed: 5
 Jump arc: Narrow
 Life: 3
-### 10.3.2. Basic attacks
+### 8.3.2. Basic attacks
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/58.png?raw=true" width = "110" height = "70" alt="Error loading img"><br>
 **Standing light attack**
@@ -365,7 +365,7 @@ Life: 3
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD5.JPG)
 
-### 10.3.2. Special moves
+### 8.3.2. Special moves
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/64.png?raw=true" width = "125" height = "140" alt="Error loading img"><br>
 **Standing special 1, Fetch it:** A knife is thrown in the air, which follows a narrow parabolic trajectory. It is a useful tool to pressure, as the Rogue can keep attacking but the opponent has to keep in mind where the knife is falling.
@@ -394,19 +394,19 @@ Last but not least, the player can cancel any of the Rekka's individual moves in
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD6.JPG)
 	
-### 10.3.3. Super move
+### 8.3.3. Super move
 
 **Death's dance:** A power up mode in which the Rogue is faster and has a reduced recovery time on her moves.
 
-### 10.4. Paladin
+### 8.4. Paladin
 The Paladin is a heavy style support character. He has good defensive options and abilities that allow him to help his teammate more than any other character, but has a hard time opening up the opponent.
-### 10.4.1. General properties
+### 8.4.1. General properties
 
 Move speed: 2
 Jump speed: 3
 Jump arc: Average
 Life: 6
-### 10.4.2. Basic attacks
+### 8.4.2. Basic attacks
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric1.png)
 
@@ -434,7 +434,7 @@ Life: 6
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD7.JPG)
 
-### 10.4.2. Special moves (Sprites still in production)
+### 8.4.2. Special moves
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric7.png)
 
@@ -465,75 +465,43 @@ If the counter is successful, the opponent will be marked, and if the Paladin or
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/Framedata%20tables/FD8.JPG)
 
-### 10.4.3. Super move
+### 8.4.3. Super move
 
 **Last stand:** The Paladin can heal his ally or himself at the cost of his super gauge, which will slowly decay upon use. If he performs a quarter circle forward motion, the Paladin starts a channeling which can last until the gauge is over and heals himself. On the other hand, if he does it backwards, he can heal his ally. If the ally is dead and the Paladin has all the super gauge, he will instantly revive his ally with 20% of his total life instead. Any source of damage will interrupt the channeling.
 
-## 11. Items
+## 9. Items
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/24.png?raw=true" width = "530" height = "320" alt="Error loading img"><br>
 _Teemo from "League of Legends" (Riot, 2009) artwork, by Tvonn9 on DeviantArt_
 
-There are two types of items, the general ones, which can be used by any character, and the special ones, which are character-specific.
-Since matches are best of 5 based, the maximum amount of items a character can get per match will be 5. Before each round, the player will be able to pick one object. The first and fourth picked objects will be special ones, and the rest of them general ones. Here’s a scheme:
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/25.png?raw=true" width = "700" height = "200" alt="Error loading img"><br>
+At the beginning of each match, players can choose one of two items that improve their character's abilities.
 
-Players can not equip the same item more than once in a match.
-
-General items are meant to give an RPG-like growth feel to every match, making the character stronger as it progresses through rounds. Special items, on the other hand, allow players to adapt their moveset to their own playstyle, as well as their opponents'.
-
-### 11.1. General Items
-
-_**DISCLAIMER: All the images in the "General Items" section are from "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"**_
-
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/26.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
-**Gauntlets of power:** +2 STR. **Description:** This gauntlets sure give power.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/27.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
-**Boots of speed:** +2 DEX. **Description:** If they have wings, they must be fast.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/28.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
-**Ring of protection:** +2 CON. **Description:** Not sure ‘bout how a ring can protect me, but I’ll take it.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/29.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
-**Igneous ring of wisdom:** +2 INT. **Description:** It kinda hurts, but you get used to it.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/30.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
-**Flame shield:** +1 CON, +1 STR. **Description:** The inscription says: @#$%!.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/31.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
-**Bottle of Efreet:** +1 CON, +1 INT. **Description:** A bottle from Efreet.
-### 11.2. Special Items
-Every character has three special items: a helm, a chest piece of armor and a weapon. Weapons can only be equipped in 2vs2 matches, since they interact with the swap mechanic.
-### 11.2.1. Warrior Items
+### 9.1. Warrior Items
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/32.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Plate helm:** Allows you to cancel your divekick by pressing the Special Button again.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/33.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
-**Plate armor:** You can now control your direction while using your bladestorm.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/34.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
-**The dragon Slayer:** Thirst for blood also forces both enemies’ swap ability to go on cooldown.
-### 11.2.2. Mage Items
+**The dragon Slayer:** You can now throw three daggers at the same time, and they still deal damage upon being blocked.
+### 9.2. Mage Items
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/35.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
-**Wizard hat:** +25% of speed to Fireball.
+**Wizard hat:** You can charge your Fireball, resulting in a bigger and faster one that also deals more damage, even when being blocked.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/36.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
-**Mage robe:** Increases melee attacks’ range. (To do so, particles are added at the end of the Mage’s staff).
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/37.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
-**Elemental staff:** After swapping, the Mage casts an air shield that protects him from any harm during the duration of the swap recovery.
-### 11.2.1. Rogue Items
+**Elemental staff:** After using Fireball, you can cast a second, slower one.
+### 9.3 Rogue Items
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/38.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
 **Thief hood:** After using Airdash backwards, gain 1 second of invisibility.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/39.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
-**Leather cloak:** Grants +1 DEX for 1 second after using Roll.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/40.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
-**Storm dagger:** Upon swapping, stabs forward, dealing moderate damage and causing a hitstun equal to the swap recovery time.
-### 11.2.1. Paladin Items
+**Storm dagger:** Gain a short boost of movement speed upon using Roll.
+### 9.4 Paladin Items
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/41.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
-**Holy crown:** Each individual heal or shield also heals for a small extra amount.
+**Holy crown:** Catching your mace grants a quickly decaying shield.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/42.png?raw=true" width = "100" height = "100" alt="Error loading img"><br>
-**Mail armor:** Grants extra super points upon being hit. Effect reduced if the attack is blocked or parried.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/43.png?raw=true" width = "100" height = "50" alt="Error loading img"><br>
-**Purifying mace:** Swapping grants a quickly decaying shield to you and your ally.
+**Purifying mace:** Using your super grants you a quickly decaying shield.
 
-## 12. Controls
+## 10. Controls
 Players will use an Xbox controller. The default controls will be the following:
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Controller.png)
 
-## 13. Monetization
+## 11. Monetization
 
 **Monetization plan:**
 The game would feature a pay-to-play monetization model, and it would be quite affordable so that our target audience is encouraged to buy it. We would also release some purchasable DLC’s with new characters for the roaster.
