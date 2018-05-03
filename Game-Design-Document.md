@@ -102,7 +102,7 @@ This is the only kind of combat our game will dispose of. Players will confront 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/13.png?raw=true" width = "160" height = "160" alt="Error loading img"><br>
 _Profile picture of the Twitter Account "Best of 5"_
 
-1vs1 matches will be best of 5 based. Whichever player first extinguishes their opponent’s HP, or the healthier one after the time ends, wins the round. Whoever wins 3 rounds, wins the encounter. If both players’ HP reach 0, it results into a tie, and they both get a round. If both players win 3 rounds due to a tie, they fight again until someone wins a round and, therefore, the match.
+1vs1 matches will be best of 3 based. Whichever player first extinguishes their opponent’s HP, or the healthier one after the time ends, wins the round. Whoever wins 2 rounds, wins the encounter. If both players’ HP reach 0, the match results into a tie, and they both get a round. If both players win 3 rounds due to a tie, they fight again until someone wins a round and, therefore, the match.
 
 Both players can pick the same character.
 
@@ -439,7 +439,6 @@ Life: 6
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric7.png)
 
 **Standing special 1, Boomacerang:** A mace throw that will behave like a boomerang, beign able to hit when it's traveling fordward or when it's returning back, but not both. It will always travel the same distance before coming back.
-If the players swap while the mace is still traveling, and it makes contact with the Paladin's partner, the ally will be granted a quickly decaying shield.
 
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Images/Cleric8.png)
 
