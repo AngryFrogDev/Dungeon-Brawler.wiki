@@ -14,39 +14,26 @@ _Cover of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)_
 Our goal is to create a fighting game based, in some way, on the arcade game _Dungeons and Dragons: Shadow over Mystara_. We will use its art and ambientation to provide a gameplay experience that reminds of the legendary role-playing game _Dungeons and Dragons_.
 
 ### 1.2. Why
-We want to make a fun, dynamic and fast paced game that you can play with your friends, while beating the hell up of them and showcasing your skills, which screams... “Fighting game!”. To make it unique, though, we also wanted to make it accessible to newcomers, and expand the maximum amount of simultaneous players to 4, while keeping the iconic 1vs1 combat of the genre, which screams... “learn to count!”; and brings us to our next point.
-### 1.3. How
-There already exist games that incorporate different characters in a fighting-based 1vs1 combat through an intervention system, such as _Skullgirls_, in which the player can choose up to two extra characters for the match and switch between them or make them interfere momentarily during the main fight. Some games, like _Blade and Soul_, take this mechanic one step further, and bring it to the online multiplayer scene, supporting from four to six players (2vs2 or 3vs3) in the so-called tag matches.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/4.png?raw=true" width = "550" height = "300" alt="Error loading img"><br>
-_Screenshot of "Blade & Soul" (Team Bloodlust, 2016)_
+We want to make a fun, dynamic and fast paced game that you can play with your friends, while beating the hell up of them and showcasing your skills, which screams... “Fighting game!”. To make it unique, though, we also wanted to make it accessible to newcomers, so that anyone can grab a controller and have a good time.
 
-Our game’s 2vs2 mode will work as follows: there will be two simultaneous 1vs1 combats in two lanes (the upper one and the bottom one), one above the other, and the players will be able to swap with their teammate in order to switch opponents as well.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/5.png?raw=true" width = "380" height = "220" alt="Error loading img"><br>
-_Screenshot of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)_
-
-In the picture, for instance, the dwarf and fighter would be fighting at the top, and the Mage and thief at the bottom. Swapping positions would be the only way to interfere in the other fight.
 ## 2. Game Pillars
 ### 2.1. Combat
 Every single mechanic must be cohesive with the rest in order to provide the best possible combat experience.
 ### 2.2. Accessibility
 Our game must be accessible and simple enough so that a new player can win some matches after playing 3 or 4 times against an experienced one.
-### 2.3. Coordination
-We want to encourage players to use our very distinctive mechanics and have fun with them, so mechanics related to 2vs2 encounters must feel rewarding and relevant.
+
 ## 3. References
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/6.png?raw=true" width = "200" height = "140" alt="Error loading img"><br>
 _Ryu preforming a Hadouken from "Street Fighter 2 series" (Capcom, 1991)_
 
 **Street Fighter 2.** A tree can’t grow without roots. We will keep in mind this classic game in order to develop our very own character mechanics and movesets.
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/7.png?raw=true" width = "350" height = "170" alt="Error loading img"><br>
-_Cover of "Blade & Soul" (Team Bloodlust, 2016)_
 
-**Blade & Soul.** Even when we are talking about a 3D action-based MMORPG, _Blade & Soul_ has what probably is the closest instance of the 2vs2 mode we aim to achieve, bringing tag mode to the multiplayer scene.
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/8.png?raw=true" width = "300" height = "160" alt="Error loading img"><br>
 _Cover of "Battlerite" (Stunlock Studios, 2016)_
 
 **Battlerite.** Thanks to its upgrading mechanic, each Battlerite round feels different and fresh, since it grants the option to adapt to the particular matches and oponents' playstyles. We will use an item-based system inspired on Battlerite’s, so that our game provides the same feel to our players.
 ## 4. World and Story
-It’s been a hell of a ride. Mercenaries, monsters, smelly tavern fights, poorly rewarded quests… everything just to get to this goddamn treasure. Oh, and save the world from a basically inevitable destruction, of course! The only thing between you and your objectives are Synn, lord of the dragons, and this two dudes who dare to claim sharing your same goals. Show them who are the real bosses here!
+It’s been a hell of a ride. Mercenaries, monsters, smelly tavern fights, poorly rewarded quests, losing the rest of your party… everything just to get to this goddamn treasure. Oh, and save the world from a basically inevitable destruction, of course! The only thing between you and your objectives are Synn, lord of the dragons, and this dude who dares to claim sharing your same goals. Show them who is the real boss here!
 ## 5. Characters
 ### 5.1. The Warrior
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/9.png?raw=true" width = "350" height = "210" alt="Error loading img"><br>
@@ -118,16 +105,6 @@ _Profile picture of the Twitter Account "Best of 5"_
 1vs1 matches will be best of 5 based. Whichever player first extinguishes their opponent’s HP, or the healthier one after the time ends, wins the round. Whoever wins 3 rounds, wins the encounter. If both players’ HP reach 0, it results into a tie, and they both get a round. If both players win 3 rounds due to a tie, they fight again until someone wins a round and, therefore, the match.
 
 Both players can pick the same character.
-### 6.3. 2vs2 matches
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/14.png?raw=true" width = "240" height = "150" alt="Error loading img"><br>
-_Wallpaper from hdwallpaperfun.com_
-
-2vs2 matches will be best of 5 based as well. Whichever team takes down the two enemy players will win. If the time limit is exceeded, players enter the overtime phase, in which they progressively get stronger (by getting their offensive stats increased, more on that later), up to a healthy limit, just to speed up the match.
-Regarding ties, same rules from 1vs1 matches apply.
-
-Each team has to pick two different characters, but both teams can have the same ones.
-
-If one player takes down their lane opponent and their teammate died, they are automatically teleported to the other lane in order to fight against the second enemy.
 
 ## 7. General Mechanics
 ### 7.1. Basic movement
@@ -217,70 +194,12 @@ Canceling means starting a move during the recovery time of another one (if it�
 Not all moves are cancelable, though. In our game, all basic attacks can be canceled into special moves, and both basic attacks and special moves can be canceled into super ones.
 
 This can lead to unavoidable combinations of attacks (combos) or other strategies.
-### 7.8. Swapping
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/22.png?raw=true" width = "130" height = "100" alt="Error loading img"><br>
-This mechanic is only available in 2vs2 matches. It has an individual cooldown (CD). When activated, if none of the team players are being attacked and the ability is out of CD, the user switches positions with their teammate after a short delay. The ability then goes on cooldown only for the player who used it, so the partners’ is still available (assuming they hadn't used it shortly before).
-Characters perform a taunt upon swapping, leaving them vulnerable for a short while. Some characters have special items that improve their taunts, giving them special properties.
-
-Players can't activate their swap ability while jumping.
-
-If the player's partner is dead, their swap button won't do anything.
 
 ### 7.9. Camera
 ![](https://github.com/AngryFrogDev/Dungeon-Brawler/blob/gh-pages/images/wiki/GDD%20Gifs/Gif_4.gif)
 _Combat between Luigi and Bowser in "Super Smash Bros 4" (Nintendo, 2014)_
 
 The camera will zoom in up to a minimum distance and zoom out up to a maximum one, depending on the separation of the players.
-
-## 8. Stats
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/23.png?raw=true" width = "350" height = "250" alt="Error loading img"><br>
-_Snorg tees T-Shirt "Coffee Plus To Stats"_
-
-Each character has certain base stats, and can be equipped with different items, empowering them.
-There are 4 different stats:
-
-Strength (STR): Increases melee attacks’ damage.
-
-Constitution (CON): Decreases damage taken.
-
-Dexterity (DEX): Increases movement speed.
-
-Intelligence (INT): Increases damage with projectiles and healing/shielding.
-
-## 9. Scenarios & environmental obstacles
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/44.png?raw=true" width = "610" height = "350" alt="Error loading img"><br>
-_Stage selection from "Super Smash Bros 4" (Nintendo, 2014)_
-
-Players will be able to choose between different scenarios. Each scenario will have a certain type of obstacle. Obstacles will give a specific hint before appearing, and they will deal damage, as well as knocking the player’s character up, if they are not dodged. This will provide dynamism to matches.
-
-Here is a list of the different available scenarios and a description of their respective obstacles:
-
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/45.png?raw=true" width = "300" height = "225" alt="Error loading img"><br>
-_Screenshot of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"_
-
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/46.png?raw=true" width = "250" height = "250" alt="Error loading img"><br>
-_Screenshot of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"_
-
-**Name:**
-Village
-**Obstacle:**
-Goblin carriage. There will be a horn sound queue, and the lane where it will appear will turn darker. The carriage will then burst in and players will have to jump over it.
-
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/47.png?raw=true" width = "350" height = "200" alt="Error loading img"><br>
-_Screenshot of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"_
-
-**Name:**
-Land of Death
-**Obstacle:**
-Lightnings. There will be a visual queue (some bursts of light, for example) in the place where they will fall. They have a narrow hurtbox but are faster and more likely to appear.
-
-<br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/48.png?raw=true" width = "350" height = "250" alt="Error loading img"><br>
-_Screenshot of "Dungeons and Dragons: Shadow Over Mystara" (Capcom, 1996)"_
-
-**Name:**
-Synn’s dungeon
-**Obstacle:**
-Synn, Queen of the dragons. Similar to the Goblin carriage, but affects both lanes. Synn will show and, after a short while, spit fire. Players in the upper lane will have to jump and players in the bottom one will have to crouch in order to dodge it.
 
 ## 10. Character Mechanics
 
@@ -356,7 +275,7 @@ Life: 5
 
 ### 10.1.4. Super move
 
-**Thirst for blood:** The Warrior tackles forward with the sword really quickly. If the attack connects, an animation will start in which he will deliver consecutive blows and finish with a powerful kick that forces the enemy team to swap.
+**Thirst for blood:** The Warrior tackles forward with the sword really quickly. If the attack connects, an animation will start in which he will deliver several, powerful blows.
 ### 10.2. Mage
 
 The Mage is the zoning character. He moves slow and has few options up close, but excels from the distance. His playstyle is based around keeping his enemy away with long ranged attacks
@@ -401,8 +320,7 @@ Life: 4
 **Crouching special 1, Lightning bolt:** A lightning bolt directed upwards diagonally intended to be used as an anti air or combo extender.
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/56.png?raw=true" width = "260" height = "75" alt="Error loading img"><br>
-**Crouching special 2, Arcane seal:** Places an arcane symbol on the ground, which can be detonated, regardless of the lane in which the player is, by using the same input. The explosion will hit if the enemy is in contact with the ground as well.
-Both the Mage and his ally's crouching heavy and light attacks push the seal forward (heavier attacks pushing it further away).
+**Crouching special 2, Arcane seal:** Places an arcane symbol on the ground, which can be detonated by using the same input. The explosion will hit if the enemy is in contact with the ground as well.
 
 <br><img src="https://github.com/AngryFrogDev/ProjectII/blob/gh-pages/images/wiki/GDD%20Images/57.png?raw=true" width = "150" height = "150" alt="Error loading img"><br>
 **Jumping special 1, Dive-fireball:** A fireball similar to the one that is thrown in the standing special 1, but it travels diagonally and it pushes the Mage backwards.
