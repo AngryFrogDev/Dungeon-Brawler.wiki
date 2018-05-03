@@ -15,8 +15,6 @@
   * [Characters](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#5-characters)
   * [Rules](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#6-rules)
   * [General Mechanics](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#7-general-mechanics)
-  * [Stats](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#8-stats)
-  * [Scenarios & Environmental Obstacles](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#9-scenarios--environmental-obstacles)
   * [Character Mechanics](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#10-character-mechanics)
   * [Items](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#11-items)
   * [Controls](https://github.com/AngryFrogDev/Dungeon-Brawler/wiki/Game-Design-Document#12-controls)
